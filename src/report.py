@@ -82,6 +82,7 @@ def new_document(author, student_group, year):
         style.paragraph_format.line_spacing = 1.13
         style.paragraph_format.space_after = Pt(6)
     doc.styles["Caption"].paragraph_format.keep_with_next = True
+    doc.styles["Heading 2"].paragraph_format.space_before = Pt(7)
     for border in doc.styles["Title"].element.xpath("./w:pPr/w:pBdr/w:bottom"):
         border.set(qn("w:val"), "nil")
     institution = (
@@ -302,7 +303,8 @@ def build(args):
         table(doc, f"Таблица {index} — Оценки {label}",
               ["№", "К", "П", "И", "ПП", "Σ", "Основание оценки"],
               [(r["case"], *(r[name] for name in CRITERIA), r["total"], r["comment"]) for r in assessed],
-              (1.25, 0.8, 0.8, 0.8, 0.95, 0.8, 11.1))
+              (1.25, 0.8, 0.8, 0.8, 1.15, 0.8, 10.9))
+    doc.add_page_break()
     head(doc, "5.3. Сводное сравнение", 2)
     table(doc, "Таблица 9 — Балл, задержка и технические исходы",
           ["Модель", "Баллы / 8", "Медиана, с", "Ошибки API", "Пустые", "По лимиту"],
@@ -323,6 +325,17 @@ def build(args):
           ["Модель", "Задание", "Прошло / попытки", "Уникальных текстов", "Медиана, с"],
           [(r["model_label"], r["case"], f"{r['pass']}/{r['attempts']}", r["distinct_texts"],
             number(r["median_seconds"])) for r in summary["stability"]], (3.7, 2.2, 4.0, 4.0, 2.6))
+    checks_passed = {label: sum(row["pass"] for row in summary["stability"] if row["model_label"] == label)
+                     for label in labels}
+    checks_total = {label: sum(row["attempts"] for row in summary["stability"] if row["model_label"] == label)
+                    for label in labels}
+    text(doc, "Сопоставление трёх автоматических проверок даёт следующие итоги: "
+         + ", ".join(f"{label} — {checks_passed[label]} из {checks_total[label]}" for label in labels)
+         + ". Похожие по содержанию ответы могут отличаться при посимвольной проверке формата.")
+    if checks_passed.get(large) == 12 and checks_total.get(large) == 15:
+        text(doc, "Qwen3.5 9B в одном повторе Т04 обернула правильный объект в Markdown. "
+             "В двух повторах Т07 модель сохранила порядок C–A–B, но указала 16:15 и 11:40 вместо 10:40. "
+             "Во втором случае суммарная длительность в 100 минут была рассчитана верно.")
 
     head(doc, "6. Обнаруженные ошибки и ограничения")
     text(doc, f"В T04 {qwen} сохранила корректные значения внутри JSON, но предварила их "
@@ -374,10 +387,9 @@ def build(args):
                 "https://lmstudio.ai/docs/developer/openai-compat/completions")
     source_link(doc, "Qwen3.5-9B — шаблон с пустым блоком рассуждения",
                 "https://huggingface.co/Qwen/Qwen3.5-9B/blob/main/chat_template.jinja")
-    for path in ("src/cases.py", "src/run.py", "src/analyze.py", "results/experiment/config.json",
-                 "results/experiment/calls.csv", "results/experiment/calls.json",
-                 "results/rubric.json", "results/scores.csv", "results/summary.json"):
-        doc.add_paragraph(path, "List Bullet")
+    text(doc, "Исходники находятся в src/cases.py, src/run.py и src/analyze.py. В results/experiment "
+         "сохранены config.json, calls.csv и calls.json. Выставленные баллы и расчёты находятся "
+         "в results/rubric.json, results/scores.csv и results/summary.json.")
     args.output.parent.mkdir(parents=True, exist_ok=True)
     doc.save(args.output)
     print(args.output)
