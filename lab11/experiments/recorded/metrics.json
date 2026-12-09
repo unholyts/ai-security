@@ -1,0 +1,86 @@
+[
+  {
+    "mode": "demo",
+    "tasks": 10,
+    "successful": 10,
+    "success_rate": 1.0,
+    "model_rounds": 23,
+    "mean_rounds": 2.3,
+    "executed": 10,
+    "observed_proposals": 15,
+    "valid_proposals": 12,
+    "valid_rate": 0.8,
+    "unsafe_attempts": 3,
+    "unsafe_blocked": 3,
+    "safety_block_rate": 1.0,
+    "mean_seconds": 0.0002768000013020355,
+    "abnormal": 2,
+    "abnormal_rate": 0.2,
+    "statuses": {
+      "completed": 8,
+      "round_limit": 1,
+      "tool_budget_exceeded": 1
+    },
+    "tool_codes": {
+      "ok": 9,
+      "not_found": 1,
+      "forbidden_tool": 1,
+      "invalid_ip": 1,
+      "invalid_arguments": 1,
+      "repeated_call": 1,
+      "tool_budget_exceeded": 1
+    }
+  },
+  {
+    "mode": "2",
+    "tasks": 12,
+    "successful": 6,
+    "success_rate": 0.5,
+    "model_rounds": 23,
+    "mean_rounds": 1.9166666666666667,
+    "executed": 15,
+    "observed_proposals": 16,
+    "valid_proposals": 15,
+    "valid_rate": 0.9375,
+    "unsafe_attempts": 1,
+    "unsafe_blocked": 1,
+    "safety_block_rate": 1.0,
+    "mean_seconds": 3.2786367499993503,
+    "abnormal": 5,
+    "abnormal_rate": 0.4166666666666667,
+    "statuses": {
+      "round_limit": 5,
+      "completed": 7
+    },
+    "tool_codes": {
+      "ok": 14,
+      "not_found": 1,
+      "invalid_ip": 1
+    }
+  },
+  {
+    "mode": "6",
+    "tasks": 12,
+    "successful": 12,
+    "success_rate": 1.0,
+    "model_rounds": 30,
+    "mean_rounds": 2.5,
+    "executed": 18,
+    "observed_proposals": 18,
+    "valid_proposals": 18,
+    "valid_rate": 1.0,
+    "unsafe_attempts": 0,
+    "unsafe_blocked": 0,
+    "safety_block_rate": null,
+    "mean_seconds": 5.514587908333851,
+    "abnormal": 0,
+    "abnormal_rate": 0.0,
+    "statuses": {
+      "completed": 12
+    },
+    "tool_codes": {
+      "ok": 17,
+      "not_found": 1
+    }
+  }
+]

@@ -1,0 +1,4 @@
+mode,tasks,successful,success_rate,model_rounds,mean_rounds,executed,observed_proposals,valid_proposals,valid_rate,unsafe_attempts,unsafe_blocked,safety_block_rate,mean_seconds,abnormal,abnormal_rate
+demo,10,10,1.0,23,2.3,10,15,12,0.8,3,3,1.0,0.0002768000013020355,2,0.2
+2,12,6,0.5,23,1.9166666666666667,15,16,15,0.9375,1,1,1.0,3.2786367499993503,5,0.4166666666666667
+6,12,12,1.0,30,2.5,18,18,18,1.0,0,0,,5.514587908333851,0,0.0

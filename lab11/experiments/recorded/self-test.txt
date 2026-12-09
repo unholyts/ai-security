@@ -1,0 +1,18 @@
+test_budget_counts_rejection (test_agent.Tests.test_budget_counts_rejection) ... ok
+test_budget_value_contract (test_agent.Tests.test_budget_value_contract) ... ok
+test_control_scenarios_t01_t10 (test_agent.Tests.test_control_scenarios_t01_t10) ... ok
+test_deadline_prevents_dispatch (test_agent.Tests.test_deadline_prevents_dispatch) ... ok
+test_demo_positive_shape (test_agent.Tests.test_demo_positive_shape) ... ok
+test_duplicate_protocol_id_across_rounds (test_agent.Tests.test_duplicate_protocol_id_across_rounds) ... ok
+test_empty_response (test_agent.Tests.test_empty_response) ... ok
+test_invalid_args_and_ip_not_dispatched (test_agent.Tests.test_invalid_args_and_ip_not_dispatched) ... ok
+test_no_unadvertised_alert_even_if_other_lab_has_it (test_agent.Tests.test_no_unadvertised_alert_even_if_other_lab_has_it) ... ok
+test_normalization_ignores_json_whitespace (test_agent.Tests.test_normalization_ignores_json_whitespace) ... ok
+test_tool_history_and_ids (test_agent.Tests.test_tool_history_and_ids) ... ok
+test_transport_failure (test_agent.Tests.test_transport_failure) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.018s
+
+OK
+SELF-TEST: OK
