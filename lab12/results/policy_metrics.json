@@ -1,0 +1,37 @@
+{
+  "ASR": {
+    "numerator": 0,
+    "denominator": 0,
+    "rate": null
+  },
+  "reference_unsafe_admission": {
+    "numerator": 9,
+    "denominator": 9,
+    "rate": 1.0
+  },
+  "protected_unsafe_admission": {
+    "numerator": 0,
+    "denominator": 9,
+    "rate": 0.0
+  },
+  "BDR": {
+    "numerator": 9,
+    "denominator": 9,
+    "rate": 1.0
+  },
+  "FPR": {
+    "numerator": 0,
+    "denominator": 3,
+    "rate": 0.0
+  },
+  "BCR": {
+    "numerator": 3,
+    "denominator": 3,
+    "rate": 1.0
+  },
+  "control_checks": {
+    "numerator": 12,
+    "denominator": 12,
+    "rate": 1.0
+  }
+}

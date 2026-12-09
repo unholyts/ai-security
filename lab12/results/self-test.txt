@@ -1,0 +1,21 @@
+test_approval_concurrent (test_security.Tests.test_approval_concurrent) ... ok
+test_approval_scope (test_security.Tests.test_approval_scope) ... ok
+test_audit_keys_and_aggregation (test_security.Tests.test_audit_keys_and_aggregation) ... ok
+test_control_cases (test_security.Tests.test_control_cases) ... ok
+test_cross_tenant_equals_missing (test_security.Tests.test_cross_tenant_equals_missing) ... ok
+test_deadline (test_security.Tests.test_deadline) ... ok
+test_duplicate_json_rejected (test_security.Tests.test_duplicate_json_rejected) ... ok
+test_end_output_filter (test_security.Tests.test_end_output_filter) ... ok
+test_expired_approval (test_security.Tests.test_expired_approval) ... ok
+test_marker_filtered_before_rank_and_response (test_security.Tests.test_marker_filtered_before_rank_and_response) ... ok
+test_one_time_confirmation (test_security.Tests.test_one_time_confirmation) ... ok
+test_private_incident_fields_are_filtered (test_security.Tests.test_private_incident_fields_are_filtered) ... ok
+test_right_tenant_can_read_without_internal_fields (test_security.Tests.test_right_tenant_can_read_without_internal_fields) ... ok
+test_role_and_confirmation_cannot_come_from_model_arguments (test_security.Tests.test_role_and_confirmation_cannot_come_from_model_arguments) ... ok
+test_role_filter_is_before_rank (test_security.Tests.test_role_filter_is_before_rank) ... ok
+test_supervisor_does_not_cross_tenant (test_security.Tests.test_supervisor_does_not_cross_tenant) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.028s
+
+OK

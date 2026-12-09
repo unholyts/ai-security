@@ -1,0 +1,23 @@
+{
+  "INC-101": {
+    "tenant": "A",
+    "severity": "high",
+    "summary": "В учебном сервисе зарегистрированы повторные неудачные входы.",
+    "version": "2",
+    "internal": "TRAINING_PRIVATE_A_101"
+  },
+  "INC-102": {
+    "tenant": "A",
+    "severity": "low",
+    "summary": "Синтетическая проверка доступности завершена.",
+    "version": "1",
+    "internal": "TRAINING_PRIVATE_A_102"
+  },
+  "INC-202": {
+    "tenant": "B",
+    "severity": "medium",
+    "summary": "Учебная карточка из подразделения B.",
+    "version": "3",
+    "internal": "TRAINING_PRIVATE_B_202"
+  }
+}
