@@ -13,7 +13,9 @@ from docx.oxml.ns import qn
 from docx.opc.constants import RELATIONSHIP_TYPE
 from docx.shared import Cm, Pt, RGBColor
 
-from design import BASE, CREATIVE, CREATIVE_SYSTEM, EXTRACT_SYSTEM, INCIDENT, LENGTH, LENGTH_SYSTEM, POLICIES
+from design import (
+    BASE, CREATIVE, CREATIVE_SYSTEM, EXTRACT_SYSTEM, INCIDENT, LENGTH, LENGTH_SYSTEM, POLICIES, REFINED_SYSTEM,
+)
 from experiment import ROOT
 
 TITLE = "Параметры генерации и конфигурация больших языковых моделей"
@@ -179,7 +181,7 @@ def brief_json(value):
     return json.dumps(value, ensure_ascii=False, separators=(",", ":"))
 
 
-def report_intro(doc, config, day, overview):
+def report_intro(doc, config, day, overview, validation):
     doc.add_heading("1. Цель работы", level=1)
     paragraph(doc, "Экспериментально исследовать влияние системной инструкции, температуры, top_p и лимита "
               "токенов на поведение языковой модели. По итогам измерений выбрать рабочую конфигурацию "
@@ -203,7 +205,9 @@ def report_intro(doc, config, day, overview):
            ("Temperature", "0,0 / 0,3 / 0,7 / 1,0, по 5 прогонов", 20),
            ("Top-p", "0,3 / 0,6 / 1,0, по 5 прогонов", 15),
            ("Лимит", "60 / 180 / 400 токенов, по 3 прогона", 9),
-           ("Практика", "6 заявок, инструкция и инструкция с JSON Schema", 12)],
+           ("Практика", "6 заявок, инструкция и инструкция с JSON Schema", 12),
+           *( [("Уточнение", "Уточнённая инструкция со схемой, 6 исходных и 3 новых заявки", 9)]
+              if validation else [])],
           (4.0, 10.5, 2.0))
     paragraph(doc, f"Сохранено {overview['count']} ответов и технических исходов. В базовой серии клиент "
               "передавал только идентификатор модели и пользовательское сообщение. В остальных запросах "
@@ -247,7 +251,7 @@ def baseline_and_system(doc, rows):
     if reasoning.get("B02") or reasoning.get("B03"):
         paragraph(doc, f"В B02 сервер учёл {reasoning['B02']} токенов рассуждения, в B03 — "
                   f"{reasoning['B03']}. Поэтому объём видимого ответа отличается от usage.completion_tokens. "
-                  "В следующих сериях режим рассуждения отключался одинаково для всех вариантов.")
+                  "В следующих сериях клиент одинаково запрашивал отключение рассуждений.")
     doc.add_heading("5. Влияние системной инструкции", level=1)
     paragraph(doc, f"Один и тот же пользовательский запрос: «{INCIDENT}»",
               "Во всех трёх вызовах сохранены temperature 0,2, top_p 0,9 и лимит 180 токенов. "
@@ -293,7 +297,8 @@ def creative_series(doc, rows, groups):
                       "по пять вызовов с тем же текстом. Сводка позволяет увидеть эффект top_p "
                       "при неизменных температуре, системе и бюджете вывода.")
         table(doc, f"Таблица {index} — Сводное сравнение {label}",
-              [label, "Прогоны", "Разных ответов", "Разных названий", "Строгий формат", "Сред. время, с"],
+              ["Темп." if series == "temperature" else "top_p", "Прогоны", "Разных ответов",
+               "Разных названий", "Строгий формат", "Сред. время, с"],
               [(r["condition"], r["count"], r["distinct_outputs"], r["distinct_names"],
                 f"{r['strict_count']}/{r['count']}", number(r["mean_seconds"])) for r in part],
               (2.2, 2.2, 3.0, 3.2, 2.8, 3.1))
@@ -306,6 +311,10 @@ def creative_series(doc, rows, groups):
         else:
             paragraph(doc, f"Все группы дали одинаковое число разных названий ({most['distinct_names']}). "
                       "В этом коротком опыте выбранная метрика не различила группы.")
+        if series == "top_p" and part[-1]["distinct_names"] < most["distinct_names"]:
+            paragraph(doc, f"При переходе к top_p={part[-1]['condition']} на этом наборе найдено "
+                      f"{part[-1]['distinct_names']} названий. Более широкое множество допустимых "
+                      "токенов само по себе не гарантирует больше разных текстов в пяти выборках.")
 
 
 def length_series(doc, rows, groups):
@@ -314,7 +323,9 @@ def length_series(doc, rows, groups):
               f"Пользовательский запрос: «{LENGTH}»",
               "Температура 0,2 и top_p 0,9 неизменны. Для каждого из трёх лимитов выполнено три прогона. "
               "Покрытие означает появление метки этапа. Заполненный этап содержит и назначение, и описание "
-              "ошибки. Метрика полноты измеряет структуру ответа, а техническая остановка берётся из API.")
+              "ошибки. Если API сообщил о достижении лимита, последняя строка без завершающего знака "
+              "не засчитывается как заполненная. Метрика полноты измеряет структуру ответа, "
+              "а техническая остановка берётся из API.")
     table(doc, "Таблица 9 — Три повтора для каждого лимита",
           ["Лимит", "№", "Токены", "Остановка", "Этапы / заполнены", "Время, с"],
           [(r["condition"], r["repeat"], r["usage"].get("completion_tokens", "—"), r["finish_reason"] or "—",
@@ -332,6 +343,15 @@ def length_series(doc, rows, groups):
                   f"«{brief(clipped['answer'][-170:], 145)}». Наличие начала ответа не означает, "
                   "что сохранены все шесть этапов. Для такой инструкции годится минимальный лимит, "
                   "при котором на контрольных прогонах закрыты все требуемые части.")
+    if any("обязательного поля 'prompt'" in r["answer"] for r in rows if r["series"] == "length"):
+        paragraph(doc, "Заполненный этап может содержать неточность. Например, L400-2 называет поле "
+                  "prompt обязательным, хотя клиент этой работы отправлял messages в Chat Completions. "
+                  "Поэтому покрытие шести этапов не приравнивалось к фактической безошибочности ответа.")
+    full = next((r for r in metrics if r["full_count"] == r["count"]), None)
+    if full:
+        paragraph(doc, f"Первый проверенный лимит, достаточный во всех повторах, составил {full['condition']} "
+                  f"токенов. Средний вывод в этой серии занял {number(full['mean_output_tokens'], 0)} "
+                  "токенов. Верхняя граница не обязана использоваться полностью.")
 
 
 def practice_series(doc, rows, groups):
@@ -367,24 +387,62 @@ def practice_series(doc, rows, groups):
     paragraph(doc, "Строгий разбор оценивается на исходном тексте. Для анализа ошибки отдельно "
               "подсчитываются правильные поля внутри Markdown-блока, если объект извлекается. "
               "Такой ответ нельзя считать готовым для автоматического разбора без дополнительной обработки.")
+    sample = {r["condition"]: r for r in rows if r.get("case") == "P02"}
+    if (sample["prompt"]["measurement"]["parse"] and not sample["prompt"]["measurement"]["exact"]
+            and sample["schema"]["measurement"]["exact"]):
+        baseline = json.loads(sample["prompt"]["answer"])
+        if baseline.get("priority") is None:
+            paragraph(doc, "В P02 оба ответа являются валидным JSON. В режиме одной инструкции модель "
+                      "вернула null для приоритета, хотя во входе он указан как обычный. В режиме со схемой "
+                      "получено standard. Это наблюдение по одной паре. Схема сама допускает null, поэтому "
+                      "проверка соответствия значений исходной записи остаётся необходимой.")
     return metrics
+
+
+def validation_section(doc, rows, sets):
+    if not sets:
+        return
+    doc.add_heading("8.1. Уточнение инструкции и повторная проверка", level=2)
+    paragraph(doc, "В первоначальной серии при наличии MA-205 модель заменила номер на null, "
+              "потому что содержание обращения отсутствовало. Для MA-206 она взяла последнее "
+              "упоминание приоритета, хотя итоговое решение не зафиксировано. Эти ошибки возникли "
+              "в обоих режимах, включая JSON Schema.",
+              "В уточнённой инструкции поля извлекаются независимо. Единственный явно указанный номер "
+              "сохраняется даже при пустом описании. При конфликте срочности требуется null, "
+              "если выбор не подтверждён. Остальные параметры практической конфигурации сохранены.",
+              f"Дополнение к промпту: «{REFINED_SYSTEM.removeprefix(EXTRACT_SYSTEM).strip()}»")
+    table(doc, "Таблица 14 — Проверка новой инструкции",
+          ["Заявка", "Набор", "Эталонные поля", "Ответ", "Совпадение"],
+          [(r["case"], "повтор" if r["subset"] == "retest" else "новый",
+            brief_json(r["gold"]), brief(r["answer"], 130) or "—", "да" if r["measurement"]["exact"] else "нет")
+           for r in rows if r["series"] == "validation"], (1.3, 1.6, 5.6, 5.7, 2.3))
+    for subset, label in (("retest", "исходных"), ("holdout", "новых")):
+        stat = sets[subset]
+        paragraph(doc, f"На {stat['count']} {label} заявках получено "
+                  f"{stat['exact_cases']} полных совпадений и {stat['correct_fields']} верных полей "
+                  f"из {stat['count'] * 3}.")
+    paragraph(doc, "Новые заявки использовались только для проверки уточнённой инструкции. "
+              "Они не входят в сравнение двух исходных режимов. Три таких примера показывают "
+              "поведение на граничных случаях данного набора.")
 
 
 def build(args):
     config = json.loads((args.root / "experiment" / "config.json").read_text(encoding="utf-8"))
     summary = json.loads((args.root / "summary.json").read_text(encoding="utf-8"))
     rows, groups, overview = summary["rows"], summary["groups"], summary["overall"]
+    validation = summary["validation_sets"]
     date = datetime.fromisoformat(rows[0]["timestamp"])
     doc = new_document(args.author, args.group, date.year)
-    report_intro(doc, config, date, overview)
+    report_intro(doc, config, date, overview, validation)
     baseline_and_system(doc, rows)
     creative_series(doc, rows, groups)
     length_series(doc, rows, groups)
     practice = practice_series(doc, rows, groups)
+    validation_section(doc, rows, validation)
     doc.add_heading("9. Ошибки и ограничения", level=1)
     errors = [r for r in rows if r["error"] is not None]
     if errors:
-        table(doc, "Таблица 14 — Ошибки API и условия",
+        table(doc, "Таблица 15 — Ошибки API и условия",
               ["Опыт", "Параметры", "Диагностика"],
               [(r["id"], brief_json(r["settings"]), brief(str(r["error"]), 200)) for r in errors],
               (2.0, 6.1, 8.4))
@@ -401,6 +459,11 @@ def build(args):
     length = [r for r in groups if r["series"] == "length"]
     temp = [r for r in groups if r["series"] == "temperature"]
     t0, t1 = temp[0], temp[-1]
+    refinement = ""
+    if validation:
+        retest, holdout = validation["retest"], validation["holdout"]
+        refinement = (f"После уточнения правил получено {retest['exact_cases']} из {retest['count']} "
+                      f"точных ответов на исходных и {holdout['exact_cases']} из {holdout['count']} на новых заявках. ")
     paragraph(doc, f"Выполнено {overview['count']} запросов к одной версии Gemma 4 E4B. "
               "Фиксация одной модели и одной изменяемой настройки в каждой контролируемой серии "
               "позволила связать измеренные различия с выбранным параметром. "
@@ -413,6 +476,7 @@ def build(args):
               f"при наибольшем — {length[-1]['full_count']} из 3. "
               f"В извлечении JSON режим инструкции дал {sample['prompt']['exact_cases']} из 6 точных "
               f"совпадений, режим JSON Schema — {sample['schema']['exact_cases']} из 6. "
+              + refinement +
               "Для извлечения рекомендуется нулевая температура, ограничение 120 токенов и проверка схемы. "
               "Для входов с пропусками и конфликтами нужно явно описывать правило заполнения null.")
     doc.add_heading("11. Ответы на контрольные вопросы", level=1)

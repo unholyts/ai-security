@@ -11,7 +11,7 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import urlsplit
 from urllib.request import Request, urlopen
 
-from design import MODEL, build_plan
+from design import MODEL, build_plan, build_validation_plan
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -70,7 +70,7 @@ def export_rows(out, rows):
                           format=settings.get("response_format", {}).get("type"),
                           prompt_tokens=usage.get("prompt_tokens"),
                           completion_tokens=usage.get("completion_tokens"),
-                          reasoning_tokens=usage.get("completion_tokens_details", {}).get("reasoning_tokens"),
+                          reasoning_tokens=(usage.get("completion_tokens_details") or {}).get("reasoning_tokens"),
                           error=json.dumps(row["error"], ensure_ascii=False) if row["error"] else "")
             writer.writerow(values)
 
@@ -80,7 +80,7 @@ def run(args):
     address = urlsplit(base_url)
     if address.scheme not in {"http", "https"} or not address.hostname or address.username or address.query:
         raise SystemExit("Укажите HTTP(S)-адрес API без логина и параметров. Ключ задаётся через LLM_API_KEY.")
-    plan = build_plan()
+    plan = build_validation_plan() if args.validation else build_plan()
     args.out.mkdir(parents=True, exist_ok=True)
     journal = args.out / "calls.jsonl"
     config_path = args.out / "config.json"
@@ -127,6 +127,7 @@ def main():
     parser.add_argument("--out", type=Path, default=ROOT / "results" / "new-run")
     parser.add_argument("--timeout", type=int, default=180)
     parser.add_argument("--resume", action="store_true")
+    parser.add_argument("--validation", action="store_true", help="проверить уточнённый system prompt")
     try:
         run(parser.parse_args())
     except (HTTPError, URLError, TimeoutError) as exc:

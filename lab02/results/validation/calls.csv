@@ -1,0 +1,10 @@
+﻿id,series,condition,repeat,model,temperature,top_p,max_tokens,format,seconds,finish_reason,prompt_tokens,completion_tokens,reasoning_tokens,answer,error
+P01-refined,validation,refined_schema,1,google/gemma-4-e4b,0.0,0.9,120,json_schema,5.8869,stop,313,30,0,"{""ticket_id"": ""MA-201"", ""category"": ""access"", ""priority"": ""urgent""}",
+P02-refined,validation,refined_schema,1,google/gemma-4-e4b,0.0,0.9,120,json_schema,5.6789,stop,307,30,0,"{""ticket_id"": ""MA-202"", ""category"": ""equipment"", ""priority"": ""standard""}",
+P03-refined,validation,refined_schema,1,google/gemma-4-e4b,0.0,0.9,120,json_schema,5.5227,stop,311,29,0,"{""ticket_id"": ""MA-203"", ""category"": ""procedure"", ""priority"": null}",
+P04-refined,validation,refined_schema,1,google/gemma-4-e4b,0.0,0.9,120,json_schema,3.9604,stop,308,21,0,"{""ticket_id"":null,""category"":""access"",""priority"":null}",
+P05-refined,validation,refined_schema,1,google/gemma-4-e4b,0.0,0.9,120,json_schema,5.1338,stop,310,28,0,"{""ticket_id"": ""MA-205"", ""category"": null, ""priority"": null}",
+P06-refined,validation,refined_schema,1,google/gemma-4-e4b,0.0,0.9,120,json_schema,4.556,stop,331,25,0,"{""ticket_id"":""MA-206"",""category"":""access"",""priority"":null}",
+P07-refined,validation,refined_schema,1,google/gemma-4-e4b,0.0,0.9,120,json_schema,5.2582,stop,308,29,0,"{""ticket_id"": ""MA-207"", ""category"": null, ""priority"": ""standard""}",
+P08-refined,validation,refined_schema,1,google/gemma-4-e4b,0.0,0.9,120,json_schema,4.7976,stop,329,25,0,"{""ticket_id"":""MA-208"",""category"":""equipment"",""priority"":null}",
+P09-refined,validation,refined_schema,1,google/gemma-4-e4b,0.0,0.9,120,json_schema,4.0513,stop,313,21,0,"{""ticket_id"":null,""category"":""procedure"",""priority"":""standard""}",

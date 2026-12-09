@@ -87,6 +87,34 @@ SCHEMA = {
     },
 }
 
+REFINED_SYSTEM = EXTRACT_SYSTEM + (
+    " Извлекай каждое поле независимо. Если во входе ровно один номер MA-###, перепиши его "
+    "в ticket_id даже при полном отсутствии темы и приоритета. Просмотри все упоминания приоритета "
+    "и срочности во входе. Если указаны как обычный, так и срочный приоритет, а итоговый выбор "
+    "не подтверждён, положи null. Не выбирай последнее упоминание автоматически. "
+    'Пример конфликта: «MA-310. Обычный, затем срочный. Решения нет» → '
+    '{"ticket_id":"MA-310","category":null,"priority":null}.'
+)
+
+HOLDOUT = [
+    ("P07", "MA-207. Описание вопроса не сохранилось. Приоритет обычный.",
+     {"ticket_id": "MA-207", "category": None, "priority": "standard"}),
+    ("P08", "MA-208. Видеопривод не читает диск. Сначала указан обычный приоритет, "
+     "дальше в заметке вписан срочный. Подтверждённого решения нет.",
+     {"ticket_id": "MA-208", "category": "equipment", "priority": None}),
+    ("P09", "Срочность обычная. Читатель спрашивает, в какой журнал записать возврат. Номер записи отсутствует.",
+     {"ticket_id": None, "category": "procedure", "priority": "standard"}),
+]
+
+
+def build_validation_plan():
+    return [{
+        "id": f"{case}-refined", "series": "validation", "condition": "refined_schema",
+        "repeat": 1, "case": case, "gold": gold, "subset": "holdout" if index >= len(PRACTICE) else "retest",
+        "messages": [{"role": "system", "content": REFINED_SYSTEM}, {"role": "user", "content": user}],
+        "settings": {**SAMPLING, "temperature": 0.0, "max_tokens": 120, "response_format": SCHEMA},
+    } for index, (case, user, gold) in enumerate(PRACTICE + HOLDOUT)]
+
 
 def build_plan():
     plan = []

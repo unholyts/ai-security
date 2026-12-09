@@ -7,7 +7,7 @@ import re
 from pathlib import Path
 from statistics import mean, median
 
-from design import STAGES, build_plan
+from design import STAGES, build_plan, build_validation_plan
 from experiment import ROOT, save_json
 
 NAME = re.compile(r"[а-яё]+(?:[-‑][а-яё]+)*(?: [а-яё]+(?:[-‑][а-яё]+)*){0,2}", re.I)
@@ -54,10 +54,11 @@ def creative_check(answer):
     }
 
 
-def length_check(answer):
+def length_check(answer, truncated=False):
     seen = []
     filled = []
-    for line in answer.splitlines():
+    lines = answer.rstrip().splitlines()
+    for index, line in enumerate(lines):
         line = LEADING_MARKUP.sub("", line).replace("**", "").strip()
         match = LABEL.search(line)
         if not match:
@@ -66,6 +67,8 @@ def length_check(answer):
         if stage not in seen:
             seen.append(stage)
         detail = FAULT.search(line)
+        if truncated and index == len(lines) - 1 and not line.endswith((".", "!", "?")):
+            continue
         if detail is not None and compact(detail[1]) and compact(line[match.end():detail.start()]).strip(" —–:-"):
             if stage not in filled:
                 filled.append(stage)
@@ -103,7 +106,7 @@ def aggregate(rows):
         "mean_seconds": mean_if(accepted, lambda r: r["seconds"]),
         "median_seconds": median([r["seconds"] for r in accepted]) if accepted else None,
         "mean_output_tokens": mean_if(accepted, lambda r: r["usage"].get("completion_tokens")),
-        "reasoning_tokens": sum(r["usage"].get("completion_tokens_details", {}).get("reasoning_tokens", 0)
+        "reasoning_tokens": sum((r["usage"].get("completion_tokens_details") or {}).get("reasoning_tokens", 0)
                                 or 0 for r in accepted),
     }
 
@@ -126,7 +129,7 @@ def round_group(rows, series):
                 mean_complete=mean(row["measurement"]["complete"] for row in selected),
                 full_count=sum(row["measurement"]["complete"] == len(STAGES) for row in selected),
             )
-        elif series == "practice":
+        elif series in {"practice", "validation"}:
             summary.update(
                 valid_json=sum(row["measurement"]["parse"] for row in selected),
                 valid_shape=sum(row["measurement"]["shape"] for row in selected),
@@ -137,12 +140,17 @@ def round_group(rows, series):
     return result
 
 
-def analyze(raw, review):
+def analyze(raw, review, validation=None):
     expected = build_plan()
     if len(raw) != len(expected) or {row["id"] for row in raw} != {item["id"] for item in expected}:
         raise ValueError("Исходный журнал не содержит полного плана ЛР2")
+    if validation is not None:
+        expected = build_validation_plan()
+        if (len(validation) != len(expected)
+                or {row["id"] for row in validation} != {item["id"] for item in expected}):
+            raise ValueError("Журнал уточнённой инструкции не содержит полный контрольный набор")
     rows = []
-    for row in raw:
+    for row in [*raw, *(validation or [])]:
         series, answer = row["series"], row["answer"]
         if series in {"baseline", "system"}:
             measurement = review[row["id"]]
@@ -153,23 +161,31 @@ def analyze(raw, review):
         elif series in {"temperature", "top_p"}:
             measurement = creative_check(answer)
         elif series == "length":
-            measurement = length_check(answer)
+            measurement = length_check(answer, row["finish_reason"] == "length")
         else:
             measurement = practice_check(answer, row["gold"])
         rows.append({**row, "measurement": measurement})
     groups = [part for series in dict.fromkeys(row["series"] for row in rows)
               for part in round_group([row for row in rows if row["series"] == series], series)]
-    return {"overall": aggregate(rows), "groups": groups, "rows": rows}
+    validation_sets = {subset: metric
+                       for subset in ("retest", "holdout")
+                       for metric in round_group(
+                           [row for row in rows if row.get("subset") == subset], "validation"
+                       )}
+    return {"overall": aggregate(rows), "groups": groups, "validation_sets": validation_sets, "rows": rows}
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--data", type=Path, default=ROOT / "results" / "experiment" / "calls.json")
     parser.add_argument("--review", type=Path, default=ROOT / "results" / "review.json")
+    parser.add_argument("--validation-data", type=Path, default=ROOT / "results" / "validation" / "calls.json")
     parser.add_argument("--out", type=Path, default=ROOT / "results")
     args = parser.parse_args()
+    validation = (json.loads(args.validation_data.read_text(encoding="utf-8"))
+                  if args.validation_data.is_file() else None)
     summary = analyze(json.loads(args.data.read_text(encoding="utf-8")),
-                      json.loads(args.review.read_text(encoding="utf-8")))
+                      json.loads(args.review.read_text(encoding="utf-8")), validation)
     args.out.mkdir(parents=True, exist_ok=True)
     save_json(args.out / "summary.json", summary)
     with (args.out / "evaluation.csv").open("w", encoding="utf-8-sig", newline="") as handle:

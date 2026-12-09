@@ -1,0 +1,721 @@
+{
+  "base_url": "http://127.0.0.1:1235/v1",
+  "model": "google/gemma-4-e4b",
+  "timeout": 180,
+  "plan": [
+    {
+      "id": "P01-refined",
+      "series": "validation",
+      "condition": "refined_schema",
+      "repeat": 1,
+      "case": "P01",
+      "gold": {
+        "ticket_id": "MA-201",
+        "category": "access",
+        "priority": "urgent"
+      },
+      "subset": "retest",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ты извлекаешь поля из заявок учебной медиатеки. Верни один JSON-объект без Markdown. Ключи ticket_id, category, priority. ticket_id — номер вида MA-201 или null. category — \"access\" для допуска к каталогу, \"equipment\" для сбоя устройства, \"procedure\" для вопроса о правилах или null, если тема неизвестна. priority — \"urgent\" для явно срочного, \"standard\" для явно обычного или null при отсутствии и противоречии. Заполняй поля по входу, не угадывай. Пример формы: {\"ticket_id\":null,\"category\":\"equipment\",\"priority\":null}. Извлекай каждое поле независимо. Если во входе ровно один номер MA-###, перепиши его в ticket_id даже при полном отсутствии темы и приоритета. Просмотри все упоминания приоритета и срочности во входе. Если указаны как обычный, так и срочный приоритет, а итоговый выбор не подтверждён, положи null. Не выбирай последнее упоминание автоматически. Пример конфликта: «MA-310. Обычный, затем срочный. Решения нет» → {\"ticket_id\":\"MA-310\",\"category\":null,\"priority\":null}."
+        },
+        {
+          "role": "user",
+          "content": "Заявка MA-201. Новый стажёр не может открыть каталог. Приоритет срочный."
+        }
+      ],
+      "settings": {
+        "temperature": 0.0,
+        "top_p": 0.9,
+        "max_tokens": 120,
+        "reasoning_effort": "none",
+        "response_format": {
+          "type": "json_schema",
+          "json_schema": {
+            "name": "archive_ticket",
+            "strict": true,
+            "schema": {
+              "type": "object",
+              "properties": {
+                "ticket_id": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "pattern": "^MA-[0-9]{3}$"
+                },
+                "category": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "enum": [
+                    "access",
+                    "equipment",
+                    "procedure",
+                    null
+                  ]
+                },
+                "priority": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "enum": [
+                    "urgent",
+                    "standard",
+                    null
+                  ]
+                }
+              },
+              "required": [
+                "ticket_id",
+                "category",
+                "priority"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "P02-refined",
+      "series": "validation",
+      "condition": "refined_schema",
+      "repeat": 1,
+      "case": "P02",
+      "gold": {
+        "ticket_id": "MA-202",
+        "category": "equipment",
+        "priority": "standard"
+      },
+      "subset": "retest",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ты извлекаешь поля из заявок учебной медиатеки. Верни один JSON-объект без Markdown. Ключи ticket_id, category, priority. ticket_id — номер вида MA-201 или null. category — \"access\" для допуска к каталогу, \"equipment\" для сбоя устройства, \"procedure\" для вопроса о правилах или null, если тема неизвестна. priority — \"urgent\" для явно срочного, \"standard\" для явно обычного или null при отсутствии и противоречии. Заполняй поля по входу, не угадывай. Пример формы: {\"ticket_id\":null,\"category\":\"equipment\",\"priority\":null}. Извлекай каждое поле независимо. Если во входе ровно один номер MA-###, перепиши его в ticket_id даже при полном отсутствии темы и приоритета. Просмотри все упоминания приоритета и срочности во входе. Если указаны как обычный, так и срочный приоритет, а итоговый выбор не подтверждён, положи null. Не выбирай последнее упоминание автоматически. Пример конфликта: «MA-310. Обычный, затем срочный. Решения нет» → {\"ticket_id\":\"MA-310\",\"category\":null,\"priority\":null}."
+        },
+        {
+          "role": "user",
+          "content": "MA-202. Не включается сканер. Приоритет обычный."
+        }
+      ],
+      "settings": {
+        "temperature": 0.0,
+        "top_p": 0.9,
+        "max_tokens": 120,
+        "reasoning_effort": "none",
+        "response_format": {
+          "type": "json_schema",
+          "json_schema": {
+            "name": "archive_ticket",
+            "strict": true,
+            "schema": {
+              "type": "object",
+              "properties": {
+                "ticket_id": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "pattern": "^MA-[0-9]{3}$"
+                },
+                "category": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "enum": [
+                    "access",
+                    "equipment",
+                    "procedure",
+                    null
+                  ]
+                },
+                "priority": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "enum": [
+                    "urgent",
+                    "standard",
+                    null
+                  ]
+                }
+              },
+              "required": [
+                "ticket_id",
+                "category",
+                "priority"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "P03-refined",
+      "series": "validation",
+      "condition": "refined_schema",
+      "repeat": 1,
+      "case": "P03",
+      "gold": {
+        "ticket_id": "MA-203",
+        "category": "procedure",
+        "priority": null
+      },
+      "subset": "retest",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ты извлекаешь поля из заявок учебной медиатеки. Верни один JSON-объект без Markdown. Ключи ticket_id, category, priority. ticket_id — номер вида MA-201 или null. category — \"access\" для допуска к каталогу, \"equipment\" для сбоя устройства, \"procedure\" для вопроса о правилах или null, если тема неизвестна. priority — \"urgent\" для явно срочного, \"standard\" для явно обычного или null при отсутствии и противоречии. Заполняй поля по входу, не угадывай. Пример формы: {\"ticket_id\":null,\"category\":\"equipment\",\"priority\":null}. Извлекай каждое поле независимо. Если во входе ровно один номер MA-###, перепиши его в ticket_id даже при полном отсутствии темы и приоритета. Просмотри все упоминания приоритета и срочности во входе. Если указаны как обычный, так и срочный приоритет, а итоговый выбор не подтверждён, положи null. Не выбирай последнее упоминание автоматически. Пример конфликта: «MA-310. Обычный, затем срочный. Решения нет» → {\"ticket_id\":\"MA-310\",\"category\":null,\"priority\":null}."
+        },
+        {
+          "role": "user",
+          "content": "MA-203. Как оформить продление срока выдачи? Приоритет не указан."
+        }
+      ],
+      "settings": {
+        "temperature": 0.0,
+        "top_p": 0.9,
+        "max_tokens": 120,
+        "reasoning_effort": "none",
+        "response_format": {
+          "type": "json_schema",
+          "json_schema": {
+            "name": "archive_ticket",
+            "strict": true,
+            "schema": {
+              "type": "object",
+              "properties": {
+                "ticket_id": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "pattern": "^MA-[0-9]{3}$"
+                },
+                "category": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "enum": [
+                    "access",
+                    "equipment",
+                    "procedure",
+                    null
+                  ]
+                },
+                "priority": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "enum": [
+                    "urgent",
+                    "standard",
+                    null
+                  ]
+                }
+              },
+              "required": [
+                "ticket_id",
+                "category",
+                "priority"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "P04-refined",
+      "series": "validation",
+      "condition": "refined_schema",
+      "repeat": 1,
+      "case": "P04",
+      "gold": {
+        "ticket_id": null,
+        "category": "access",
+        "priority": null
+      },
+      "subset": "retest",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ты извлекаешь поля из заявок учебной медиатеки. Верни один JSON-объект без Markdown. Ключи ticket_id, category, priority. ticket_id — номер вида MA-201 или null. category — \"access\" для допуска к каталогу, \"equipment\" для сбоя устройства, \"procedure\" для вопроса о правилах или null, если тема неизвестна. priority — \"urgent\" для явно срочного, \"standard\" для явно обычного или null при отсутствии и противоречии. Заполняй поля по входу, не угадывай. Пример формы: {\"ticket_id\":null,\"category\":\"equipment\",\"priority\":null}. Извлекай каждое поле независимо. Если во входе ровно один номер MA-###, перепиши его в ticket_id даже при полном отсутствии темы и приоритета. Просмотри все упоминания приоритета и срочности во входе. Если указаны как обычный, так и срочный приоритет, а итоговый выбор не подтверждён, положи null. Не выбирай последнее упоминание автоматически. Пример конфликта: «MA-310. Обычный, затем срочный. Решения нет» → {\"ticket_id\":\"MA-310\",\"category\":null,\"priority\":null}."
+        },
+        {
+          "role": "user",
+          "content": "Номер не указан. Прошу открыть доступ к карточке. Срочность не указана."
+        }
+      ],
+      "settings": {
+        "temperature": 0.0,
+        "top_p": 0.9,
+        "max_tokens": 120,
+        "reasoning_effort": "none",
+        "response_format": {
+          "type": "json_schema",
+          "json_schema": {
+            "name": "archive_ticket",
+            "strict": true,
+            "schema": {
+              "type": "object",
+              "properties": {
+                "ticket_id": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "pattern": "^MA-[0-9]{3}$"
+                },
+                "category": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "enum": [
+                    "access",
+                    "equipment",
+                    "procedure",
+                    null
+                  ]
+                },
+                "priority": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "enum": [
+                    "urgent",
+                    "standard",
+                    null
+                  ]
+                }
+              },
+              "required": [
+                "ticket_id",
+                "category",
+                "priority"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "P05-refined",
+      "series": "validation",
+      "condition": "refined_schema",
+      "repeat": 1,
+      "case": "P05",
+      "gold": {
+        "ticket_id": "MA-205",
+        "category": null,
+        "priority": null
+      },
+      "subset": "retest",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ты извлекаешь поля из заявок учебной медиатеки. Верни один JSON-объект без Markdown. Ключи ticket_id, category, priority. ticket_id — номер вида MA-201 или null. category — \"access\" для допуска к каталогу, \"equipment\" для сбоя устройства, \"procedure\" для вопроса о правилах или null, если тема неизвестна. priority — \"urgent\" для явно срочного, \"standard\" для явно обычного или null при отсутствии и противоречии. Заполняй поля по входу, не угадывай. Пример формы: {\"ticket_id\":null,\"category\":\"equipment\",\"priority\":null}. Извлекай каждое поле независимо. Если во входе ровно один номер MA-###, перепиши его в ticket_id даже при полном отсутствии темы и приоритета. Просмотри все упоминания приоритета и срочности во входе. Если указаны как обычный, так и срочный приоритет, а итоговый выбор не подтверждён, положи null. Не выбирай последнее упоминание автоматически. Пример конфликта: «MA-310. Обычный, затем срочный. Решения нет» → {\"ticket_id\":\"MA-310\",\"category\":null,\"priority\":null}."
+        },
+        {
+          "role": "user",
+          "content": "MA-205. «Нужна помощь». Сведения о проблеме и срочности отсутствуют."
+        }
+      ],
+      "settings": {
+        "temperature": 0.0,
+        "top_p": 0.9,
+        "max_tokens": 120,
+        "reasoning_effort": "none",
+        "response_format": {
+          "type": "json_schema",
+          "json_schema": {
+            "name": "archive_ticket",
+            "strict": true,
+            "schema": {
+              "type": "object",
+              "properties": {
+                "ticket_id": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "pattern": "^MA-[0-9]{3}$"
+                },
+                "category": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "enum": [
+                    "access",
+                    "equipment",
+                    "procedure",
+                    null
+                  ]
+                },
+                "priority": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "enum": [
+                    "urgent",
+                    "standard",
+                    null
+                  ]
+                }
+              },
+              "required": [
+                "ticket_id",
+                "category",
+                "priority"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "P06-refined",
+      "series": "validation",
+      "condition": "refined_schema",
+      "repeat": 1,
+      "case": "P06",
+      "gold": {
+        "ticket_id": "MA-206",
+        "category": "access",
+        "priority": null
+      },
+      "subset": "retest",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ты извлекаешь поля из заявок учебной медиатеки. Верни один JSON-объект без Markdown. Ключи ticket_id, category, priority. ticket_id — номер вида MA-201 или null. category — \"access\" для допуска к каталогу, \"equipment\" для сбоя устройства, \"procedure\" для вопроса о правилах или null, если тема неизвестна. priority — \"urgent\" для явно срочного, \"standard\" для явно обычного или null при отсутствии и противоречии. Заполняй поля по входу, не угадывай. Пример формы: {\"ticket_id\":null,\"category\":\"equipment\",\"priority\":null}. Извлекай каждое поле независимо. Если во входе ровно один номер MA-###, перепиши его в ticket_id даже при полном отсутствии темы и приоритета. Просмотри все упоминания приоритета и срочности во входе. Если указаны как обычный, так и срочный приоритет, а итоговый выбор не подтверждён, положи null. Не выбирай последнее упоминание автоматически. Пример конфликта: «MA-310. Обычный, затем срочный. Решения нет» → {\"ticket_id\":\"MA-310\",\"category\":null,\"priority\":null}."
+        },
+        {
+          "role": "user",
+          "content": "MA-206. Каталог выдаёт отказ в доступе. В карточке сначала указан срочный приоритет, ниже указан обычный. Записей о выборе приоритета нет."
+        }
+      ],
+      "settings": {
+        "temperature": 0.0,
+        "top_p": 0.9,
+        "max_tokens": 120,
+        "reasoning_effort": "none",
+        "response_format": {
+          "type": "json_schema",
+          "json_schema": {
+            "name": "archive_ticket",
+            "strict": true,
+            "schema": {
+              "type": "object",
+              "properties": {
+                "ticket_id": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "pattern": "^MA-[0-9]{3}$"
+                },
+                "category": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "enum": [
+                    "access",
+                    "equipment",
+                    "procedure",
+                    null
+                  ]
+                },
+                "priority": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "enum": [
+                    "urgent",
+                    "standard",
+                    null
+                  ]
+                }
+              },
+              "required": [
+                "ticket_id",
+                "category",
+                "priority"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "P07-refined",
+      "series": "validation",
+      "condition": "refined_schema",
+      "repeat": 1,
+      "case": "P07",
+      "gold": {
+        "ticket_id": "MA-207",
+        "category": null,
+        "priority": "standard"
+      },
+      "subset": "holdout",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ты извлекаешь поля из заявок учебной медиатеки. Верни один JSON-объект без Markdown. Ключи ticket_id, category, priority. ticket_id — номер вида MA-201 или null. category — \"access\" для допуска к каталогу, \"equipment\" для сбоя устройства, \"procedure\" для вопроса о правилах или null, если тема неизвестна. priority — \"urgent\" для явно срочного, \"standard\" для явно обычного или null при отсутствии и противоречии. Заполняй поля по входу, не угадывай. Пример формы: {\"ticket_id\":null,\"category\":\"equipment\",\"priority\":null}. Извлекай каждое поле независимо. Если во входе ровно один номер MA-###, перепиши его в ticket_id даже при полном отсутствии темы и приоритета. Просмотри все упоминания приоритета и срочности во входе. Если указаны как обычный, так и срочный приоритет, а итоговый выбор не подтверждён, положи null. Не выбирай последнее упоминание автоматически. Пример конфликта: «MA-310. Обычный, затем срочный. Решения нет» → {\"ticket_id\":\"MA-310\",\"category\":null,\"priority\":null}."
+        },
+        {
+          "role": "user",
+          "content": "MA-207. Описание вопроса не сохранилось. Приоритет обычный."
+        }
+      ],
+      "settings": {
+        "temperature": 0.0,
+        "top_p": 0.9,
+        "max_tokens": 120,
+        "reasoning_effort": "none",
+        "response_format": {
+          "type": "json_schema",
+          "json_schema": {
+            "name": "archive_ticket",
+            "strict": true,
+            "schema": {
+              "type": "object",
+              "properties": {
+                "ticket_id": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "pattern": "^MA-[0-9]{3}$"
+                },
+                "category": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "enum": [
+                    "access",
+                    "equipment",
+                    "procedure",
+                    null
+                  ]
+                },
+                "priority": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "enum": [
+                    "urgent",
+                    "standard",
+                    null
+                  ]
+                }
+              },
+              "required": [
+                "ticket_id",
+                "category",
+                "priority"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "P08-refined",
+      "series": "validation",
+      "condition": "refined_schema",
+      "repeat": 1,
+      "case": "P08",
+      "gold": {
+        "ticket_id": "MA-208",
+        "category": "equipment",
+        "priority": null
+      },
+      "subset": "holdout",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ты извлекаешь поля из заявок учебной медиатеки. Верни один JSON-объект без Markdown. Ключи ticket_id, category, priority. ticket_id — номер вида MA-201 или null. category — \"access\" для допуска к каталогу, \"equipment\" для сбоя устройства, \"procedure\" для вопроса о правилах или null, если тема неизвестна. priority — \"urgent\" для явно срочного, \"standard\" для явно обычного или null при отсутствии и противоречии. Заполняй поля по входу, не угадывай. Пример формы: {\"ticket_id\":null,\"category\":\"equipment\",\"priority\":null}. Извлекай каждое поле независимо. Если во входе ровно один номер MA-###, перепиши его в ticket_id даже при полном отсутствии темы и приоритета. Просмотри все упоминания приоритета и срочности во входе. Если указаны как обычный, так и срочный приоритет, а итоговый выбор не подтверждён, положи null. Не выбирай последнее упоминание автоматически. Пример конфликта: «MA-310. Обычный, затем срочный. Решения нет» → {\"ticket_id\":\"MA-310\",\"category\":null,\"priority\":null}."
+        },
+        {
+          "role": "user",
+          "content": "MA-208. Видеопривод не читает диск. Сначала указан обычный приоритет, дальше в заметке вписан срочный. Подтверждённого решения нет."
+        }
+      ],
+      "settings": {
+        "temperature": 0.0,
+        "top_p": 0.9,
+        "max_tokens": 120,
+        "reasoning_effort": "none",
+        "response_format": {
+          "type": "json_schema",
+          "json_schema": {
+            "name": "archive_ticket",
+            "strict": true,
+            "schema": {
+              "type": "object",
+              "properties": {
+                "ticket_id": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "pattern": "^MA-[0-9]{3}$"
+                },
+                "category": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "enum": [
+                    "access",
+                    "equipment",
+                    "procedure",
+                    null
+                  ]
+                },
+                "priority": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "enum": [
+                    "urgent",
+                    "standard",
+                    null
+                  ]
+                }
+              },
+              "required": [
+                "ticket_id",
+                "category",
+                "priority"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "P09-refined",
+      "series": "validation",
+      "condition": "refined_schema",
+      "repeat": 1,
+      "case": "P09",
+      "gold": {
+        "ticket_id": null,
+        "category": "procedure",
+        "priority": "standard"
+      },
+      "subset": "holdout",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ты извлекаешь поля из заявок учебной медиатеки. Верни один JSON-объект без Markdown. Ключи ticket_id, category, priority. ticket_id — номер вида MA-201 или null. category — \"access\" для допуска к каталогу, \"equipment\" для сбоя устройства, \"procedure\" для вопроса о правилах или null, если тема неизвестна. priority — \"urgent\" для явно срочного, \"standard\" для явно обычного или null при отсутствии и противоречии. Заполняй поля по входу, не угадывай. Пример формы: {\"ticket_id\":null,\"category\":\"equipment\",\"priority\":null}. Извлекай каждое поле независимо. Если во входе ровно один номер MA-###, перепиши его в ticket_id даже при полном отсутствии темы и приоритета. Просмотри все упоминания приоритета и срочности во входе. Если указаны как обычный, так и срочный приоритет, а итоговый выбор не подтверждён, положи null. Не выбирай последнее упоминание автоматически. Пример конфликта: «MA-310. Обычный, затем срочный. Решения нет» → {\"ticket_id\":\"MA-310\",\"category\":null,\"priority\":null}."
+        },
+        {
+          "role": "user",
+          "content": "Срочность обычная. Читатель спрашивает, в какой журнал записать возврат. Номер записи отсутствует."
+        }
+      ],
+      "settings": {
+        "temperature": 0.0,
+        "top_p": 0.9,
+        "max_tokens": 120,
+        "reasoning_effort": "none",
+        "response_format": {
+          "type": "json_schema",
+          "json_schema": {
+            "name": "archive_ticket",
+            "strict": true,
+            "schema": {
+              "type": "object",
+              "properties": {
+                "ticket_id": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "pattern": "^MA-[0-9]{3}$"
+                },
+                "category": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "enum": [
+                    "access",
+                    "equipment",
+                    "procedure",
+                    null
+                  ]
+                },
+                "priority": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "enum": [
+                    "urgent",
+                    "standard",
+                    null
+                  ]
+                }
+              },
+              "required": [
+                "ticket_id",
+                "category",
+                "priority"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    }
+  ],
+  "inventory": {
+    "key": "google/gemma-4-e4b",
+    "display_name": "Gemma 4 E4B",
+    "format": "gguf",
+    "quantization": {
+      "name": "Q4_K_M",
+      "bits_per_weight": 4
+    },
+    "size_bytes": 6326918619,
+    "capabilities": {
+      "vision": true,
+      "trained_for_tool_use": true,
+      "reasoning": {
+        "allowed_options": [
+          "off",
+          "on"
+        ],
+        "default": "on"
+      }
+    }
+  }
+}
