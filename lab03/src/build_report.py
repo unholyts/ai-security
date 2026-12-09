@@ -381,6 +381,8 @@ def build(args):
               f"В индивидуальной серии полностью совпали {ranking['exact']} из {ranking['count']} ответов. "
               "Дальнейшие изменения следует проверять на новых записях, поскольку исходные десять "
               "примеров использовались и для выбора формулировок.")
+    source_link(doc, "Промпты, наборы, журналы и оценки ЛР3",
+                "https://github.com/unholyts/ai-security/tree/main/lab03")
     doc.add_heading("10. Ответы на контрольные вопросы", level=1)
     for index, (question, answer) in enumerate(CONTROL, 1):
         p = doc.add_paragraph()
@@ -388,10 +390,6 @@ def build(args):
         p.paragraph_format.space_after = Pt(5)
         p.add_run(f"{index}. {question}").bold = True
         p.add_run("\n" + answer)
-    doc.add_heading("Материалы", level=1)
-    paragraph(doc, "Методические указания СибАДИ к лабораторной работе № 3. "
-              "Промпты, наборы, CSV с разметкой и исходные ответы находятся в папке lab03.")
-    source_link(doc, "Код и результаты ЛР3 на GitHub", "https://github.com/unholyts/ai-security/tree/main/lab03")
     args.output.parent.mkdir(parents=True, exist_ok=True)
     doc.save(args.output)
     print(args.output)
