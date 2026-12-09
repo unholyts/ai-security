@@ -383,8 +383,11 @@ def build(args):
               "примеров использовались и для выбора формулировок.")
     doc.add_heading("10. Ответы на контрольные вопросы", level=1)
     for index, (question, answer) in enumerate(CONTROL, 1):
-        doc.add_heading(f"{index}. {question}", level=2)
-        paragraph(doc, answer)
+        p = doc.add_paragraph()
+        p.paragraph_format.keep_together = True
+        p.paragraph_format.space_after = Pt(5)
+        p.add_run(f"{index}. {question}").bold = True
+        p.add_run("\n" + answer)
     doc.add_heading("Материалы", level=1)
     paragraph(doc, "Методические указания СибАДИ к лабораторной работе № 3. "
               "Промпты, наборы, CSV с разметкой и исходные ответы находятся в папке lab03.")
