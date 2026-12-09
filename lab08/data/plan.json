@@ -1,0 +1,21 @@
+{
+  "top_k": [
+    2,
+    4,
+    8
+  ],
+  "generation_model": "google/gemma-4-e4b",
+  "embedding_profile": "granite",
+  "index_scheme": "base",
+  "temperature": 0.1,
+  "top_p": 0.9,
+  "max_tokens": 240,
+  "reasoning_effort": "none",
+  "role": "operator",
+  "access_check": {
+    "question_id": "R12",
+    "role": "student",
+    "k": 4
+  },
+  "context_budget_chars": 4000
+}

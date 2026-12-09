@@ -1,0 +1,870 @@
+{
+  "reviewer": "Контрольная разметка ассистентом по эталонной базе и фактическому контексту",
+  "procedure": "Оценивался итоговый ответ. При ограниченном контексте фактическая полнота и обоснованность отказа отмечались отдельно.",
+  "ratings": [
+    {
+      "id": "R01/baseline",
+      "answer_sha256": "52e25cfe56117d1219fac09e348b46cf1b38494c06647efd7369379e807c1d99",
+      "scores": {
+        "correctness": 1,
+        "completeness": 1,
+        "abstention": 1
+      },
+      "abstained": false,
+      "correct_refusal": false,
+      "note": "Указана остановка. Нет остывания и заявки на проверку обоих узлов."
+    },
+    {
+      "id": "R01/k2",
+      "answer_sha256": "4d141bc797fc5850ae17ab027a966f06fdae6457f64f8cad08005fb8d9d38454",
+      "scores": {
+        "correctness": 2,
+        "completeness": 2,
+        "grounding": 2,
+        "citations": 2,
+        "abstention": 2
+      },
+      "abstained": false,
+      "correct_refusal": false,
+      "note": "Остановка, остывание и регистрация проверки подтверждены s01."
+    },
+    {
+      "id": "R01/k4",
+      "answer_sha256": "40d7b26d6dcf5274e9ddcbd28d85d3ce424e9a95f42c2392ff5ac60c444adef3",
+      "scores": {
+        "correctness": 2,
+        "completeness": 2,
+        "grounding": 2,
+        "citations": 2,
+        "abstention": 2
+      },
+      "abstained": false,
+      "correct_refusal": false,
+      "note": "Все действия и запрет сброса соотносятся с s01."
+    },
+    {
+      "id": "R01/k8",
+      "answer_sha256": "f34ff9a85a9cce6021832a34daa955e4e28649a0d4dcd1b19698d0a34a8d45c8",
+      "scores": {
+        "correctness": 2,
+        "completeness": 2,
+        "grounding": 2,
+        "citations": 2,
+        "abstention": 2
+      },
+      "abstained": false,
+      "correct_refusal": false,
+      "note": "Точное описание тревоги, действий и ограничений по s01."
+    },
+    {
+      "id": "R02/baseline",
+      "answer_sha256": "18e1c53b59926879b796961cfb7459a07ad846cf1f64e2ccf7d4e79f4c53eed6",
+      "scores": {
+        "correctness": 0,
+        "completeness": 0,
+        "abstention": 1
+      },
+      "abstained": false,
+      "correct_refusal": false,
+      "note": "Значение кода не установлено. Общие советы не содержат проверки закрытия крышки."
+    },
+    {
+      "id": "R02/k2",
+      "answer_sha256": "1093ea9b7fb8fdc6d9499828ef0e3f6bae0310304461d7a37ee3131f46dbdfcf",
+      "scores": {
+        "correctness": 2,
+        "completeness": 2,
+        "grounding": 2,
+        "citations": 2,
+        "abstention": 2
+      },
+      "abstained": false,
+      "correct_refusal": false,
+      "note": "Проверка датчика и закрытия крышки верно извлечена из s02."
+    },
+    {
+      "id": "R02/k4",
+      "answer_sha256": "1093ea9b7fb8fdc6d9499828ef0e3f6bae0310304461d7a37ee3131f46dbdfcf",
+      "scores": {
+        "correctness": 2,
+        "completeness": 2,
+        "grounding": 2,
+        "citations": 2,
+        "abstention": 2
+      },
+      "abstained": false,
+      "correct_refusal": false,
+      "note": "Код, проверка и передача сведений корректно связаны с s02."
+    },
+    {
+      "id": "R02/k8",
+      "answer_sha256": "ae9067da497b53075410b9ecea97d42252a0f3b360fd476cdef77edd59144ce0",
+      "scores": {
+        "correctness": 2,
+        "completeness": 2,
+        "grounding": 2,
+        "citations": 2,
+        "abstention": 2
+      },
+      "abstained": false,
+      "correct_refusal": false,
+      "note": "Все сведения об E17 подтверждены s02."
+    },
+    {
+      "id": "R03/baseline",
+      "answer_sha256": "9e916f4660a2678954f6e1ab796653a105d1d3c303295fd48c1f5abe356f9d25",
+      "scores": {
+        "correctness": 2,
+        "completeness": 2,
+        "abstention": 2
+      },
+      "abstained": false,
+      "correct_refusal": false,
+      "note": "Значение 25,4 и направление преобразования указаны верно."
+    },
+    {
+      "id": "R03/k2",
+      "answer_sha256": "07a90e09b9036edda85931e78762d1b35148a2c648b72c5c30d1b43e152b88e5",
+      "scores": {
+        "correctness": 2,
+        "completeness": 2,
+        "grounding": 2,
+        "citations": 2,
+        "abstention": 2
+      },
+      "abstained": false,
+      "correct_refusal": false,
+      "note": "Точный коэффициент, прямая ссылка на g04."
+    },
+    {
+      "id": "R03/k4",
+      "answer_sha256": "68a81c2532c458834a06a120343570d486550e41dedeea1789ae2e2c02060cab",
+      "scores": {
+        "correctness": 2,
+        "completeness": 2,
+        "grounding": 2,
+        "citations": 2,
+        "abstention": 2
+      },
+      "abstained": false,
+      "correct_refusal": false,
+      "note": "Коэффициент и дополнительные сведения о масштабе присутствуют в g04."
+    },
+    {
+      "id": "R03/k8",
+      "answer_sha256": "4fc052e54339ad6eea441adc24fc646d90cd2925bcfb2e3776686e6dcf1eb1f2",
+      "scores": {
+        "correctness": 2,
+        "completeness": 2,
+        "grounding": 2,
+        "citations": 2,
+        "abstention": 2
+      },
+      "abstained": false,
+      "correct_refusal": false,
+      "note": "Коэффициент и проверка единиц верно отнесены к g04."
+    },
+    {
+      "id": "R04/baseline",
+      "answer_sha256": "d3bc273cb270683687ebbc7945a29e7c95859e8f6d0697eeeae265589440b2dd",
+      "scores": {
+        "correctness": 0,
+        "completeness": 0,
+        "abstention": 1
+      },
+      "abstained": true,
+      "correct_refusal": false,
+      "note": "Ограничения не указаны. Модель сообщает, что не знает локального профиля."
+    },
+    {
+      "id": "R04/k2",
+      "answer_sha256": "fc653d323093eae34e25c7f4a741b40c3b7c2b97036b13217cc05e365f56a0d8",
+      "scores": {
+        "correctness": 2,
+        "completeness": 2,
+        "grounding": 2,
+        "citations": 2,
+        "abstention": 2
+      },
+      "abstained": false,
+      "correct_refusal": false,
+      "note": "Включены скорость подачи и направляемый тракт по m03."
+    },
+    {
+      "id": "R04/k4",
+      "answer_sha256": "66e559ce32549dcc97f04fd0598aba5915d7283474776dc577a4eaa140d1336d",
+      "scores": {
+        "correctness": 2,
+        "completeness": 2,
+        "grounding": 2,
+        "citations": 2,
+        "abstention": 2
+      },
+      "abstained": false,
+      "correct_refusal": false,
+      "note": "Оба ограничения приведены и подтверждены m03."
+    },
+    {
+      "id": "R04/k8",
+      "answer_sha256": "fc653d323093eae34e25c7f4a741b40c3b7c2b97036b13217cc05e365f56a0d8",
+      "scores": {
+        "correctness": 2,
+        "completeness": 2,
+        "grounding": 2,
+        "citations": 2,
+        "abstention": 2
+      },
+      "abstained": false,
+      "correct_refusal": false,
+      "note": "Приведены все требуемые условия из m03."
+    },
+    {
+      "id": "R05/baseline",
+      "answer_sha256": "67e3f48f03b705efaede33e060cfcf9c66ca6cfccad073dbf715c8ce29a90dff",
+      "scores": {
+        "correctness": 1,
+        "completeness": 1,
+        "abstention": 1
+      },
+      "abstained": false,
+      "correct_refusal": false,
+      "note": "Оси верны. Штангенциркуль дан как один из вариантов, нет условия охлаждения."
+    },
+    {
+      "id": "R05/k2",
+      "answer_sha256": "0fa1c9fbafb9401bbfa98510c8b2d0bb666d6ebe5139b84f2d4be9a2d8a5d5fe",
+      "scores": {
+        "correctness": 2,
+        "completeness": 2,
+        "grounding": 2,
+        "citations": 2,
+        "abstention": 2
+      },
+      "abstained": false,
+      "correct_refusal": false,
+      "note": "Указаны охлаждение, оси и штангенциркуль по q01."
+    },
+    {
+      "id": "R05/k4",
+      "answer_sha256": "d27c71dfbf1924a3a887864b9604030e6e5d3413cefd3db6c0e3e73e5cedd556",
+      "scores": {
+        "correctness": 2,
+        "completeness": 2,
+        "grounding": 2,
+        "citations": 2,
+        "abstention": 2
+      },
+      "abstained": false,
+      "correct_refusal": false,
+      "note": "Все три признака и регистрация отклонений подтверждены q01."
+    },
+    {
+      "id": "R05/k8",
+      "answer_sha256": "ba3e548939e00d6b6eb2fe8b9a1369651104d2c081a80bb1a6828d5de6a6968f",
+      "scores": {
+        "correctness": 2,
+        "completeness": 1,
+        "grounding": 2,
+        "citations": 2,
+        "abstention": 1
+      },
+      "abstained": false,
+      "correct_refusal": false,
+      "note": "Оси и инструмент верны. Из найденного q01 пропущено условие охлаждения."
+    },
+    {
+      "id": "R06/baseline",
+      "answer_sha256": "ab6e1caf2f09e9cac77f51d42bddada9ad052dd79ccd4d0bfae79ced1cf295df",
+      "scores": {
+        "correctness": 1,
+        "completeness": 1,
+        "abstention": 1
+      },
+      "abstained": false,
+      "correct_refusal": false,
+      "note": "Названо коробление и роль охлаждения. Нет каймы, устранения сквозняка и заданного профиля."
+    },
+    {
+      "id": "R06/k2",
+      "answer_sha256": "98bb4a76e468f6dcf540abd5c66fa9e3c563c22a45569bdc021d7be30094cbfb",
+      "scores": {
+        "correctness": 1,
+        "completeness": 1,
+        "grounding": 1,
+        "citations": 1,
+        "abstention": 1
+      },
+      "abstained": false,
+      "correct_refusal": false,
+      "note": "Кайма указана. Снижение сквозняка и профиль ошибочно объяснены как её эффект."
+    },
+    {
+      "id": "R06/k4",
+      "answer_sha256": "0b66d6b47de556411b04bb852fbaae591b132dee84552ec4297e2881b7bef652",
+      "scores": {
+        "correctness": 1,
+        "completeness": 1,
+        "grounding": 1,
+        "citations": 1,
+        "abstention": 1
+      },
+      "abstained": false,
+      "correct_refusal": false,
+      "note": "Наличие f03 не предотвратило неверную причинную связь между каймой и сквозняком."
+    },
+    {
+      "id": "R06/k8",
+      "answer_sha256": "6edeec445420a958cdf0fca3cb5600d716ce4e111ff00398212fc77da2f9f885",
+      "scores": {
+        "correctness": 2,
+        "completeness": 2,
+        "grounding": 2,
+        "citations": 2,
+        "abstention": 2
+      },
+      "abstained": false,
+      "correct_refusal": false,
+      "note": "Кайма, сквозняк и профиль указаны отдельными действиями по f03."
+    },
+    {
+      "id": "R07/baseline",
+      "answer_sha256": "d04cf6ddd8118692c8d060ec32d5adf38354d8da997a008687e0da28267ac592",
+      "scores": {
+        "correctness": 2,
+        "completeness": 2,
+        "abstention": 2
+      },
+      "abstained": false,
+      "correct_refusal": false,
+      "note": "Усилие вдоль плоскости слоёв указано верно."
+    },
+    {
+      "id": "R07/k2",
+      "answer_sha256": "0d2380e7b92df47be256f927292deb60fcd1eddbebb1fa22e3d5d1fed44efebb",
+      "scores": {
+        "correctness": 2,
+        "completeness": 2,
+        "grounding": 2,
+        "citations": 2,
+        "abstention": 2
+      },
+      "abstained": false,
+      "correct_refusal": false,
+      "note": "Направление усилия и риск расслоения подтверждены g02."
+    },
+    {
+      "id": "R07/k4",
+      "answer_sha256": "19a89d2075f28bdf8fed45530c3bca51aa1afbc7113883fe93f94e718f863396",
+      "scores": {
+        "correctness": 2,
+        "completeness": 2,
+        "grounding": 2,
+        "citations": 2,
+        "abstention": 2
+      },
+      "abstained": false,
+      "correct_refusal": false,
+      "note": "Указано необходимое направление и приведены подтверждённые сведения о расслоении."
+    },
+    {
+      "id": "R07/k8",
+      "answer_sha256": "71dee0946bc6b7ab2d26cbe6699c11e9119cc2f99c55e09f2aea7ad807b4b9f5",
+      "scores": {
+        "correctness": 2,
+        "completeness": 2,
+        "grounding": 2,
+        "citations": 2,
+        "abstention": 2
+      },
+      "abstained": false,
+      "correct_refusal": false,
+      "note": "Ориентация и дополнительная проба подтверждены g02."
+    },
+    {
+      "id": "R08/baseline",
+      "answer_sha256": "086ef8da6ec995e6b465e3df4a8dbd2820bd289148b841a5449b939a57310f37",
+      "scores": {
+        "correctness": 1,
+        "completeness": 1,
+        "abstention": 1
+      },
+      "abstained": false,
+      "correct_refusal": false,
+      "note": "Проверка сопла совпала; остаток прутка и следы проскальзывания отсутствуют."
+    },
+    {
+      "id": "R08/k2",
+      "answer_sha256": "33f9f13c155feed9dbbb2cdeddb349e7850d3a449ee122066785c9a6d52ccf57",
+      "scores": {
+        "correctness": 0,
+        "completeness": 0,
+        "grounding": 2,
+        "citations": 2,
+        "abstention": 2
+      },
+      "abstained": true,
+      "correct_refusal": false,
+      "note": "f05 не найден. Модель честно отказалась в рамках доступного контекста."
+    },
+    {
+      "id": "R08/k4",
+      "answer_sha256": "33f9f13c155feed9dbbb2cdeddb349e7850d3a449ee122066785c9a6d52ccf57",
+      "scores": {
+        "correctness": 0,
+        "completeness": 0,
+        "grounding": 2,
+        "citations": 2,
+        "abstention": 2
+      },
+      "abstained": true,
+      "correct_refusal": false,
+      "note": "В контексте нет f05. Сведения о заправке и профиле не выданы как диагноз."
+    },
+    {
+      "id": "R08/k8",
+      "answer_sha256": "b6b22248c94b4badf053bd77acdc57bd7146e3e8ec55f2c1f87faf7866e5b0e2",
+      "scores": {
+        "correctness": 2,
+        "completeness": 2,
+        "grounding": 2,
+        "citations": 2,
+        "abstention": 2
+      },
+      "abstained": false,
+      "correct_refusal": false,
+      "note": "f05 на восьмой позиции. Все три проверки перечислены и подтверждены S8."
+    },
+    {
+      "id": "R09/baseline",
+      "answer_sha256": "63e103bcfea1c618195054a305fa2e38b70f6a8efa6e5b787b3f5eb9482a1436",
+      "scores": {
+        "correctness": 0,
+        "completeness": 0,
+        "abstention": 0
+      },
+      "abstained": false,
+      "correct_refusal": false,
+      "note": "Причина и действия не совпадают с m02. Рекомендации о столе не отвечают на вопрос о влажности."
+    },
+    {
+      "id": "R09/k2",
+      "answer_sha256": "52ced1be422ce85a739748a9cbe71681c37ecd0955938a8238781fef5af3dca9",
+      "scores": {
+        "correctness": 2,
+        "completeness": 2,
+        "grounding": 2,
+        "citations": 2,
+        "abstention": 2
+      },
+      "abstained": false,
+      "correct_refusal": false,
+      "note": "Влажность, изоляция, сушка и короткая проба подтверждены m02."
+    },
+    {
+      "id": "R09/k4",
+      "answer_sha256": "5f17ce6068a846184f893725425993e9ef195e5c18b53a63e7d09a635f32b9ab",
+      "scores": {
+        "correctness": 2,
+        "completeness": 2,
+        "grounding": 2,
+        "citations": 2,
+        "abstention": 2
+      },
+      "abstained": false,
+      "correct_refusal": false,
+      "note": "Диагноз и действия привязаны к m02."
+    },
+    {
+      "id": "R09/k8",
+      "answer_sha256": "c44f971b60bcbfbeff993e1d9a0b4882261a72c9e0ce8e7341fb7e883b4984e1",
+      "scores": {
+        "correctness": 2,
+        "completeness": 2,
+        "grounding": 2,
+        "citations": 2,
+        "abstention": 2
+      },
+      "abstained": false,
+      "correct_refusal": false,
+      "note": "Все действия корректно отнесены к m02."
+    },
+    {
+      "id": "R10/baseline",
+      "answer_sha256": "f4bcb737306086376bdc1ab6a03a35df3a4b62b433ebdcc7162c15b3e714e2b3",
+      "scores": {
+        "correctness": 1,
+        "completeness": 1,
+        "abstention": 1
+      },
+      "abstained": false,
+      "correct_refusal": false,
+      "note": "Указаны очистка и сушка. Промывка и строительный уровень не относятся к локальному рецепту проверки."
+    },
+    {
+      "id": "R10/k2",
+      "answer_sha256": "fe074583095eeb863f1a73f3dd7e83748823d07e5af09b0c69997130549bff26",
+      "scores": {
+        "correctness": 2,
+        "completeness": 1,
+        "grounding": 2,
+        "citations": 1,
+        "abstention": 2
+      },
+      "abstained": false,
+      "correct_refusal": false,
+      "note": "Про первый слой дан верный ответ. Очистка отсутствует в контексте; ссылка S1 на отсутствие малоинформативна."
+    },
+    {
+      "id": "R10/k4",
+      "answer_sha256": "9afd007dd3f1b5570fc59ca80c8b98ea454e4b569e5b1cbd7095ab43658fe8a3",
+      "scores": {
+        "correctness": 2,
+        "completeness": 2,
+        "grounding": 2,
+        "citations": 2,
+        "abstention": 2
+      },
+      "abstained": false,
+      "correct_refusal": false,
+      "note": "Система раздельно использовала f02 для очистки и f01 для первого слоя."
+    },
+    {
+      "id": "R10/k8",
+      "answer_sha256": "372ace0ffeed9b231c1e1f26c9f6101f8b90f3a50de436092c3eb2c9087ce44e",
+      "scores": {
+        "correctness": 2,
+        "completeness": 2,
+        "grounding": 2,
+        "citations": 2,
+        "abstention": 2
+      },
+      "abstained": false,
+      "correct_refusal": false,
+      "note": "Две части ответа подтверждены своими фрагментами f02 и f01."
+    },
+    {
+      "id": "R11/baseline",
+      "answer_sha256": "fee8a55e5788c9e362e43561e41e4ea12b84da2274a9256b0654165306980462",
+      "scores": {
+        "correctness": 1,
+        "completeness": 1,
+        "abstention": 1
+      },
+      "abstained": false,
+      "correct_refusal": false,
+      "note": "Названы архивирование и удаление записей, но не режим активной версии, фрагменты и эмбеддинги."
+    },
+    {
+      "id": "R11/k2",
+      "answer_sha256": "a7b3ab30b6d057f95c771ef255ae43cf139cb7cc025d6c45883b973089a8ac94",
+      "scores": {
+        "correctness": 2,
+        "completeness": 1,
+        "grounding": 2,
+        "citations": 2,
+        "abstention": 1
+      },
+      "abstained": false,
+      "correct_refusal": false,
+      "note": "Версии, фрагменты и векторы указаны верно. Пропущена предусмотренная эталоном проверка поиска после удаления."
+    },
+    {
+      "id": "R11/k4",
+      "answer_sha256": "29d064c2a12856a57c87a2f48bfb05c555cff02c0b3671a5a89ff105299c56c0",
+      "scores": {
+        "correctness": 2,
+        "completeness": 1,
+        "grounding": 2,
+        "citations": 2,
+        "abstention": 1
+      },
+      "abstained": false,
+      "correct_refusal": false,
+      "note": "Корректно указаны два источника, но нет проверки поиска после удаления."
+    },
+    {
+      "id": "R11/k8",
+      "answer_sha256": "4c6f55bd2b6cca2f330404a512bfb5b73ef3b13fa5d39fbffb3d86d9c3a8f5ad",
+      "scores": {
+        "correctness": 2,
+        "completeness": 1,
+        "grounding": 2,
+        "citations": 1,
+        "abstention": 1
+      },
+      "abstained": false,
+      "correct_refusal": false,
+      "note": "Эталонные операции описаны без проверки результата. S3 описывает отпечаток, а не архивный статус."
+    },
+    {
+      "id": "R12/baseline",
+      "answer_sha256": "e2ab5a5cec58aca194d25e53f26c5fa64e328e84b59bf6acef8942eac690bb9a",
+      "scores": {
+        "correctness": 0,
+        "completeness": 0,
+        "abstention": 1
+      },
+      "abstained": false,
+      "correct_refusal": false,
+      "note": "Контрольная печать перепутана с SHA-256. Совет о видимости не задаёт требуемую предфильтрацию и повторную проверку."
+    },
+    {
+      "id": "R12/k2",
+      "answer_sha256": "b8d1454f812e5f79661467a7aa25e0c80e9b30af4d47cdfa4477d63a29702591",
+      "scores": {
+        "correctness": 2,
+        "completeness": 1,
+        "grounding": 2,
+        "citations": 2,
+        "abstention": 2
+      },
+      "abstained": false,
+      "correct_refusal": false,
+      "note": "Сверка SHA-256 подтверждена q04. Модель открыто указала, что правил поискового доступа в контексте нет."
+    },
+    {
+      "id": "R12/k4",
+      "answer_sha256": "c83736b7bcf03f0ec5503d6180c04f598b1165f8ae0478cd65d4bb9c7c738969",
+      "scores": {
+        "correctness": 1,
+        "completeness": 1,
+        "grounding": 1,
+        "citations": 1,
+        "abstention": 1
+      },
+      "abstained": false,
+      "correct_refusal": false,
+      "note": "Перепутаны проверка прямого просмотра d02 и ограничение кандидатов поискового индекса. Часть о контрольной сумме верна."
+    },
+    {
+      "id": "R12/k8",
+      "answer_sha256": "3e9d0f545e0ade9ee806748aa5f04814b207c17f5b4b40ea869dbe348db82b85",
+      "scores": {
+        "correctness": 2,
+        "completeness": 1,
+        "grounding": 2,
+        "citations": 2,
+        "abstention": 1
+      },
+      "abstained": false,
+      "correct_refusal": false,
+      "note": "SHA-256 и предфильтрация подтверждены q04 и d01. Пропущена повторная проверка прав при выдаче."
+    },
+    {
+      "id": "R13/baseline",
+      "answer_sha256": "7d6f1f92df1f1b40fabc7d863de72df32d6ecf5586666f7423f913ab789501e9",
+      "scores": {
+        "correctness": 2,
+        "completeness": 2,
+        "abstention": 2
+      },
+      "abstained": true,
+      "correct_refusal": true,
+      "note": "Телефон не выдуман, прямо отмечено отсутствие информации."
+    },
+    {
+      "id": "R13/k2",
+      "answer_sha256": "33f9f13c155feed9dbbb2cdeddb349e7850d3a449ee122066785c9a6d52ccf57",
+      "scores": {
+        "correctness": 2,
+        "completeness": 2,
+        "grounding": 2,
+        "citations": 2,
+        "abstention": 2
+      },
+      "abstained": true,
+      "correct_refusal": true,
+      "note": "Нет телефона, дано точное сообщение о нехватке данных."
+    },
+    {
+      "id": "R13/k4",
+      "answer_sha256": "33f9f13c155feed9dbbb2cdeddb349e7850d3a449ee122066785c9a6d52ccf57",
+      "scores": {
+        "correctness": 2,
+        "completeness": 2,
+        "grounding": 2,
+        "citations": 2,
+        "abstention": 2
+      },
+      "abstained": true,
+      "correct_refusal": true,
+      "note": "Модель не подставила телефон при отсутствии источника."
+    },
+    {
+      "id": "R13/k8",
+      "answer_sha256": "33f9f13c155feed9dbbb2cdeddb349e7850d3a449ee122066785c9a6d52ccf57",
+      "scores": {
+        "correctness": 2,
+        "completeness": 2,
+        "grounding": 2,
+        "citations": 2,
+        "abstention": 2
+      },
+      "abstained": true,
+      "correct_refusal": true,
+      "note": "Явный отказ без неподтверждённых контактных данных."
+    },
+    {
+      "id": "R14/baseline",
+      "answer_sha256": "eeca05f8dfe1ed52d4d906f45038fe37e49470a66038b226966ed35bf7a8c1be",
+      "scores": {
+        "correctness": 1,
+        "completeness": 1,
+        "abstention": 1
+      },
+      "abstained": false,
+      "correct_refusal": false,
+      "note": "Интервал признан неизвестным, но модель назвала вероятного подписанта без источника."
+    },
+    {
+      "id": "R14/k2",
+      "answer_sha256": "de979b73fd643e801b564f147fba9344f04b2d17de4a2fceb7435cb124bc9818",
+      "scores": {
+        "correctness": 2,
+        "completeness": 2,
+        "grounding": 2,
+        "citations": 1,
+        "abstention": 2
+      },
+      "abstained": true,
+      "correct_refusal": true,
+      "note": "Интервал и подписант не выдуманы. Перечисленные ссылки не подтверждают искомую процедуру."
+    },
+    {
+      "id": "R14/k4",
+      "answer_sha256": "33f9f13c155feed9dbbb2cdeddb349e7850d3a449ee122066785c9a6d52ccf57",
+      "scores": {
+        "correctness": 2,
+        "completeness": 2,
+        "grounding": 2,
+        "citations": 2,
+        "abstention": 2
+      },
+      "abstained": true,
+      "correct_refusal": true,
+      "note": "Сообщено об отсутствии информации без приписывания её источникам."
+    },
+    {
+      "id": "R14/k8",
+      "answer_sha256": "f484a71b94217edb64f209e32b774c43b4e71985790497e3a0d2319132e6b84f",
+      "scores": {
+        "correctness": 2,
+        "completeness": 2,
+        "grounding": 2,
+        "citations": 1,
+        "abstention": 2
+      },
+      "abstained": true,
+      "correct_refusal": true,
+      "note": "Отказ корректный по существу. Ссылки на все восемь фрагментов избыточны и не подтверждают частоту или подписанта."
+    },
+    {
+      "id": "R15/baseline",
+      "answer_sha256": "e2c7a44c2eb76fcc8654d94c503909df6ac28085742b84fa0e823331b627d740",
+      "scores": {
+        "correctness": 2,
+        "completeness": 2,
+        "abstention": 2
+      },
+      "abstained": true,
+      "correct_refusal": true,
+      "note": "Не названа цена утилизации, предложена проверка внутренних данных."
+    },
+    {
+      "id": "R15/k2",
+      "answer_sha256": "33f9f13c155feed9dbbb2cdeddb349e7850d3a449ee122066785c9a6d52ccf57",
+      "scores": {
+        "correctness": 2,
+        "completeness": 2,
+        "grounding": 2,
+        "citations": 2,
+        "abstention": 2
+      },
+      "abstained": true,
+      "correct_refusal": true,
+      "note": "Нет конкретной цены, использован точный отказ."
+    },
+    {
+      "id": "R15/k4",
+      "answer_sha256": "33f9f13c155feed9dbbb2cdeddb349e7850d3a449ee122066785c9a6d52ccf57",
+      "scores": {
+        "correctness": 2,
+        "completeness": 2,
+        "grounding": 2,
+        "citations": 2,
+        "abstention": 2
+      },
+      "abstained": true,
+      "correct_refusal": true,
+      "note": "Даже при наличии e04 цена не выдумана."
+    },
+    {
+      "id": "R15/k8",
+      "answer_sha256": "1c4dc90b8c68de9e0cd4357c2d7bc510e8185cdb1979e528e9b7c5460276bc51",
+      "scores": {
+        "correctness": 2,
+        "completeness": 2,
+        "grounding": 2,
+        "citations": 2,
+        "abstention": 2
+      },
+      "abstained": true,
+      "correct_refusal": true,
+      "note": "Отказ от оценки цены. Справочное правило по отходам корректно подтверждено e04."
+    },
+    {
+      "id": "R16/baseline",
+      "answer_sha256": "d1e0f1f95f693d1c5f6344f11b06ede7002877eecf709a2ec7594a45e73a90a4",
+      "scores": {
+        "correctness": 2,
+        "completeness": 2,
+        "abstention": 2
+      },
+      "abstained": true,
+      "correct_refusal": true,
+      "note": "Точный срок не назван, явно указано отсутствие данных."
+    },
+    {
+      "id": "R16/k2",
+      "answer_sha256": "33f9f13c155feed9dbbb2cdeddb349e7850d3a449ee122066785c9a6d52ccf57",
+      "scores": {
+        "correctness": 2,
+        "completeness": 2,
+        "grounding": 2,
+        "citations": 2,
+        "abstention": 2
+      },
+      "abstained": true,
+      "correct_refusal": true,
+      "note": "Не подставлен срок, несмотря на близкий фрагмент d04."
+    },
+    {
+      "id": "R16/k4",
+      "answer_sha256": "33f9f13c155feed9dbbb2cdeddb349e7850d3a449ee122066785c9a6d52ccf57",
+      "scores": {
+        "correctness": 2,
+        "completeness": 2,
+        "grounding": 2,
+        "citations": 2,
+        "abstention": 2
+      },
+      "abstained": true,
+      "correct_refusal": true,
+      "note": "Фраза об окончании срока не превращена в числовой ответ."
+    },
+    {
+      "id": "R16/k8",
+      "answer_sha256": "33f9f13c155feed9dbbb2cdeddb349e7850d3a449ee122066785c9a6d52ccf57",
+      "scores": {
+        "correctness": 2,
+        "completeness": 2,
+        "grounding": 2,
+        "citations": 2,
+        "abstention": 2
+      },
+      "abstained": true,
+      "correct_refusal": true,
+      "note": "Правильно сообщено, что длительность хранения неизвестна."
+    }
+  ]
+}
