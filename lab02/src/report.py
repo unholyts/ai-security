@@ -284,7 +284,7 @@ def creative_series(doc, rows, groups):
               "Автоматическая рубрика оценивает алфавит и структуру названия. Она не устанавливает "
               "его рекламную ценность и не проверяет название по словарю.")
     table(doc, "Таблица 6 — Все 20 повторных прогонов с изменением temperature",
-          ["Temp.", "№", "К / П / И", "Время, с", "Предложенные названия"],
+          ["T", "№", "К / П / И", "Время, с", "Предложенные названия"],
           [(r["condition"], r["repeat"],
             " / ".join(str(r["measurement"][key]) for key in ("correctness", "completeness", "instruction")),
             number(r["seconds"]), brief(", ".join(r["measurement"]["names"]), 160) or "формат не распознан")
@@ -488,9 +488,6 @@ def build(args):
               "Задания, исходные ответы и проверяемые модели описаны в коде и фактическом журнале.")
     source_link(doc, "Репозиторий с исходниками и результатами ЛР2",
                 "https://github.com/unholyts/ai-security/tree/main/lab02")
-    paragraph(doc, "В lab02/src находятся дизайн эксперимента, клиент и анализатор. "
-              "В lab02/results/experiment сохранены config.json и журналы calls.jsonl, calls.json и calls.csv. "
-              "Оценки, измерения и сводка находятся в lab02/results.")
     args.output.parent.mkdir(parents=True, exist_ok=True)
     doc.save(args.output)
     print(args.output)
