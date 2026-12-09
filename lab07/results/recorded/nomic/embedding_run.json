@@ -1,0 +1,703 @@
+{
+  "started_at": "2026-12-10T00:09:49+06:00",
+  "profile": "nomic",
+  "model": {
+    "model": "text-embedding-nomic-embed-text-v1.5",
+    "document_prefix": "search_document: ",
+    "query_prefix": "search_query: "
+  },
+  "base_url": "http://127.0.0.1:1235",
+  "fingerprint": {
+    "corpus.jsonl": "5172131a97ae9566eefe6ff75c05e24bc791329f82d441c62b091b7e103d4e2b",
+    "queries.jsonl": "6942bd97ef38daa06b24232112a90fd9dd50d3fa28ec2d422f022b19e74aef7d",
+    "long_sources.jsonl": "ba4a47878c04c3027e87bb6ad1f2f429996130894cf6a1bf3d6511e3bbf86084",
+    "chunk_queries.jsonl": "c242c1be326dd2a7930020e3ea1acbbbbf2b2eba3ffaec98c1b744c29f85f595",
+    "plan.json": "f4d35c30357053dcc414c63aa76bbda6bc8cb191e7239bf225bc513ea179c6e1"
+  },
+  "warmup": {
+    "ms": 819.8584999990999,
+    "count": 1,
+    "dimension": 768,
+    "served_model": "text-embedding-nomic-embed-text-v1.5",
+    "usage": {
+      "prompt_tokens": 0,
+      "total_tokens": 0
+    }
+  },
+  "schemes": [
+    "base"
+  ],
+  "logs": {
+    "base": {
+      "build_ms": 3623.5277999985556,
+      "shape": [
+        40,
+        768
+      ],
+      "batches": [
+        {
+          "ms": 1196.851400000014,
+          "count": 8,
+          "dimension": 768,
+          "served_model": "text-embedding-nomic-embed-text-v1.5",
+          "usage": {
+            "prompt_tokens": 0,
+            "total_tokens": 0
+          },
+          "ids": [
+            "f01",
+            "f02",
+            "f03",
+            "f04",
+            "f05",
+            "s01",
+            "s02",
+            "s03"
+          ]
+        },
+        {
+          "ms": 676.9698999996763,
+          "count": 8,
+          "dimension": 768,
+          "served_model": "text-embedding-nomic-embed-text-v1.5",
+          "usage": {
+            "prompt_tokens": 0,
+            "total_tokens": 0
+          },
+          "ids": [
+            "s04",
+            "s05",
+            "m01",
+            "m02",
+            "m03",
+            "m04",
+            "m05",
+            "g01"
+          ]
+        },
+        {
+          "ms": 600.0278999999864,
+          "count": 8,
+          "dimension": 768,
+          "served_model": "text-embedding-nomic-embed-text-v1.5",
+          "usage": {
+            "prompt_tokens": 0,
+            "total_tokens": 0
+          },
+          "ids": [
+            "g02",
+            "g03",
+            "g04",
+            "g05",
+            "z01",
+            "z02",
+            "z03",
+            "z04"
+          ]
+        },
+        {
+          "ms": 538.0736999977671,
+          "count": 8,
+          "dimension": 768,
+          "served_model": "text-embedding-nomic-embed-text-v1.5",
+          "usage": {
+            "prompt_tokens": 0,
+            "total_tokens": 0
+          },
+          "ids": [
+            "z05",
+            "q01",
+            "q02",
+            "q03",
+            "q04",
+            "q05",
+            "d01",
+            "d02"
+          ]
+        },
+        {
+          "ms": 606.9841999997152,
+          "count": 8,
+          "dimension": 768,
+          "served_model": "text-embedding-nomic-embed-text-v1.5",
+          "usage": {
+            "prompt_tokens": 0,
+            "total_tokens": 0
+          },
+          "ids": [
+            "d03",
+            "d04",
+            "d05",
+            "e01",
+            "e02",
+            "e03",
+            "e04",
+            "e05"
+          ]
+        }
+      ]
+    },
+    "queries_base": {
+      "q01": {
+        "calls": [
+          {
+            "ms": 468.90780000103405,
+            "count": 1,
+            "dimension": 768,
+            "served_model": "text-embedding-nomic-embed-text-v1.5",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 411.2163999998302,
+            "count": 1,
+            "dimension": 768,
+            "served_model": "text-embedding-nomic-embed-text-v1.5",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 448.1344999985595,
+            "count": 1,
+            "dimension": 768,
+            "served_model": "text-embedding-nomic-embed-text-v1.5",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        ],
+        "max_abs_delta": 0.0
+      },
+      "q02": {
+        "calls": [
+          {
+            "ms": 406.4951000000292,
+            "count": 1,
+            "dimension": 768,
+            "served_model": "text-embedding-nomic-embed-text-v1.5",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 412.7853000027244,
+            "count": 1,
+            "dimension": 768,
+            "served_model": "text-embedding-nomic-embed-text-v1.5",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 394.68719999786117,
+            "count": 1,
+            "dimension": 768,
+            "served_model": "text-embedding-nomic-embed-text-v1.5",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        ],
+        "max_abs_delta": 0.0
+      },
+      "q03": {
+        "calls": [
+          {
+            "ms": 407.24539999791887,
+            "count": 1,
+            "dimension": 768,
+            "served_model": "text-embedding-nomic-embed-text-v1.5",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 413.53019999951357,
+            "count": 1,
+            "dimension": 768,
+            "served_model": "text-embedding-nomic-embed-text-v1.5",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 1215.708599997015,
+            "count": 1,
+            "dimension": 768,
+            "served_model": "text-embedding-nomic-embed-text-v1.5",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        ],
+        "max_abs_delta": 0.0
+      },
+      "q04": {
+        "calls": [
+          {
+            "ms": 943.4054000012111,
+            "count": 1,
+            "dimension": 768,
+            "served_model": "text-embedding-nomic-embed-text-v1.5",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 756.6408999991836,
+            "count": 1,
+            "dimension": 768,
+            "served_model": "text-embedding-nomic-embed-text-v1.5",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 715.2162000020326,
+            "count": 1,
+            "dimension": 768,
+            "served_model": "text-embedding-nomic-embed-text-v1.5",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        ],
+        "max_abs_delta": 0.0
+      },
+      "q05": {
+        "calls": [
+          {
+            "ms": 541.5767999984382,
+            "count": 1,
+            "dimension": 768,
+            "served_model": "text-embedding-nomic-embed-text-v1.5",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 552.9744000014034,
+            "count": 1,
+            "dimension": 768,
+            "served_model": "text-embedding-nomic-embed-text-v1.5",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 424.07509999975446,
+            "count": 1,
+            "dimension": 768,
+            "served_model": "text-embedding-nomic-embed-text-v1.5",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        ],
+        "max_abs_delta": 0.0
+      },
+      "q06": {
+        "calls": [
+          {
+            "ms": 376.32010000015725,
+            "count": 1,
+            "dimension": 768,
+            "served_model": "text-embedding-nomic-embed-text-v1.5",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 756.9387000003189,
+            "count": 1,
+            "dimension": 768,
+            "served_model": "text-embedding-nomic-embed-text-v1.5",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 751.1794000020018,
+            "count": 1,
+            "dimension": 768,
+            "served_model": "text-embedding-nomic-embed-text-v1.5",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        ],
+        "max_abs_delta": 0.0
+      },
+      "q07": {
+        "calls": [
+          {
+            "ms": 1276.5395999995235,
+            "count": 1,
+            "dimension": 768,
+            "served_model": "text-embedding-nomic-embed-text-v1.5",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 746.0723000003782,
+            "count": 1,
+            "dimension": 768,
+            "served_model": "text-embedding-nomic-embed-text-v1.5",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 718.9887999993516,
+            "count": 1,
+            "dimension": 768,
+            "served_model": "text-embedding-nomic-embed-text-v1.5",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        ],
+        "max_abs_delta": 0.0
+      },
+      "q08": {
+        "calls": [
+          {
+            "ms": 713.332299998001,
+            "count": 1,
+            "dimension": 768,
+            "served_model": "text-embedding-nomic-embed-text-v1.5",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 745.0858000011067,
+            "count": 1,
+            "dimension": 768,
+            "served_model": "text-embedding-nomic-embed-text-v1.5",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 736.5863000013633,
+            "count": 1,
+            "dimension": 768,
+            "served_model": "text-embedding-nomic-embed-text-v1.5",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        ],
+        "max_abs_delta": 0.0
+      },
+      "q09": {
+        "calls": [
+          {
+            "ms": 705.334700000094,
+            "count": 1,
+            "dimension": 768,
+            "served_model": "text-embedding-nomic-embed-text-v1.5",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 554.8557000001892,
+            "count": 1,
+            "dimension": 768,
+            "served_model": "text-embedding-nomic-embed-text-v1.5",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 536.2538999979733,
+            "count": 1,
+            "dimension": 768,
+            "served_model": "text-embedding-nomic-embed-text-v1.5",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        ],
+        "max_abs_delta": 0.0
+      },
+      "q10": {
+        "calls": [
+          {
+            "ms": 553.8252999976976,
+            "count": 1,
+            "dimension": 768,
+            "served_model": "text-embedding-nomic-embed-text-v1.5",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 368.989499998861,
+            "count": 1,
+            "dimension": 768,
+            "served_model": "text-embedding-nomic-embed-text-v1.5",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 907.6065000008384,
+            "count": 1,
+            "dimension": 768,
+            "served_model": "text-embedding-nomic-embed-text-v1.5",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        ],
+        "max_abs_delta": 0.0
+      },
+      "q11": {
+        "calls": [
+          {
+            "ms": 880.7314000005135,
+            "count": 1,
+            "dimension": 768,
+            "served_model": "text-embedding-nomic-embed-text-v1.5",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 768.3995000006689,
+            "count": 1,
+            "dimension": 768,
+            "served_model": "text-embedding-nomic-embed-text-v1.5",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 766.332399998646,
+            "count": 1,
+            "dimension": 768,
+            "served_model": "text-embedding-nomic-embed-text-v1.5",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        ],
+        "max_abs_delta": 0.0
+      },
+      "q12": {
+        "calls": [
+          {
+            "ms": 757.8372999996645,
+            "count": 1,
+            "dimension": 768,
+            "served_model": "text-embedding-nomic-embed-text-v1.5",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 580.9776000023703,
+            "count": 1,
+            "dimension": 768,
+            "served_model": "text-embedding-nomic-embed-text-v1.5",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 562.1171000020695,
+            "count": 1,
+            "dimension": 768,
+            "served_model": "text-embedding-nomic-embed-text-v1.5",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        ],
+        "max_abs_delta": 0.0
+      },
+      "q13": {
+        "calls": [
+          {
+            "ms": 525.8549000027415,
+            "count": 1,
+            "dimension": 768,
+            "served_model": "text-embedding-nomic-embed-text-v1.5",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 443.0011000004015,
+            "count": 1,
+            "dimension": 768,
+            "served_model": "text-embedding-nomic-embed-text-v1.5",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 756.8116000002192,
+            "count": 1,
+            "dimension": 768,
+            "served_model": "text-embedding-nomic-embed-text-v1.5",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        ],
+        "max_abs_delta": 0.0
+      },
+      "q14": {
+        "calls": [
+          {
+            "ms": 737.3195000000123,
+            "count": 1,
+            "dimension": 768,
+            "served_model": "text-embedding-nomic-embed-text-v1.5",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 760.3488999993715,
+            "count": 1,
+            "dimension": 768,
+            "served_model": "text-embedding-nomic-embed-text-v1.5",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 731.6527000002679,
+            "count": 1,
+            "dimension": 768,
+            "served_model": "text-embedding-nomic-embed-text-v1.5",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        ],
+        "max_abs_delta": 0.0
+      },
+      "q15": {
+        "calls": [
+          {
+            "ms": 753.1278000024031,
+            "count": 1,
+            "dimension": 768,
+            "served_model": "text-embedding-nomic-embed-text-v1.5",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 775.2541000008932,
+            "count": 1,
+            "dimension": 768,
+            "served_model": "text-embedding-nomic-embed-text-v1.5",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 916.4839000004577,
+            "count": 1,
+            "dimension": 768,
+            "served_model": "text-embedding-nomic-embed-text-v1.5",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        ],
+        "max_abs_delta": 0.0
+      },
+      "q16": {
+        "calls": [
+          {
+            "ms": 999.6630999994522,
+            "count": 1,
+            "dimension": 768,
+            "served_model": "text-embedding-nomic-embed-text-v1.5",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 717.0651000014914,
+            "count": 1,
+            "dimension": 768,
+            "served_model": "text-embedding-nomic-embed-text-v1.5",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 733.3911000023363,
+            "count": 1,
+            "dimension": 768,
+            "served_model": "text-embedding-nomic-embed-text-v1.5",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        ],
+        "max_abs_delta": 0.0
+      }
+    }
+  }
+}

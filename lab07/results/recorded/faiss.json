@@ -1,0 +1,288 @@
+{
+  "faiss_version": "1.10.0",
+  "backend": "IndexFlatIP",
+  "vectors": 40,
+  "dimension": 384,
+  "repeats_per_query": 100,
+  "threads": 1,
+  "build_ms": 0.13270000636111945,
+  "identical_top3": 16,
+  "queries": 16,
+  "max_abs_score_delta": 5.960464477539063e-08,
+  "faiss_median_us": 6.599999323952943,
+  "numpy_median_us": 29.90000029967632,
+  "details": [
+    {
+      "query_id": "q01",
+      "numpy_top3": [
+        "s01",
+        "s02",
+        "s04"
+      ],
+      "faiss_top3": [
+        "s01",
+        "s02",
+        "s04"
+      ],
+      "same_positions": 3,
+      "max_abs_score_delta": 0.0,
+      "faiss_median_us": 6.599999323952943,
+      "numpy_median_us": 29.44999869214371
+    },
+    {
+      "query_id": "q02",
+      "numpy_top3": [
+        "s02",
+        "s01",
+        "s05"
+      ],
+      "faiss_top3": [
+        "s02",
+        "s01",
+        "s05"
+      ],
+      "same_positions": 3,
+      "max_abs_score_delta": 0.0,
+      "faiss_median_us": 6.499998562503606,
+      "numpy_median_us": 29.299997549969703
+    },
+    {
+      "query_id": "q03",
+      "numpy_top3": [
+        "m03",
+        "e03",
+        "e01"
+      ],
+      "faiss_top3": [
+        "m03",
+        "e03",
+        "e01"
+      ],
+      "same_positions": 3,
+      "max_abs_score_delta": 5.960464477539063e-08,
+      "faiss_median_us": 6.699996447423473,
+      "numpy_median_us": 30.000002880115062
+    },
+    {
+      "query_id": "q04",
+      "numpy_top3": [
+        "z03",
+        "z05",
+        "s01"
+      ],
+      "faiss_top3": [
+        "z03",
+        "z05",
+        "s01"
+      ],
+      "same_positions": 3,
+      "max_abs_score_delta": 0.0,
+      "faiss_median_us": 6.70000008540228,
+      "numpy_median_us": 29.900002118665725
+    },
+    {
+      "query_id": "q05",
+      "numpy_top3": [
+        "g04",
+        "q03",
+        "e01"
+      ],
+      "faiss_top3": [
+        "g04",
+        "q03",
+        "e01"
+      ],
+      "same_positions": 3,
+      "max_abs_score_delta": 0.0,
+      "faiss_median_us": 6.599999323952943,
+      "numpy_median_us": 29.900002118665725
+    },
+    {
+      "query_id": "q06",
+      "numpy_top3": [
+        "q01",
+        "e01",
+        "e05"
+      ],
+      "faiss_top3": [
+        "q01",
+        "e01",
+        "e05"
+      ],
+      "same_positions": 3,
+      "max_abs_score_delta": 0.0,
+      "faiss_median_us": 6.599999323952943,
+      "numpy_median_us": 29.800001357216388
+    },
+    {
+      "query_id": "q07",
+      "numpy_top3": [
+        "f02",
+        "z04",
+        "f01"
+      ],
+      "faiss_top3": [
+        "f02",
+        "z04",
+        "f01"
+      ],
+      "same_positions": 3,
+      "max_abs_score_delta": 5.960464477539063e-08,
+      "faiss_median_us": 6.70000008540228,
+      "numpy_median_us": 29.900002118665725
+    },
+    {
+      "query_id": "q08",
+      "numpy_top3": [
+        "m02",
+        "f02",
+        "g02"
+      ],
+      "faiss_top3": [
+        "m02",
+        "f02",
+        "g02"
+      ],
+      "same_positions": 3,
+      "max_abs_score_delta": 0.0,
+      "faiss_median_us": 6.599999323952943,
+      "numpy_median_us": 29.70000059576705
+    },
+    {
+      "query_id": "q09",
+      "numpy_top3": [
+        "f02",
+        "g05",
+        "f01"
+      ],
+      "faiss_top3": [
+        "f02",
+        "g05",
+        "f01"
+      ],
+      "same_positions": 3,
+      "max_abs_score_delta": 5.960464477539063e-08,
+      "faiss_median_us": 6.599999323952943,
+      "numpy_median_us": 29.79999771923758
+    },
+    {
+      "query_id": "q10",
+      "numpy_top3": [
+        "g03",
+        "f05",
+        "f02"
+      ],
+      "faiss_top3": [
+        "g03",
+        "f05",
+        "f02"
+      ],
+      "same_positions": 3,
+      "max_abs_score_delta": 5.960464477539063e-08,
+      "faiss_median_us": 6.599999323952943,
+      "numpy_median_us": 29.999995604157448
+    },
+    {
+      "query_id": "q11",
+      "numpy_top3": [
+        "m05",
+        "z04",
+        "e01"
+      ],
+      "faiss_top3": [
+        "m05",
+        "z04",
+        "e01"
+      ],
+      "same_positions": 3,
+      "max_abs_score_delta": 5.960464477539063e-08,
+      "faiss_median_us": 6.70000008540228,
+      "numpy_median_us": 30.1000036415644
+    },
+    {
+      "query_id": "q12",
+      "numpy_top3": [
+        "q02",
+        "q05",
+        "g05"
+      ],
+      "faiss_top3": [
+        "q02",
+        "q05",
+        "g05"
+      ],
+      "same_positions": 3,
+      "max_abs_score_delta": 5.960464477539063e-08,
+      "faiss_median_us": 6.79999720887281,
+      "numpy_median_us": 29.899998480686918
+    },
+    {
+      "query_id": "q13",
+      "numpy_top3": [
+        "d04",
+        "d05",
+        "q05"
+      ],
+      "faiss_top3": [
+        "d04",
+        "d05",
+        "q05"
+      ],
+      "same_positions": 3,
+      "max_abs_score_delta": 5.960464477539063e-08,
+      "faiss_median_us": 6.50000583846122,
+      "numpy_median_us": 30.099996365606785
+    },
+    {
+      "query_id": "q14",
+      "numpy_top3": [
+        "d04",
+        "d02",
+        "z01"
+      ],
+      "faiss_top3": [
+        "d04",
+        "d02",
+        "z01"
+      ],
+      "same_positions": 3,
+      "max_abs_score_delta": 0.0,
+      "faiss_median_us": 6.599999323952943,
+      "numpy_median_us": 30.199997127056122
+    },
+    {
+      "query_id": "q15",
+      "numpy_top3": [
+        "f01",
+        "f02",
+        "g05"
+      ],
+      "faiss_top3": [
+        "f01",
+        "f02",
+        "g05"
+      ],
+      "same_positions": 3,
+      "max_abs_score_delta": 5.960464477539063e-08,
+      "faiss_median_us": 6.600006599910557,
+      "numpy_median_us": 29.70000059576705
+    },
+    {
+      "query_id": "q16",
+      "numpy_top3": [
+        "z05",
+        "s03",
+        "m04"
+      ],
+      "faiss_top3": [
+        "z05",
+        "s03",
+        "m04"
+      ],
+      "same_positions": 3,
+      "max_abs_score_delta": 5.960464477539063e-08,
+      "faiss_median_us": 6.599999323952943,
+      "numpy_median_us": 29.70000059576705
+    }
+  ]
+}

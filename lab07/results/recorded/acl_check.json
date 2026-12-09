@@ -1,0 +1,18 @@
+{
+  "query_id": "q14",
+  "role": "student",
+  "total_candidates": 40,
+  "scored_candidates": 26,
+  "prefilter_ok": true,
+  "returned_before": [
+    "z01",
+    "g03",
+    "q02"
+  ],
+  "revoked_id": "z01",
+  "returned_after": [
+    "g03",
+    "q02"
+  ],
+  "postfilter_ok": true
+}

@@ -1,0 +1,46 @@
+{
+  "bionic": "Bionic v1.2.5+3 is running",
+  "cli_commit": "CLI commit: f2451dc",
+  "client": {
+    "os": "Майкрософт Windows 11 Pro",
+    "build": "26300",
+    "cpu": "AMD Ryzen 7 5800U with Radeon Graphics",
+    "cores": 8,
+    "threads": 16,
+    "visible_ram_gib": 15.405,
+    "gpu": "AMD Radeon Graphics (integrated)"
+  },
+  "linked_host": {
+    "os": "Windows",
+    "gpu": "AMD Radeon RX 6600",
+    "vram_gb": 8,
+    "ram_gb": 16,
+    "source": "Сведения владельца"
+  },
+  "instances": [
+    {
+      "modelKey": "text-embedding-granite-embedding-107m-multilingual",
+      "sizeBytes": 117011136,
+      "engine": "llama.cpp",
+      "contextLength": 512,
+      "quantization": {
+        "name": "Q4_K_M",
+        "bits": 4
+      },
+      "isRemote": false
+    },
+    {
+      "modelKey": "text-embedding-nomic-embed-text-v1.5",
+      "sizeBytes": 84106624,
+      "engine": "llama.cpp",
+      "contextLength": 2048,
+      "quantization": {
+        "name": "Q4_K_M",
+        "bits": 4
+      },
+      "isRemote": true
+    }
+  ],
+  "openblas_num_threads": 1,
+  "omp_num_threads": 1
+}

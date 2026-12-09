@@ -1,0 +1,1241 @@
+{
+  "started_at": "2026-12-10T00:10:28+06:00",
+  "profile": "granite",
+  "model": {
+    "model": "text-embedding-granite-embedding-107m-multilingual",
+    "document_prefix": "",
+    "query_prefix": ""
+  },
+  "base_url": "http://127.0.0.1:1235",
+  "fingerprint": {
+    "corpus.jsonl": "5172131a97ae9566eefe6ff75c05e24bc791329f82d441c62b091b7e103d4e2b",
+    "queries.jsonl": "6942bd97ef38daa06b24232112a90fd9dd50d3fa28ec2d422f022b19e74aef7d",
+    "long_sources.jsonl": "ba4a47878c04c3027e87bb6ad1f2f429996130894cf6a1bf3d6511e3bbf86084",
+    "chunk_queries.jsonl": "c242c1be326dd2a7930020e3ea1acbbbbf2b2eba3ffaec98c1b744c29f85f595",
+    "plan.json": "f4d35c30357053dcc414c63aa76bbda6bc8cb191e7239bf225bc513ea179c6e1"
+  },
+  "warmup": {
+    "ms": 7771.739699997852,
+    "count": 1,
+    "dimension": 384,
+    "served_model": "text-embedding-granite-embedding-107m-multilingual",
+    "usage": {
+      "prompt_tokens": 0,
+      "total_tokens": 0
+    }
+  },
+  "schemes": [
+    "base",
+    "small",
+    "large"
+  ],
+  "logs": {
+    "base": {
+      "build_ms": 3063.149700003123,
+      "shape": [
+        40,
+        384
+      ],
+      "batches": [
+        {
+          "ms": 1455.1695000009204,
+          "count": 8,
+          "dimension": 384,
+          "served_model": "text-embedding-granite-embedding-107m-multilingual",
+          "usage": {
+            "prompt_tokens": 0,
+            "total_tokens": 0
+          },
+          "ids": [
+            "f01",
+            "f02",
+            "f03",
+            "f04",
+            "f05",
+            "s01",
+            "s02",
+            "s03"
+          ]
+        },
+        {
+          "ms": 391.46139999866136,
+          "count": 8,
+          "dimension": 384,
+          "served_model": "text-embedding-granite-embedding-107m-multilingual",
+          "usage": {
+            "prompt_tokens": 0,
+            "total_tokens": 0
+          },
+          "ids": [
+            "s04",
+            "s05",
+            "m01",
+            "m02",
+            "m03",
+            "m04",
+            "m05",
+            "g01"
+          ]
+        },
+        {
+          "ms": 417.67710000203806,
+          "count": 8,
+          "dimension": 384,
+          "served_model": "text-embedding-granite-embedding-107m-multilingual",
+          "usage": {
+            "prompt_tokens": 0,
+            "total_tokens": 0
+          },
+          "ids": [
+            "g02",
+            "g03",
+            "g04",
+            "g05",
+            "z01",
+            "z02",
+            "z03",
+            "z04"
+          ]
+        },
+        {
+          "ms": 409.28449999773875,
+          "count": 8,
+          "dimension": 384,
+          "served_model": "text-embedding-granite-embedding-107m-multilingual",
+          "usage": {
+            "prompt_tokens": 0,
+            "total_tokens": 0
+          },
+          "ids": [
+            "z05",
+            "q01",
+            "q02",
+            "q03",
+            "q04",
+            "q05",
+            "d01",
+            "d02"
+          ]
+        },
+        {
+          "ms": 385.5267999970238,
+          "count": 8,
+          "dimension": 384,
+          "served_model": "text-embedding-granite-embedding-107m-multilingual",
+          "usage": {
+            "prompt_tokens": 0,
+            "total_tokens": 0
+          },
+          "ids": [
+            "d03",
+            "d04",
+            "d05",
+            "e01",
+            "e02",
+            "e03",
+            "e04",
+            "e05"
+          ]
+        }
+      ]
+    },
+    "queries_base": {
+      "q01": {
+        "calls": [
+          {
+            "ms": 208.1209999996645,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 205.52709999901708,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 265.7686000020476,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        ],
+        "max_abs_delta": 0.0
+      },
+      "q02": {
+        "calls": [
+          {
+            "ms": 205.27799999763374,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 201.45859999684035,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 208.72230000168202,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        ],
+        "max_abs_delta": 0.0
+      },
+      "q03": {
+        "calls": [
+          {
+            "ms": 202.85280000098282,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 203.68170000074315,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 208.75820000219392,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        ],
+        "max_abs_delta": 0.0
+      },
+      "q04": {
+        "calls": [
+          {
+            "ms": 226.40400000091176,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 207.34349999838741,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 216.82399999917834,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        ],
+        "max_abs_delta": 0.0
+      },
+      "q05": {
+        "calls": [
+          {
+            "ms": 203.16779999848222,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 414.8397999997542,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 463.8935000002675,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        ],
+        "max_abs_delta": 0.0
+      },
+      "q06": {
+        "calls": [
+          {
+            "ms": 453.42729999902076,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 460.7847999977821,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 561.2241999988328,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        ],
+        "max_abs_delta": 0.0
+      },
+      "q07": {
+        "calls": [
+          {
+            "ms": 590.1157000007515,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 681.5949999981967,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 755.8844999985013,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        ],
+        "max_abs_delta": 0.0
+      },
+      "q08": {
+        "calls": [
+          {
+            "ms": 281.0441000001447,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 352.36520000034943,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 390.58339999974123,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        ],
+        "max_abs_delta": 0.0
+      },
+      "q09": {
+        "calls": [
+          {
+            "ms": 290.21800000191433,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 303.11710000023595,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 312.71489999926416,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        ],
+        "max_abs_delta": 0.0
+      },
+      "q10": {
+        "calls": [
+          {
+            "ms": 299.33019999953103,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 297.08000000027823,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 305.33680000007735,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        ],
+        "max_abs_delta": 0.0
+      },
+      "q11": {
+        "calls": [
+          {
+            "ms": 285.04640000028303,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 297.9053000017302,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 308.8019999995595,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        ],
+        "max_abs_delta": 0.0
+      },
+      "q12": {
+        "calls": [
+          {
+            "ms": 310.43290000161505,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 281.775600000401,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 273.1232000005548,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        ],
+        "max_abs_delta": 0.0
+      },
+      "q13": {
+        "calls": [
+          {
+            "ms": 265.01609999832,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 261.63459999952465,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 279.56600000106846,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        ],
+        "max_abs_delta": 0.0
+      },
+      "q14": {
+        "calls": [
+          {
+            "ms": 264.02609999786364,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 424.20080000010785,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 261.58959999884246,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        ],
+        "max_abs_delta": 0.0
+      },
+      "q15": {
+        "calls": [
+          {
+            "ms": 249.96630000168807,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 268.52830000279937,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 268.9047000021674,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        ],
+        "max_abs_delta": 0.0
+      },
+      "q16": {
+        "calls": [
+          {
+            "ms": 270.4336000024341,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 376.5587999987474,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 423.1225000003178,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        ],
+        "max_abs_delta": 0.0
+      }
+    },
+    "small": {
+      "build_ms": 2943.4638999991876,
+      "shape": [
+        24,
+        384
+      ],
+      "batches": [
+        {
+          "ms": 726.70090000247,
+          "count": 8,
+          "dimension": 384,
+          "served_model": "text-embedding-granite-embedding-107m-multilingual",
+          "usage": {
+            "prompt_tokens": 0,
+            "total_tokens": 0
+          },
+          "ids": [
+            "L1-01",
+            "L1-02",
+            "L1-03",
+            "L1-04",
+            "L1-05",
+            "L1-06",
+            "L2-01",
+            "L2-02"
+          ]
+        },
+        {
+          "ms": 1137.0006000033754,
+          "count": 8,
+          "dimension": 384,
+          "served_model": "text-embedding-granite-embedding-107m-multilingual",
+          "usage": {
+            "prompt_tokens": 0,
+            "total_tokens": 0
+          },
+          "ids": [
+            "L2-03",
+            "L2-04",
+            "L2-05",
+            "L2-06",
+            "L3-01",
+            "L3-02",
+            "L3-03",
+            "L3-04"
+          ]
+        },
+        {
+          "ms": 1077.1810999976879,
+          "count": 8,
+          "dimension": 384,
+          "served_model": "text-embedding-granite-embedding-107m-multilingual",
+          "usage": {
+            "prompt_tokens": 0,
+            "total_tokens": 0
+          },
+          "ids": [
+            "L3-05",
+            "L3-06",
+            "L4-01",
+            "L4-02",
+            "L4-03",
+            "L4-04",
+            "L4-05",
+            "L4-06"
+          ]
+        }
+      ]
+    },
+    "queries_chunks": {
+      "c01": {
+        "calls": [
+          {
+            "ms": 1223.7223999982234,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 394.3871999945259,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 378.3140999948955,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        ],
+        "max_abs_delta": 0.0
+      },
+      "c02": {
+        "calls": [
+          {
+            "ms": 335.67809999658493,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 298.7703999970108,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 417.5716000027023,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        ],
+        "max_abs_delta": 0.0
+      },
+      "c03": {
+        "calls": [
+          {
+            "ms": 366.9190000000526,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 406.0392999963369,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 350.73340000235476,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        ],
+        "max_abs_delta": 0.0
+      },
+      "c04": {
+        "calls": [
+          {
+            "ms": 364.28780000278493,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 382.7772000004188,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 399.08209999703104,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        ],
+        "max_abs_delta": 0.0
+      },
+      "c05": {
+        "calls": [
+          {
+            "ms": 444.59869999991497,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 468.87319999950705,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 385.9902000040165,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        ],
+        "max_abs_delta": 0.0
+      },
+      "c06": {
+        "calls": [
+          {
+            "ms": 542.5846999933128,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 384.10080000176094,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 381.1218999981065,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        ],
+        "max_abs_delta": 0.0
+      },
+      "c07": {
+        "calls": [
+          {
+            "ms": 369.8743999993894,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 425.84079999505775,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 262.9755000016303,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        ],
+        "max_abs_delta": 0.0
+      },
+      "c08": {
+        "calls": [
+          {
+            "ms": 397.15540000179317,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 383.6035000058473,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 383.8143000029959,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        ],
+        "max_abs_delta": 0.0
+      },
+      "c09": {
+        "calls": [
+          {
+            "ms": 324.81340000231285,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 310.58479999774136,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 314.93290000071283,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        ],
+        "max_abs_delta": 0.0
+      },
+      "c10": {
+        "calls": [
+          {
+            "ms": 305.22170000040205,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 304.2182999997749,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 303.8936000011745,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        ],
+        "max_abs_delta": 0.0
+      },
+      "c11": {
+        "calls": [
+          {
+            "ms": 355.74220000125933,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 293.82430000259774,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 289.84810000110883,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        ],
+        "max_abs_delta": 0.0
+      },
+      "c12": {
+        "calls": [
+          {
+            "ms": 321.91880000027595,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 292.8186000062851,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          },
+          {
+            "ms": 310.50699999468634,
+            "count": 1,
+            "dimension": 384,
+            "served_model": "text-embedding-granite-embedding-107m-multilingual",
+            "usage": {
+              "prompt_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        ],
+        "max_abs_delta": 0.0
+      }
+    },
+    "large": {
+      "build_ms": 1249.869999999646,
+      "shape": [
+        12,
+        384
+      ],
+      "batches": [
+        {
+          "ms": 664.1156000041519,
+          "count": 8,
+          "dimension": 384,
+          "served_model": "text-embedding-granite-embedding-107m-multilingual",
+          "usage": {
+            "prompt_tokens": 0,
+            "total_tokens": 0
+          },
+          "ids": [
+            "L1-01",
+            "L1-02",
+            "L1-03",
+            "L2-01",
+            "L2-02",
+            "L2-03",
+            "L3-01",
+            "L3-02"
+          ]
+        },
+        {
+          "ms": 584.2525000043679,
+          "count": 4,
+          "dimension": 384,
+          "served_model": "text-embedding-granite-embedding-107m-multilingual",
+          "usage": {
+            "prompt_tokens": 0,
+            "total_tokens": 0
+          },
+          "ids": [
+            "L3-03",
+            "L4-01",
+            "L4-02",
+            "L4-03"
+          ]
+        }
+      ]
+    }
+  }
+}
