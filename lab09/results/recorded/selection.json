@@ -1,0 +1,18 @@
+{
+  "main": [
+    "base",
+    "chunk1200",
+    "combined"
+  ],
+  "generated": [
+    "base",
+    "chunk1200",
+    "combined",
+    "chunk300",
+    "k2",
+    "k8"
+  ],
+  "winner": "chunk1200",
+  "compromise": "combined",
+  "selection": "Приоритет: Recall по документам, покрытие исходных фрагментов, MRR, меньший контекст. Для компромисса используется заданная доля контекста базы."
+}

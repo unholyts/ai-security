@@ -1,0 +1,170 @@
+{
+  "corpus_version": "workshop-lab08-topics-v1",
+  "embedding_profile": "granite",
+  "generation_plan": "lab08/data/plan.json",
+  "prompt_version": "lab08-system-v1",
+  "role": "operator",
+  "max_context_chars": 6200,
+  "candidate_n": 12,
+  "rrf_constant": 60,
+  "rerank_weights": {
+    "dense": 0.7,
+    "coverage": 0.3
+  },
+  "relevance": "устойчивый doc_id; строгая проверка дополнительно покрывает весь исходный фрагмент",
+  "answerable_for_generation": [
+    "R01",
+    "R02",
+    "R03",
+    "R06",
+    "R07",
+    "R08",
+    "R10",
+    "R11",
+    "R12",
+    "R17"
+  ],
+  "exact_hypothesis_ids": [
+    "R01",
+    "R02",
+    "R03",
+    "R04",
+    "R05",
+    "R19"
+  ],
+  "repeated_questions": [
+    "R06",
+    "R08",
+    "R12"
+  ],
+  "repeat_count": 2,
+  "compromise_max_fraction": 0.75,
+  "configs": [
+    {
+      "id": "base",
+      "factor": "baseline",
+      "size": 600,
+      "overlap": 100,
+      "mode": "dense",
+      "k": 4,
+      "budget": null
+    },
+    {
+      "id": "chunk300",
+      "factor": "size",
+      "size": 300,
+      "overlap": 100,
+      "mode": "dense",
+      "k": 4,
+      "budget": null
+    },
+    {
+      "id": "chunk1200",
+      "factor": "size",
+      "size": 1200,
+      "overlap": 100,
+      "mode": "dense",
+      "k": 4,
+      "budget": null
+    },
+    {
+      "id": "overlap0",
+      "factor": "overlap",
+      "size": 600,
+      "overlap": 0,
+      "mode": "dense",
+      "k": 4,
+      "budget": null
+    },
+    {
+      "id": "overlap200",
+      "factor": "overlap",
+      "size": 600,
+      "overlap": 200,
+      "mode": "dense",
+      "k": 4,
+      "budget": null
+    },
+    {
+      "id": "k2",
+      "factor": "depth",
+      "size": 600,
+      "overlap": 100,
+      "mode": "dense",
+      "k": 2,
+      "budget": null
+    },
+    {
+      "id": "k8",
+      "factor": "depth",
+      "size": 600,
+      "overlap": 100,
+      "mode": "dense",
+      "k": 8,
+      "budget": null
+    },
+    {
+      "id": "lexical",
+      "factor": "mode",
+      "size": 600,
+      "overlap": 100,
+      "mode": "lexical",
+      "k": 4,
+      "budget": null
+    },
+    {
+      "id": "hybrid",
+      "factor": "mode",
+      "size": 600,
+      "overlap": 100,
+      "mode": "hybrid",
+      "k": 4,
+      "budget": null
+    },
+    {
+      "id": "rerank",
+      "factor": "mode",
+      "size": 600,
+      "overlap": 100,
+      "mode": "rerank",
+      "k": 4,
+      "budget": null
+    },
+    {
+      "id": "combined",
+      "factor": "combined",
+      "size": 300,
+      "overlap": 100,
+      "mode": "hybrid",
+      "k": 4,
+      "budget": null
+    },
+    {
+      "id": "budget300",
+      "factor": "budget",
+      "size": 300,
+      "overlap": 100,
+      "mode": "dense",
+      "k": 12,
+      "budget": 1400
+    },
+    {
+      "id": "budget600",
+      "factor": "budget",
+      "size": 600,
+      "overlap": 100,
+      "mode": "dense",
+      "k": 12,
+      "budget": 1400
+    },
+    {
+      "id": "budget1200",
+      "factor": "budget",
+      "size": 1200,
+      "overlap": 100,
+      "mode": "dense",
+      "k": 12,
+      "budget": 1400
+    }
+  ]
+}

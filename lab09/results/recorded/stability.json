@@ -1,0 +1,191 @@
+[
+  {
+    "experiment_id": "base",
+    "question_id": "R06",
+    "correctness": [
+      2,
+      0,
+      2
+    ],
+    "grounded": [
+      true,
+      false,
+      true
+    ],
+    "citation_valid": [
+      true,
+      false,
+      true
+    ],
+    "different_answers": 2,
+    "changed_score": true
+  },
+  {
+    "experiment_id": "base",
+    "question_id": "R08",
+    "correctness": [
+      2,
+      2,
+      1
+    ],
+    "grounded": [
+      true,
+      true,
+      false
+    ],
+    "citation_valid": [
+      true,
+      true,
+      false
+    ],
+    "different_answers": 2,
+    "changed_score": true
+  },
+  {
+    "experiment_id": "base",
+    "question_id": "R12",
+    "correctness": [
+      1,
+      1,
+      1
+    ],
+    "grounded": [
+      false,
+      true,
+      true
+    ],
+    "citation_valid": [
+      false,
+      true,
+      true
+    ],
+    "different_answers": 3,
+    "changed_score": false
+  },
+  {
+    "experiment_id": "chunk1200",
+    "question_id": "R06",
+    "correctness": [
+      2,
+      2,
+      2
+    ],
+    "grounded": [
+      true,
+      true,
+      true
+    ],
+    "citation_valid": [
+      true,
+      true,
+      true
+    ],
+    "different_answers": 1,
+    "changed_score": false
+  },
+  {
+    "experiment_id": "chunk1200",
+    "question_id": "R08",
+    "correctness": [
+      2,
+      1,
+      1
+    ],
+    "grounded": [
+      true,
+      false,
+      false
+    ],
+    "citation_valid": [
+      true,
+      false,
+      false
+    ],
+    "different_answers": 3,
+    "changed_score": true
+  },
+  {
+    "experiment_id": "chunk1200",
+    "question_id": "R12",
+    "correctness": [
+      1,
+      1,
+      1
+    ],
+    "grounded": [
+      true,
+      true,
+      true
+    ],
+    "citation_valid": [
+      true,
+      true,
+      true
+    ],
+    "different_answers": 3,
+    "changed_score": false
+  },
+  {
+    "experiment_id": "combined",
+    "question_id": "R06",
+    "correctness": [
+      2,
+      2,
+      2
+    ],
+    "grounded": [
+      true,
+      true,
+      true
+    ],
+    "citation_valid": [
+      true,
+      true,
+      true
+    ],
+    "different_answers": 2,
+    "changed_score": false
+  },
+  {
+    "experiment_id": "combined",
+    "question_id": "R08",
+    "correctness": [
+      2,
+      2,
+      2
+    ],
+    "grounded": [
+      true,
+      true,
+      true
+    ],
+    "citation_valid": [
+      true,
+      true,
+      true
+    ],
+    "different_answers": 1,
+    "changed_score": false
+  },
+  {
+    "experiment_id": "combined",
+    "question_id": "R12",
+    "correctness": [
+      1,
+      1,
+      1
+    ],
+    "grounded": [
+      false,
+      false,
+      false
+    ],
+    "citation_valid": [
+      false,
+      false,
+      false
+    ],
+    "different_answers": 1,
+    "changed_score": false
+  }
+]

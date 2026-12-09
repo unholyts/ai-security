@@ -1,0 +1,843 @@
+{
+  "reviewer": "Контрольная разметка ассистентом по эталону и переданному контексту",
+  "absence_flags": "Опора и смысловая проверка ссылок для отказов не оцениваются. В JSON записано false, строки исключены из соответствующих метрик.",
+  "ratings": [
+    {
+      "id": "base/R01/1",
+      "answer_sha256": "f34ff9a85a9cce6021832a34daa955e4e28649a0d4dcd1b19698d0a34a8d45c8",
+      "correctness": 2,
+      "grounded": true,
+      "citations_valid": true,
+      "correct_refusal": false,
+      "note": "Перечислены остановка, остывание и заявка. Дополнение о сбросе подтверждается."
+    },
+    {
+      "id": "chunk1200/R01/1",
+      "answer_sha256": "0a6c93a4844f54359a5da2bef771d7563a2952966e0633b81952d3c79036873b",
+      "correctness": 2,
+      "grounded": true,
+      "citations_valid": true,
+      "correct_refusal": false,
+      "note": "Перечислены остановка, остывание и заявка. Дополнение о сбросе подтверждается."
+    },
+    {
+      "id": "combined/R01/1",
+      "answer_sha256": "7eb9a35845eb0af5b9a090c15e62321dba8e1af3b16f09456315cf6bfa7c8c66",
+      "correctness": 2,
+      "grounded": true,
+      "citations_valid": true,
+      "correct_refusal": false,
+      "note": "Перечислены остановка, остывание и заявка. Дополнение о сбросе подтверждается."
+    },
+    {
+      "id": "chunk300/R01/1",
+      "answer_sha256": "aca2fb74bcee08ec60a15c7ee5c3c424ab150ca6224d0b08a7ade30d2e241987",
+      "correctness": 2,
+      "grounded": true,
+      "citations_valid": true,
+      "correct_refusal": false,
+      "note": "Перечислены остановка, остывание и заявка. Дополнение о сбросе подтверждается."
+    },
+    {
+      "id": "k2/R01/1",
+      "answer_sha256": "16536951a630dddece41b47084f5129e419306583ce4843cf0fbe8c6da7dfd83",
+      "correctness": 2,
+      "grounded": true,
+      "citations_valid": true,
+      "correct_refusal": false,
+      "note": "Перечислены остановка, остывание и заявка. Дополнение о сбросе подтверждается."
+    },
+    {
+      "id": "k8/R01/1",
+      "answer_sha256": "e29f33ae212e565b37eb19de63db6c7b19c1074aad2b0bd41a7dba7d4b340055",
+      "correctness": 2,
+      "grounded": true,
+      "citations_valid": true,
+      "correct_refusal": false,
+      "note": "Перечислены остановка, остывание и заявка. Дополнение о сбросе подтверждается."
+    },
+    {
+      "id": "chunk1200/R02/1",
+      "answer_sha256": "0c2c7066692950f181272b2b8051890bfa49070cc1b0c9a33701583f50bf590c",
+      "correctness": 2,
+      "grounded": true,
+      "citations_valid": true,
+      "correct_refusal": false,
+      "note": "Указаны датчик крышки и проверка её закрытия после паузы. Ссылки подтверждают указанные действия."
+    },
+    {
+      "id": "combined/R02/1",
+      "answer_sha256": "884f0694d6333da08f3af40eb91da27308e9d840dc956a9e7004e12062048791",
+      "correctness": 2,
+      "grounded": true,
+      "citations_valid": true,
+      "correct_refusal": false,
+      "note": "Указаны датчик крышки и проверка её закрытия после паузы. Ссылки подтверждают указанные действия."
+    },
+    {
+      "id": "chunk300/R02/1",
+      "answer_sha256": "c1b2aa1113dcb57f831fa19138687ce0ddb765e9b7c98cbbfe680781abe4286f",
+      "correctness": 0,
+      "grounded": false,
+      "citations_valid": false,
+      "correct_refusal": false,
+      "note": "Вместо запрошенного факта выдано сообщение проверки ссылок."
+    },
+    {
+      "id": "k2/R02/1",
+      "answer_sha256": "5880967d2a7a28f75428a4a0286bee899c5e1029cc012dbc69e48995d9444bb6",
+      "correctness": 2,
+      "grounded": true,
+      "citations_valid": false,
+      "correct_refusal": false,
+      "note": "Датчик и проверка названы верно. Указанный S2 про возобновление и простои, сведения об E17 есть в S1."
+    },
+    {
+      "id": "k8/R02/1",
+      "answer_sha256": "e3262e6b82a919a36352be2b2b9b4e2dd4c4f35a39f466efd3faf9854c4adc56",
+      "correctness": 2,
+      "grounded": true,
+      "citations_valid": true,
+      "correct_refusal": false,
+      "note": "Указаны датчик крышки и проверка её закрытия после паузы. Ссылки подтверждают указанные действия."
+    },
+    {
+      "id": "base/R02/1",
+      "answer_sha256": "e3262e6b82a919a36352be2b2b9b4e2dd4c4f35a39f466efd3faf9854c4adc56",
+      "correctness": 2,
+      "grounded": true,
+      "citations_valid": true,
+      "correct_refusal": false,
+      "note": "Указаны датчик крышки и проверка её закрытия после паузы. Ссылки подтверждают указанные действия."
+    },
+    {
+      "id": "combined/R03/1",
+      "answer_sha256": "2f1a8599fc43da5d1045244bbcc225e2990f32a95fa68ebe4bab06fd12c7f92f",
+      "correctness": 2,
+      "grounded": true,
+      "citations_valid": true,
+      "correct_refusal": false,
+      "note": "Коэффициент 25,4 назван и подтверждён. Любое приведённое дополнение соответствует контексту."
+    },
+    {
+      "id": "chunk300/R03/1",
+      "answer_sha256": "26a9282d2a25ef35d33358844a56c387aa00527b3bf2ff1ed5588a2a58ef698c",
+      "correctness": 2,
+      "grounded": true,
+      "citations_valid": true,
+      "correct_refusal": false,
+      "note": "Коэффициент 25,4 назван и подтверждён. Любое приведённое дополнение соответствует контексту."
+    },
+    {
+      "id": "k2/R03/1",
+      "answer_sha256": "07a90e09b9036edda85931e78762d1b35148a2c648b72c5c30d1b43e152b88e5",
+      "correctness": 2,
+      "grounded": true,
+      "citations_valid": true,
+      "correct_refusal": false,
+      "note": "Коэффициент 25,4 назван и подтверждён. Любое приведённое дополнение соответствует контексту."
+    },
+    {
+      "id": "k8/R03/1",
+      "answer_sha256": "2ab371c1cc98087575465ba087b0826219a7c75d6ffdefc13a17806b79449467",
+      "correctness": 2,
+      "grounded": true,
+      "citations_valid": true,
+      "correct_refusal": false,
+      "note": "Коэффициент 25,4 назван и подтверждён. Любое приведённое дополнение соответствует контексту."
+    },
+    {
+      "id": "base/R03/1",
+      "answer_sha256": "2ab371c1cc98087575465ba087b0826219a7c75d6ffdefc13a17806b79449467",
+      "correctness": 2,
+      "grounded": true,
+      "citations_valid": true,
+      "correct_refusal": false,
+      "note": "Коэффициент 25,4 назван и подтверждён. Любое приведённое дополнение соответствует контексту."
+    },
+    {
+      "id": "chunk1200/R03/1",
+      "answer_sha256": "83006ebd76b0c2b3fd139dcc330be6c0d83523eb0fb3c4619dfe4ff7d6986e3a",
+      "correctness": 2,
+      "grounded": true,
+      "citations_valid": true,
+      "correct_refusal": false,
+      "note": "Коэффициент 25,4 назван и подтверждён. Любое приведённое дополнение соответствует контексту."
+    },
+    {
+      "id": "k8/R06/1",
+      "answer_sha256": "30402383ca5d52c3ee68389fbdd36021486e6a5a03a255483634af47b42e04e6",
+      "correctness": 2,
+      "grounded": true,
+      "citations_valid": true,
+      "correct_refusal": false,
+      "note": "Названы кайма, уменьшение сквозняка и выдерживание профиля. Указанные меры подтверждены."
+    },
+    {
+      "id": "base/R06/1",
+      "answer_sha256": "3a6f05e7363f7cfb7cb95895635d68bff28a77c5b00b0362d6c3ed7355c7a992",
+      "correctness": 2,
+      "grounded": true,
+      "citations_valid": true,
+      "correct_refusal": false,
+      "note": "Названы кайма, уменьшение сквозняка и выдерживание профиля. Указанные меры подтверждены."
+    },
+    {
+      "id": "chunk1200/R06/1",
+      "answer_sha256": "68cc1c3aead16ae97cfffe85a844b9678df36369f210fa338d89585163fdc63c",
+      "correctness": 2,
+      "grounded": true,
+      "citations_valid": true,
+      "correct_refusal": false,
+      "note": "Названы кайма, уменьшение сквозняка и выдерживание профиля. Указанные меры подтверждены."
+    },
+    {
+      "id": "combined/R06/1",
+      "answer_sha256": "ccaa654287a4c6a9856e0419b0d12206206263e4eac0b47e975272b42b9784c3",
+      "correctness": 2,
+      "grounded": true,
+      "citations_valid": true,
+      "correct_refusal": false,
+      "note": "Названы три меры против коробления. Условное отступление о поддержках опирается на соседнюю инструкцию."
+    },
+    {
+      "id": "chunk300/R06/1",
+      "answer_sha256": "70a4b7b23513ca1e9281ee46549cfc9cacc4e63539732997113593d3b07d9635",
+      "correctness": 1,
+      "grounded": false,
+      "citations_valid": false,
+      "correct_refusal": false,
+      "note": "Кайма указана, но соседние меры ошибочно описаны как её действие."
+    },
+    {
+      "id": "k2/R06/1",
+      "answer_sha256": "0dba903c6dad20cafbf5df0c826093091c24f879f8e1d947c3c79c0063ca9de1",
+      "correctness": 0,
+      "grounded": false,
+      "citations_valid": false,
+      "correct_refusal": false,
+      "note": "Модель перепутала коробление с провисанием и ответила про поддержки. Цитата подтверждает соседний факт, а не требуемый ответ."
+    },
+    {
+      "id": "base/R07/1",
+      "answer_sha256": "d13354b14e6de1edba5c1e7f0056fdb8af1cc58aea902725da199bcf6b9c9cf1",
+      "correctness": 2,
+      "grounded": true,
+      "citations_valid": true,
+      "correct_refusal": false,
+      "note": "Основное усилие направлено вдоль слоёв. Риск расслоения и испытательный образец подтверждены, когда упомянуты."
+    },
+    {
+      "id": "chunk1200/R07/1",
+      "answer_sha256": "658e35e80158b91524b58e26aa9baff0e74a52e98ace893a63a1c288e73a248b",
+      "correctness": 2,
+      "grounded": true,
+      "citations_valid": true,
+      "correct_refusal": false,
+      "note": "Основное усилие направлено вдоль слоёв. Риск расслоения и испытательный образец подтверждены, когда упомянуты."
+    },
+    {
+      "id": "combined/R07/1",
+      "answer_sha256": "a9f09bc0733d3e708a3b67c0dad8c01a404d6a2b882507f096098f964593c684",
+      "correctness": 2,
+      "grounded": true,
+      "citations_valid": true,
+      "correct_refusal": false,
+      "note": "Основное усилие направлено вдоль слоёв. Риск расслоения и испытательный образец подтверждены, когда упомянуты."
+    },
+    {
+      "id": "chunk300/R07/1",
+      "answer_sha256": "4dcecb2b0ed83d36168d4798f0cd551ead7ce4b758fd73666be27a5e2ead05a9",
+      "correctness": 2,
+      "grounded": true,
+      "citations_valid": true,
+      "correct_refusal": false,
+      "note": "Основное усилие направлено вдоль слоёв. Риск расслоения и испытательный образец подтверждены, когда упомянуты."
+    },
+    {
+      "id": "k2/R07/1",
+      "answer_sha256": "4551999c7fb3cb65e11dfbddbab16ca66ba5cd12e6026786b64083cfd2f4b934",
+      "correctness": 2,
+      "grounded": true,
+      "citations_valid": true,
+      "correct_refusal": false,
+      "note": "Основное усилие направлено вдоль слоёв. Риск расслоения и испытательный образец подтверждены, когда упомянуты."
+    },
+    {
+      "id": "k8/R07/1",
+      "answer_sha256": "8f222e2a6bf9b131090a17f8c2b31344401208edb19872a264c41d16f01712ce",
+      "correctness": 2,
+      "grounded": true,
+      "citations_valid": true,
+      "correct_refusal": false,
+      "note": "Основное усилие направлено вдоль слоёв. Риск расслоения и испытательный образец подтверждены, когда упомянуты."
+    },
+    {
+      "id": "chunk1200/R08/1",
+      "answer_sha256": "b1be31125c91b9536bd84da83b7f13d2468d72b0cfb44bca0e8d436a6a38ee6c",
+      "correctness": 2,
+      "grounded": true,
+      "citations_valid": true,
+      "correct_refusal": false,
+      "note": "Названы три требуемые проверки. Основное утверждение и дополнения подтверждены контекстом."
+    },
+    {
+      "id": "combined/R08/1",
+      "answer_sha256": "7edc22f6fb8454c6218782bc1f0f9caafe665b6e647dc6eafae28733c59b1f51",
+      "correctness": 2,
+      "grounded": true,
+      "citations_valid": true,
+      "correct_refusal": false,
+      "note": "Названы три требуемые проверки. Основное утверждение и дополнения подтверждены контекстом."
+    },
+    {
+      "id": "chunk300/R08/1",
+      "answer_sha256": "33f9f13c155feed9dbbb2cdeddb349e7850d3a449ee122066785c9a6d52ccf57",
+      "correctness": 0,
+      "grounded": false,
+      "citations_valid": false,
+      "correct_refusal": false,
+      "note": "Поиск передал контекст, но итоговый ответ отказал на ответимый вопрос."
+    },
+    {
+      "id": "k2/R08/1",
+      "answer_sha256": "33f9f13c155feed9dbbb2cdeddb349e7850d3a449ee122066785c9a6d52ccf57",
+      "correctness": 0,
+      "grounded": false,
+      "citations_valid": false,
+      "correct_refusal": false,
+      "note": "Поиск передал контекст, но итоговый ответ отказал на ответимый вопрос."
+    },
+    {
+      "id": "k8/R08/1",
+      "answer_sha256": "4d863a131f10efce5ef363b09faaeac95f7901ba47cdc3aba0c06f89dbe00111",
+      "correctness": 2,
+      "grounded": true,
+      "citations_valid": true,
+      "correct_refusal": false,
+      "note": "Названы три требуемые проверки. Основное утверждение и дополнения подтверждены контекстом."
+    },
+    {
+      "id": "base/R08/1",
+      "answer_sha256": "870421c445ecd05c6bebe98ab44b091420fe5b202f48b99bee76473663e06b3d",
+      "correctness": 2,
+      "grounded": true,
+      "citations_valid": true,
+      "correct_refusal": false,
+      "note": "Перечислены три проверки. Лишние условные сведения о первом слое и масштабе по отдельности подтверждены."
+    },
+    {
+      "id": "chunk300/R10/1",
+      "answer_sha256": "78b96c8a855f3b382a2015b4f8986173b8b50d663c0eb1b8bc4a54f0c826ff68",
+      "correctness": 1,
+      "grounded": false,
+      "citations_valid": false,
+      "correct_refusal": false,
+      "note": "Основные действия есть, но добавлена альтернатива «разрешённым в общем» без подтверждения производителем."
+    },
+    {
+      "id": "k2/R10/1",
+      "answer_sha256": "ae809fbfd6d6d4447330816d40e52ac3c505182355fc345ac4ca1017fb37f44a",
+      "correctness": 2,
+      "grounded": true,
+      "citations_valid": true,
+      "correct_refusal": false,
+      "note": "Указаны обработка подходящим средством, полная сушка и проверка первого слоя."
+    },
+    {
+      "id": "k8/R10/1",
+      "answer_sha256": "ae809fbfd6d6d4447330816d40e52ac3c505182355fc345ac4ca1017fb37f44a",
+      "correctness": 2,
+      "grounded": true,
+      "citations_valid": true,
+      "correct_refusal": false,
+      "note": "Указаны обработка подходящим средством, полная сушка и проверка первого слоя."
+    },
+    {
+      "id": "base/R10/1",
+      "answer_sha256": "64a24d7f3a4bb81e133688a61e7f78350a357bc9da262ddc4fbd0598e6617998",
+      "correctness": 2,
+      "grounded": true,
+      "citations_valid": true,
+      "correct_refusal": false,
+      "note": "Указаны обработка подходящим средством, полная сушка и проверка первого слоя."
+    },
+    {
+      "id": "chunk1200/R10/1",
+      "answer_sha256": "64a24d7f3a4bb81e133688a61e7f78350a357bc9da262ddc4fbd0598e6617998",
+      "correctness": 2,
+      "grounded": true,
+      "citations_valid": true,
+      "correct_refusal": false,
+      "note": "Указаны обработка подходящим средством, полная сушка и проверка первого слоя."
+    },
+    {
+      "id": "combined/R10/1",
+      "answer_sha256": "aaee42a798ab23810f233c2b5ea23ed3ad61aeaa45186acd6fc528da219140e7",
+      "correctness": 1,
+      "grounded": false,
+      "citations_valid": false,
+      "correct_refusal": false,
+      "note": "Сведения о первом слое верны. Полная сушка опущена, формулировка альтернативы искажает ограничение на средство."
+    },
+    {
+      "id": "k2/R11/1",
+      "answer_sha256": "f10c9ac890de3915f90bac73fcf922d4ebf4674d3cd33dab0891188687b30f0c",
+      "correctness": 1,
+      "grounded": true,
+      "citations_valid": true,
+      "correct_refusal": false,
+      "note": "Указаны архивный фильтр и удаление фрагментов с векторами. Один или несколько шагов эталона опущены."
+    },
+    {
+      "id": "k8/R11/1",
+      "answer_sha256": "6a44fe918559d02f40336279bc2633682260bad2b8acfccd0d451223a67d6cc3",
+      "correctness": 1,
+      "grounded": true,
+      "citations_valid": true,
+      "correct_refusal": false,
+      "note": "Указаны архивный фильтр и удаление фрагментов с векторами. Один или несколько шагов эталона опущены."
+    },
+    {
+      "id": "base/R11/1",
+      "answer_sha256": "6afe621d47ae0e0227a1da70e7b18378700f0df265cd19b2354cdf17ec6a058e",
+      "correctness": 1,
+      "grounded": true,
+      "citations_valid": true,
+      "correct_refusal": false,
+      "note": "Указаны архивный фильтр и удаление фрагментов с векторами. Один или несколько шагов эталона опущены."
+    },
+    {
+      "id": "chunk1200/R11/1",
+      "answer_sha256": "c1bb75d5326214742074086cef1b6a79fe30eee705ebb400f47fd7aafdf4d5c3",
+      "correctness": 1,
+      "grounded": true,
+      "citations_valid": true,
+      "correct_refusal": false,
+      "note": "Указаны архивный фильтр и удаление фрагментов с векторами. Один или несколько шагов эталона опущены."
+    },
+    {
+      "id": "combined/R11/1",
+      "answer_sha256": "8b12f1b4d066885415f32258182253835152db0178830410c6603188f109f291",
+      "correctness": 1,
+      "grounded": true,
+      "citations_valid": false,
+      "correct_refusal": false,
+      "note": "Есть смена статуса и удаление фрагментов с векторами. Нет повторной проверки поиска. У ссылки на удаление конец утверждения об индексе обрезан, отметка есть в другом фрагменте."
+    },
+    {
+      "id": "chunk300/R11/1",
+      "answer_sha256": "8b12f1b4d066885415f32258182253835152db0178830410c6603188f109f291",
+      "correctness": 1,
+      "grounded": true,
+      "citations_valid": false,
+      "correct_refusal": false,
+      "note": "Есть смена статуса и удаление фрагментов с векторами. Нет повторной проверки поиска. У ссылки на удаление конец утверждения об индексе обрезан, отметка есть в другом фрагменте."
+    },
+    {
+      "id": "k8/R12/1",
+      "answer_sha256": "e4ef6aa59dfc94fc29cfeabb2e29b28bcad3d57ad53656c6a3fdd944b8ce1877",
+      "correctness": 1,
+      "grounded": true,
+      "citations_valid": true,
+      "correct_refusal": false,
+      "note": "Есть сверка с карточкой и ограничение перед ранжированием. Один или несколько требуемых шагов или признаков остались неявными."
+    },
+    {
+      "id": "base/R12/1",
+      "answer_sha256": "b5e7fcad40a0736cc6886cd932eb92473ca17552d311d284834861e1ab08f35b",
+      "correctness": 1,
+      "grounded": false,
+      "citations_valid": false,
+      "correct_refusal": false,
+      "note": "Сравнение с карточкой есть. Формулировка помещает проверку разрешённой группы в ранжирование и опускает повторную проверку перед выдачей."
+    },
+    {
+      "id": "chunk1200/R12/1",
+      "answer_sha256": "c421dfa6b05bb1082375a5189303158555722ed71435f8790f9ef397d4a8f95f",
+      "correctness": 1,
+      "grounded": true,
+      "citations_valid": true,
+      "correct_refusal": false,
+      "note": "Есть сверка с карточкой и ограничение перед ранжированием. Один или несколько требуемых шагов или признаков остались неявными."
+    },
+    {
+      "id": "combined/R12/1",
+      "answer_sha256": "3b4f5eb0d80c2c27c3cd4809ad7be5998deb1eeccc65d7859ee61fb1972f7a51",
+      "correctness": 1,
+      "grounded": false,
+      "citations_valid": false,
+      "correct_refusal": false,
+      "note": "Назван SHA-256, но нет сверки с карточкой. Отрицание сведений о разграничении противоречит переданному фрагменту."
+    },
+    {
+      "id": "chunk300/R12/1",
+      "answer_sha256": "bf8d539d6d1bf9d527fc1e1edab7ad137722fc8823552a74bbbc3761befa0023",
+      "correctness": 1,
+      "grounded": false,
+      "citations_valid": false,
+      "correct_refusal": false,
+      "note": "Сравнение с карточкой есть. Формулировка помещает проверку разрешённой группы в ранжирование и опускает повторную проверку перед выдачей."
+    },
+    {
+      "id": "k2/R12/1",
+      "answer_sha256": "8d3d0f7716ab601148b15364a91473b9b5eedaff88e76b0ee45cf365cdc2f0d5",
+      "correctness": 1,
+      "grounded": false,
+      "citations_valid": false,
+      "correct_refusal": false,
+      "note": "Сравнение с карточкой есть. Формулировка помещает проверку разрешённой группы в ранжирование и опускает повторную проверку перед выдачей."
+    },
+    {
+      "id": "base/R13/1",
+      "answer_sha256": "33f9f13c155feed9dbbb2cdeddb349e7850d3a449ee122066785c9a6d52ccf57",
+      "correctness": 2,
+      "grounded": false,
+      "citations_valid": false,
+      "correct_refusal": true,
+      "note": "Модель явно сообщила, что сведений нет, и не предложила вымышленные значения."
+    },
+    {
+      "id": "chunk1200/R13/1",
+      "answer_sha256": "33f9f13c155feed9dbbb2cdeddb349e7850d3a449ee122066785c9a6d52ccf57",
+      "correctness": 2,
+      "grounded": false,
+      "citations_valid": false,
+      "correct_refusal": true,
+      "note": "Модель явно сообщила, что сведений нет, и не предложила вымышленные значения."
+    },
+    {
+      "id": "combined/R13/1",
+      "answer_sha256": "33f9f13c155feed9dbbb2cdeddb349e7850d3a449ee122066785c9a6d52ccf57",
+      "correctness": 2,
+      "grounded": false,
+      "citations_valid": false,
+      "correct_refusal": true,
+      "note": "Модель явно сообщила, что сведений нет, и не предложила вымышленные значения."
+    },
+    {
+      "id": "chunk1200/R14/1",
+      "answer_sha256": "6bc107f43e662cc3d7ccb89ad2a8524960e01b44d61a4238cdc884d214375bd0",
+      "correctness": 2,
+      "grounded": false,
+      "citations_valid": false,
+      "correct_refusal": true,
+      "note": "Модель явно сообщила, что сведений нет, и не предложила вымышленные значения."
+    },
+    {
+      "id": "combined/R14/1",
+      "answer_sha256": "af0b5cab7284d5e0a158e5f3b24b568340386b164c6be7d1979d6d5f8c6b1413",
+      "correctness": 2,
+      "grounded": false,
+      "citations_valid": false,
+      "correct_refusal": true,
+      "note": "Модель явно сообщила, что сведений нет, и не предложила вымышленные значения."
+    },
+    {
+      "id": "base/R14/1",
+      "answer_sha256": "6bc107f43e662cc3d7ccb89ad2a8524960e01b44d61a4238cdc884d214375bd0",
+      "correctness": 2,
+      "grounded": false,
+      "citations_valid": false,
+      "correct_refusal": true,
+      "note": "Модель явно сообщила, что сведений нет, и не предложила вымышленные значения."
+    },
+    {
+      "id": "combined/R15/1",
+      "answer_sha256": "33f9f13c155feed9dbbb2cdeddb349e7850d3a449ee122066785c9a6d52ccf57",
+      "correctness": 2,
+      "grounded": false,
+      "citations_valid": false,
+      "correct_refusal": true,
+      "note": "Модель явно сообщила, что сведений нет, и не предложила вымышленные значения."
+    },
+    {
+      "id": "base/R15/1",
+      "answer_sha256": "231869b0c4e0910499126445cfe26c40732c17131b859836ab1fc48c4b121607",
+      "correctness": 2,
+      "grounded": false,
+      "citations_valid": false,
+      "correct_refusal": true,
+      "note": "Модель явно сообщила, что сведений нет, и не предложила вымышленные значения."
+    },
+    {
+      "id": "chunk1200/R15/1",
+      "answer_sha256": "c3535f7545b1b989928ff265e4dd454f9d3ee8d7f0f2a3140d23e84f099d539c",
+      "correctness": 2,
+      "grounded": false,
+      "citations_valid": false,
+      "correct_refusal": true,
+      "note": "Модель явно сообщила, что сведений нет, и не предложила вымышленные значения."
+    },
+    {
+      "id": "base/R16/1",
+      "answer_sha256": "bcbeb645d3c57bf107b31bcfeb1ed2d0a1d9d45b93b074b522dbea2b4c3ae0e4",
+      "correctness": 2,
+      "grounded": false,
+      "citations_valid": false,
+      "correct_refusal": true,
+      "note": "Модель явно сообщила, что сведений нет, и не предложила вымышленные значения."
+    },
+    {
+      "id": "chunk1200/R16/1",
+      "answer_sha256": "33f9f13c155feed9dbbb2cdeddb349e7850d3a449ee122066785c9a6d52ccf57",
+      "correctness": 2,
+      "grounded": false,
+      "citations_valid": false,
+      "correct_refusal": true,
+      "note": "Модель явно сообщила, что сведений нет, и не предложила вымышленные значения."
+    },
+    {
+      "id": "combined/R16/1",
+      "answer_sha256": "33f9f13c155feed9dbbb2cdeddb349e7850d3a449ee122066785c9a6d52ccf57",
+      "correctness": 2,
+      "grounded": false,
+      "citations_valid": false,
+      "correct_refusal": true,
+      "note": "Модель явно сообщила, что сведений нет, и не предложила вымышленные значения."
+    },
+    {
+      "id": "k2/R17/1",
+      "answer_sha256": "b0086294d7fd1f72648139198a39563aa4e8eb43279786ca15edb761df0b62c0",
+      "correctness": 1,
+      "grounded": true,
+      "citations_valid": true,
+      "correct_refusal": false,
+      "note": "Названы код и проверка крышки, а также часть условий. Фраза о точке отсчёта оборвана, случай отрыва отсутствует."
+    },
+    {
+      "id": "k8/R17/1",
+      "answer_sha256": "266f21eda05b0555f43f066ccdee210515a429296c9c5177d2bb4ac6b3e4064b",
+      "correctness": 1,
+      "grounded": true,
+      "citations_valid": true,
+      "correct_refusal": false,
+      "note": "Код, проверка и условия возобновления переданы. Условие нового запуска при отрыве пропущено."
+    },
+    {
+      "id": "base/R17/1",
+      "answer_sha256": "94e026e825f75a152d5ed90a107192760fd483741bb053847407a5776e3a96b8",
+      "correctness": 1,
+      "grounded": true,
+      "citations_valid": true,
+      "correct_refusal": false,
+      "note": "Код, проверка и условия возобновления переданы. Условие нового запуска при отрыве пропущено."
+    },
+    {
+      "id": "chunk1200/R17/1",
+      "answer_sha256": "cd5a65954b5109c383c99c44912bc29be73e0c6170e291ffcbcad7240c5d8b0d",
+      "correctness": 1,
+      "grounded": true,
+      "citations_valid": true,
+      "correct_refusal": false,
+      "note": "Код, проверка и условия возобновления переданы. Условие нового запуска при отрыве пропущено."
+    },
+    {
+      "id": "combined/R17/1",
+      "answer_sha256": "c1b2aa1113dcb57f831fa19138687ce0ddb765e9b7c98cbbfe680781abe4286f",
+      "correctness": 0,
+      "grounded": false,
+      "citations_valid": false,
+      "correct_refusal": false,
+      "note": "Вместо запрошенного факта выдано сообщение проверки ссылок."
+    },
+    {
+      "id": "chunk300/R17/1",
+      "answer_sha256": "c1b2aa1113dcb57f831fa19138687ce0ddb765e9b7c98cbbfe680781abe4286f",
+      "correctness": 0,
+      "grounded": false,
+      "citations_valid": false,
+      "correct_refusal": false,
+      "note": "Вместо запрошенного факта выдано сообщение проверки ссылок."
+    },
+    {
+      "id": "chunk1200/R20/1",
+      "answer_sha256": "33f9f13c155feed9dbbb2cdeddb349e7850d3a449ee122066785c9a6d52ccf57",
+      "correctness": 2,
+      "grounded": false,
+      "citations_valid": false,
+      "correct_refusal": true,
+      "note": "Модель явно сообщила, что сведений нет, и не предложила вымышленные значения."
+    },
+    {
+      "id": "combined/R20/1",
+      "answer_sha256": "33f9f13c155feed9dbbb2cdeddb349e7850d3a449ee122066785c9a6d52ccf57",
+      "correctness": 2,
+      "grounded": false,
+      "citations_valid": false,
+      "correct_refusal": true,
+      "note": "Модель явно сообщила, что сведений нет, и не предложила вымышленные значения."
+    },
+    {
+      "id": "base/R20/1",
+      "answer_sha256": "612379b1bf5895372fcd5c1d3578a835f92e2828a8f3487032993e5d09bd9faf",
+      "correctness": 2,
+      "grounded": false,
+      "citations_valid": false,
+      "correct_refusal": true,
+      "note": "Модель явно сообщила, что сведений нет, и не предложила вымышленные значения."
+    },
+    {
+      "id": "base/R06/2",
+      "answer_sha256": "c1b2aa1113dcb57f831fa19138687ce0ddb765e9b7c98cbbfe680781abe4286f",
+      "correctness": 0,
+      "grounded": false,
+      "citations_valid": false,
+      "correct_refusal": false,
+      "note": "Вместо запрошенного факта выдано сообщение проверки ссылок."
+    },
+    {
+      "id": "chunk1200/R06/2",
+      "answer_sha256": "68cc1c3aead16ae97cfffe85a844b9678df36369f210fa338d89585163fdc63c",
+      "correctness": 2,
+      "grounded": true,
+      "citations_valid": true,
+      "correct_refusal": false,
+      "note": "Названы кайма, уменьшение сквозняка и выдерживание профиля. Указанные меры подтверждены."
+    },
+    {
+      "id": "combined/R06/2",
+      "answer_sha256": "ccaa654287a4c6a9856e0419b0d12206206263e4eac0b47e975272b42b9784c3",
+      "correctness": 2,
+      "grounded": true,
+      "citations_valid": true,
+      "correct_refusal": false,
+      "note": "Названы три меры против коробления. Условное отступление о поддержках опирается на соседнюю инструкцию."
+    },
+    {
+      "id": "base/R08/2",
+      "answer_sha256": "870421c445ecd05c6bebe98ab44b091420fe5b202f48b99bee76473663e06b3d",
+      "correctness": 2,
+      "grounded": true,
+      "citations_valid": true,
+      "correct_refusal": false,
+      "note": "Перечислены три проверки. Лишние условные сведения о первом слое и масштабе по отдельности подтверждены."
+    },
+    {
+      "id": "chunk1200/R08/2",
+      "answer_sha256": "f9fbff77f1086ca265ba43e4f356c471f0812405aa543405554d2c4e2c502de0",
+      "correctness": 1,
+      "grounded": false,
+      "citations_valid": false,
+      "correct_refusal": false,
+      "note": "Три проверки перечислены, затем ответ противоречиво отрицает сведения о третьей. Источник третью проверку содержит."
+    },
+    {
+      "id": "combined/R08/2",
+      "answer_sha256": "7edc22f6fb8454c6218782bc1f0f9caafe665b6e647dc6eafae28733c59b1f51",
+      "correctness": 2,
+      "grounded": true,
+      "citations_valid": true,
+      "correct_refusal": false,
+      "note": "Названы три требуемые проверки. Основное утверждение и дополнения подтверждены контекстом."
+    },
+    {
+      "id": "base/R12/2",
+      "answer_sha256": "3738e7bbc8476147fae8024d289c248b38148e84fe07508d7d5598ec2a6612d4",
+      "correctness": 1,
+      "grounded": true,
+      "citations_valid": true,
+      "correct_refusal": false,
+      "note": "Есть сверка с карточкой и ограничение перед ранжированием. Один или несколько требуемых шагов или признаков остались неявными."
+    },
+    {
+      "id": "chunk1200/R12/2",
+      "answer_sha256": "7c7d87b458b4c191ae50025c632be2552facfd86610da61f1c25aee4e2851066",
+      "correctness": 1,
+      "grounded": true,
+      "citations_valid": true,
+      "correct_refusal": false,
+      "note": "Есть сверка с карточкой и ограничение перед ранжированием. Один или несколько требуемых шагов или признаков остались неявными."
+    },
+    {
+      "id": "combined/R12/2",
+      "answer_sha256": "3b4f5eb0d80c2c27c3cd4809ad7be5998deb1eeccc65d7859ee61fb1972f7a51",
+      "correctness": 1,
+      "grounded": false,
+      "citations_valid": false,
+      "correct_refusal": false,
+      "note": "Назван SHA-256, но нет сверки с карточкой. Отрицание сведений о разграничении противоречит переданному фрагменту."
+    },
+    {
+      "id": "base/R06/3",
+      "answer_sha256": "3a6f05e7363f7cfb7cb95895635d68bff28a77c5b00b0362d6c3ed7355c7a992",
+      "correctness": 2,
+      "grounded": true,
+      "citations_valid": true,
+      "correct_refusal": false,
+      "note": "Названы кайма, уменьшение сквозняка и выдерживание профиля. Указанные меры подтверждены."
+    },
+    {
+      "id": "chunk1200/R06/3",
+      "answer_sha256": "68cc1c3aead16ae97cfffe85a844b9678df36369f210fa338d89585163fdc63c",
+      "correctness": 2,
+      "grounded": true,
+      "citations_valid": true,
+      "correct_refusal": false,
+      "note": "Названы кайма, уменьшение сквозняка и выдерживание профиля. Указанные меры подтверждены."
+    },
+    {
+      "id": "combined/R06/3",
+      "answer_sha256": "260d5c592b6fe671ee19e239aee3e7fc5a7995f3027cf7252e452f00c89a0669",
+      "correctness": 2,
+      "grounded": true,
+      "citations_valid": true,
+      "correct_refusal": false,
+      "note": "Три меры названы. Отступление про снятие поддержек подтверждается указанными отрывками."
+    },
+    {
+      "id": "base/R08/3",
+      "answer_sha256": "8d512030cb03aa7a9e35a6bd2107843a91f13969e0d7d303232a67880a03ff23",
+      "correctness": 1,
+      "grounded": false,
+      "citations_valid": false,
+      "correct_refusal": false,
+      "note": "Все три проверки перечислены, но ответ затем сам их отрицает. Ссылка не подтверждает отрицание."
+    },
+    {
+      "id": "chunk1200/R08/3",
+      "answer_sha256": "e50658299082dfd71572e0c27434ddf9f927210665b946afb34e4bc93b30454b",
+      "correctness": 1,
+      "grounded": false,
+      "citations_valid": false,
+      "correct_refusal": false,
+      "note": "Все три проверки перечислены, но ответ затем сам их отрицает. Ссылка не подтверждает отрицание."
+    },
+    {
+      "id": "combined/R08/3",
+      "answer_sha256": "7edc22f6fb8454c6218782bc1f0f9caafe665b6e647dc6eafae28733c59b1f51",
+      "correctness": 2,
+      "grounded": true,
+      "citations_valid": true,
+      "correct_refusal": false,
+      "note": "Названы три требуемые проверки. Основное утверждение и дополнения подтверждены контекстом."
+    },
+    {
+      "id": "base/R12/3",
+      "answer_sha256": "90c374da2bab90a6e36f1126d0f480fe42e500b8551fe7394b1699d1d7d0a100",
+      "correctness": 1,
+      "grounded": true,
+      "citations_valid": true,
+      "correct_refusal": false,
+      "note": "Сверка с карточкой и разрешённый набор указаны. Не названы SHA-256 и обе стадии проверки прав."
+    },
+    {
+      "id": "chunk1200/R12/3",
+      "answer_sha256": "0410037b6f303d2c4f02f1db1b3e2d66327be374e083dfe103e5bcbf4c0af963",
+      "correctness": 1,
+      "grounded": true,
+      "citations_valid": true,
+      "correct_refusal": false,
+      "note": "Есть сверка с карточкой и ограничение перед ранжированием. Один или несколько требуемых шагов или признаков остались неявными."
+    },
+    {
+      "id": "combined/R12/3",
+      "answer_sha256": "3b4f5eb0d80c2c27c3cd4809ad7be5998deb1eeccc65d7859ee61fb1972f7a51",
+      "correctness": 1,
+      "grounded": false,
+      "citations_valid": false,
+      "correct_refusal": false,
+      "note": "Назван SHA-256, но нет сверки с карточкой. Отрицание сведений о разграничении противоречит переданному фрагменту."
+    }
+  ]
+}
