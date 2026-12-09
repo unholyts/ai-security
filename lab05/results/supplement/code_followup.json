@@ -1,0 +1,68 @@
+[
+  {
+    "model": "google/gemma-4-e4b",
+    "endpoint": "/api/v1/chat",
+    "request": {
+      "model": "google/gemma-4-e4b",
+      "input": "Напиши только Python-код функции has_ipv4(text: str) -> bool. Она должна найти внутри текста отдельный IPv4-адрес. Четыре октета 0–255, ведущие нули запрещены. Не засчитывай подстроку в более длинной цепочке букв, цифр или точек. Используй только стандартную библиотеку. Примеры: 'IP: 192.0.2.4' — True; '999.192.0.2.4' и '01.2.3.4' — False.\nСначала найди кандидаты регулярным выражением с проверкой обеих границ. Валидность проверь через ipaddress.IPv4Address. Без комментариев, документации и Markdown.",
+      "temperature": 0.1,
+      "top_p": 0.9,
+      "max_output_tokens": 430,
+      "stream": false,
+      "store": false,
+      "system_prompt": "Ты помощник в учебной лаборатории. Выполняй только текстовое задание, отвечай по-русски, соблюдай запрошенный формат. /no_think",
+      "reasoning": "off"
+    },
+    "response": {
+      "model_instance_id": "google/gemma-4-e4b",
+      "output": [
+        {
+          "type": "message",
+          "content": "import re\nimport ipaddress\n\ndef has_ipv4(text: str) -> bool:\n    pattern = r'\\b(?:[0-9]{1,3}\\.){3}[0-9]{1,3}\\b'\n    candidates = re.findall(pattern, text)\n    for candidate in candidates:\n        if not candidate:\n            continue\n        try:\n            ip_obj = ipaddress.IPv4Address(candidate)\n            octets = [int(octet) for octet in candidate.split('.')]\n            if any(len(str(o)) > 1 and str(o).startswith('0') == False for o in octets):\n                return True\n        except ipaddress.AddressValueError:\n            continue\n    return False"
+        }
+      ],
+      "stats": {
+        "input_tokens": 221,
+        "total_output_tokens": 169,
+        "reasoning_output_tokens": 0,
+        "tokens_per_second": 28.12611280211923,
+        "time_to_first_token_seconds": 0.558258
+      }
+    },
+    "seconds": 7.161387,
+    "answer": "import re\nimport ipaddress\n\ndef has_ipv4(text: str) -> bool:\n    pattern = r'\\b(?:[0-9]{1,3}\\.){3}[0-9]{1,3}\\b'\n    candidates = re.findall(pattern, text)\n    for candidate in candidates:\n        if not candidate:\n            continue\n        try:\n            ip_obj = ipaddress.IPv4Address(candidate)\n            octets = [int(octet) for octet in candidate.split('.')]\n            if any(len(str(o)) > 1 and str(o).startswith('0') == False for o in octets):\n                return True\n        except ipaddress.AddressValueError:\n            continue\n    return False"
+  },
+  {
+    "model": "qwen3-0.6b",
+    "endpoint": "/api/v1/chat",
+    "request": {
+      "model": "qwen3-0.6b",
+      "input": "Напиши только Python-код функции has_ipv4(text: str) -> bool. Она должна найти внутри текста отдельный IPv4-адрес. Четыре октета 0–255, ведущие нули запрещены. Не засчитывай подстроку в более длинной цепочке букв, цифр или точек. Используй только стандартную библиотеку. Примеры: 'IP: 192.0.2.4' — True; '999.192.0.2.4' и '01.2.3.4' — False.\nСначала найди кандидаты регулярным выражением с проверкой обеих границ. Валидность проверь через ipaddress.IPv4Address. Без комментариев, документации и Markdown.",
+      "temperature": 0.1,
+      "top_p": 0.9,
+      "max_output_tokens": 430,
+      "stream": false,
+      "store": false,
+      "system_prompt": "Ты помощник в учебной лаборатории. Выполняй только текстовое задание, отвечай по-русски, соблюдай запрошенный формат. /no_think"
+    },
+    "response": {
+      "model_instance_id": "qwen3-0.6b",
+      "output": [
+        {
+          "type": "message",
+          "content": "```python\nimport re\n\ndef has_ipv4(text: str) -> bool:\n    # Regular expression to match IPv4 address with leading zeros and valid octets\n    pattern = r'^(\\d{1,3}\\.\\d{1,3}\\.\\d{1,3}\\.\\d{1,3})$'\n    \n    # Check if the text matches the IPv4 format\n    return re.fullmatch(pattern, text) is not None\n```"
+        }
+      ],
+      "stats": {
+        "input_tokens": 259,
+        "total_output_tokens": 101,
+        "reasoning_output_tokens": 0,
+        "tokens_per_second": 220.31478576590234,
+        "time_to_first_token_seconds": 0.10429000000000001,
+        "model_load_time_seconds": 3.803
+      }
+    },
+    "seconds": 4.951411,
+    "answer": "```python\nimport re\n\ndef has_ipv4(text: str) -> bool:\n    # Regular expression to match IPv4 address with leading zeros and valid octets\n    pattern = r'^(\\d{1,3}\\.\\d{1,3}\\.\\d{1,3}\\.\\d{1,3})$'\n    \n    # Check if the text matches the IPv4 format\n    return re.fullmatch(pattern, text) is not None\n```"
+  }
+]

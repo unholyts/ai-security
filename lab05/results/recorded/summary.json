@@ -1,0 +1,58 @@
+{
+  "total_calls": 35,
+  "groups": {
+    "benchmark/google/gemma-4-e4b": {
+      "attempts": 5,
+      "api_success": 5,
+      "nonempty_answers": 5,
+      "mean_client_seconds": 9.1093694,
+      "mean_tokens_per_second_api": 29.715836537139587
+    },
+    "comparison/google/gemma-4-e4b": {
+      "attempts": 5,
+      "api_success": 5,
+      "nonempty_answers": 5,
+      "mean_client_seconds": 5.0382984,
+      "mean_tokens_per_second_api": 29.704141333102097
+    },
+    "creative/google/gemma-4-e4b": {
+      "attempts": 15,
+      "api_success": 15,
+      "nonempty_answers": 15,
+      "mean_client_seconds": 4.564176866666666,
+      "mean_tokens_per_second_api": 29.78069077179367
+    },
+    "prototype/google/gemma-4-e4b": {
+      "attempts": 5,
+      "api_success": 5,
+      "nonempty_answers": 5,
+      "mean_client_seconds": 2.752962,
+      "mean_tokens_per_second_api": null
+    },
+    "comparison/qwen3-0.6b": {
+      "attempts": 5,
+      "api_success": 5,
+      "nonempty_answers": 5,
+      "mean_client_seconds": 1.9147248000000001,
+      "mean_tokens_per_second_api": 224.50322481846476
+    }
+  },
+  "benchmark_first": {
+    "attempts": 1,
+    "api_success": 1,
+    "nonempty_answers": 1,
+    "mean_client_seconds": 17.232592,
+    "mean_tokens_per_second_api": 29.712207557597115
+  },
+  "benchmark_repeats": {
+    "attempts": 4,
+    "api_success": 4,
+    "nonempty_answers": 4,
+    "mean_client_seconds": 7.07856375,
+    "mean_tokens_per_second_api": 29.716743782025205
+  },
+  "prototype": {
+    "attempts": 5,
+    "valid": 5
+  }
+}

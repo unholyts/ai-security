@@ -1,0 +1,89 @@
+[
+  {
+    "phase": "before",
+    "samples": 6,
+    "cpu_percent": {
+      "max": 18.0,
+      "mean": 10.5,
+      "count": 6
+    },
+    "ram_used_gib": {
+      "max": 11.189,
+      "mean": 11.16,
+      "count": 6
+    },
+    "gpu_busiest_engine_percent": {
+      "max": 9.0,
+      "mean": 3.667,
+      "count": 6
+    },
+    "vram_dedicated_gib": {
+      "max": 0.364,
+      "mean": 0.364,
+      "count": 6
+    },
+    "gpu_shared_gib": {
+      "max": 0.394,
+      "mean": 0.394,
+      "count": 6
+    }
+  },
+  {
+    "phase": "loaded",
+    "samples": 6,
+    "cpu_percent": {
+      "max": 21.0,
+      "mean": 13.833,
+      "count": 6
+    },
+    "ram_used_gib": {
+      "max": 11.929,
+      "mean": 11.905,
+      "count": 6
+    },
+    "gpu_busiest_engine_percent": {
+      "max": 16.0,
+      "mean": 9.833,
+      "count": 6
+    },
+    "vram_dedicated_gib": {
+      "max": 0.401,
+      "mean": 0.39,
+      "count": 6
+    },
+    "gpu_shared_gib": {
+      "max": 0.975,
+      "mean": 0.975,
+      "count": 6
+    }
+  },
+  {
+    "phase": "generation",
+    "samples": 38,
+    "cpu_percent": {
+      "max": 98.0,
+      "mean": 25.132,
+      "count": 38
+    },
+    "ram_used_gib": {
+      "max": 12.273,
+      "mean": 12.087,
+      "count": 38
+    },
+    "gpu_busiest_engine_percent": {
+      "max": 97.0,
+      "mean": 86.921,
+      "count": 38
+    },
+    "vram_dedicated_gib": {
+      "max": 0.475,
+      "mean": 0.404,
+      "count": 38
+    },
+    "gpu_shared_gib": {
+      "max": 1.249,
+      "mean": 1.07,
+      "count": 38
+    }
+  }
+]

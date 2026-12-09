@@ -1,0 +1,43 @@
+{
+  "os": "Майкрософт Windows 11 Pro",
+  "build": "26300",
+  "cpu": {
+    "Name": "AMD Ryzen 7 5800U with Radeon Graphics         ",
+    "NumberOfCores": 8,
+    "NumberOfLogicalProcessors": 16
+  },
+  "adapters": [
+    {
+      "Name": "Parsec Virtual Display Adapter",
+      "DriverVersion": "0.45.0.0",
+      "AdapterRAM": null
+    },
+    {
+      "Name": "AMD Radeon(TM) Graphics",
+      "DriverVersion": "31.0.21924.61",
+      "AdapterRAM": 536870912
+    }
+  ],
+  "visible_ram_gib": 15.405,
+  "local_system_disk_free_gib": 56.302,
+  "api_listen_addresses": [
+    "127.0.0.1"
+  ],
+  "model": {
+    "modelKey": "qwen2.5-0.5b-instruct",
+    "sizeBytes": 491400032,
+    "format": "gguf",
+    "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "displayName": "Qwen2.5 0.5B Instruct",
+    "paramsString": "0.5B",
+    "quantization": {
+      "name": "Q4_K_M"
+    }
+  },
+  "runtime": "0.00.001.700 I srv  llama_server: initializing ... version: 0.5.0-dev (build 11193, commit 4e7481175) built with Clang 20.1.8 for Windows x86_64",
+  "standalone": true,
+  "gpu_offload_flag": "max",
+  "context_length": 4096,
+  "requested_parallelism": 1,
+  "temporary_instance": "lab05-local-qwen"
+}

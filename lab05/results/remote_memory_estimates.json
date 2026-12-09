@@ -1,0 +1,10 @@
+{
+  "method": "lms load --estimate-only --context-length 8192 --parallel 4 --yes",
+  "context_length": 8192,
+  "parallel": 4,
+  "source": "Прогноз CLI для выбранных моделей. Не показания системных счётчиков.",
+  "models": [
+    {"key": "google/gemma-4-e4b", "estimated_gpu": 6.52, "estimated_total": 6.52, "unit": "GiB"},
+    {"key": "qwen3-0.6b", "estimated_gpu": 812.97, "estimated_total": 812.97, "unit": "MiB"}
+  ]
+}

@@ -1,0 +1,6 @@
+__pycache__/
+*.gguf
+/results/new-*/
+/results/resource-run/
+/results/resources/server.*.log
+/results/recorded/calls.csv

@@ -1,0 +1,10 @@
+{
+  "cli_seconds": 8.1644164,
+  "instance": {
+    "engine": "llama.cpp",
+    "contextLength": 4096,
+    "identifier": "lab05-local-qwen",
+    "parallel": 1,
+    "modelKey": "qwen2.5-0.5b-instruct"
+  }
+}

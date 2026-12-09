@@ -1,0 +1,250 @@
+{
+  "G-T05": [
+    {
+      "text": "IP: 192.0.2.4",
+      "expected": true,
+      "returned": null,
+      "ok": false
+    },
+    {
+      "text": "0.0.0.0",
+      "expected": true,
+      "returned": null,
+      "ok": false
+    },
+    {
+      "text": "255.255.255.255",
+      "expected": true,
+      "returned": null,
+      "ok": false
+    },
+    {
+      "text": "1.2.3.4 and 0.0.0.0",
+      "expected": true,
+      "returned": null,
+      "ok": false
+    },
+    {
+      "text": "ip-203.0.113.1!",
+      "expected": true,
+      "returned": null,
+      "ok": false
+    },
+    {
+      "text": "01.2.3.4",
+      "expected": false,
+      "returned": null,
+      "ok": false
+    },
+    {
+      "text": "999.192.0.2.4",
+      "expected": false,
+      "returned": null,
+      "ok": false
+    },
+    {
+      "text": "192.0.2.4.5",
+      "expected": false,
+      "returned": null,
+      "ok": false
+    },
+    {
+      "text": "x192.0.2.4",
+      "expected": false,
+      "returned": null,
+      "ok": false
+    },
+    {
+      "text": "999.0.1.2",
+      "expected": false,
+      "returned": null,
+      "ok": false
+    }
+  ],
+  "Q-T05": [
+    {
+      "text": "IP: 192.0.2.4",
+      "expected": true,
+      "returned": false,
+      "ok": false
+    },
+    {
+      "text": "0.0.0.0",
+      "expected": true,
+      "returned": false,
+      "ok": false
+    },
+    {
+      "text": "255.255.255.255",
+      "expected": true,
+      "returned": false,
+      "ok": false
+    },
+    {
+      "text": "1.2.3.4 and 0.0.0.0",
+      "expected": true,
+      "returned": false,
+      "ok": false
+    },
+    {
+      "text": "ip-203.0.113.1!",
+      "expected": true,
+      "returned": false,
+      "ok": false
+    },
+    {
+      "text": "01.2.3.4",
+      "expected": false,
+      "returned": false,
+      "ok": true
+    },
+    {
+      "text": "999.192.0.2.4",
+      "expected": false,
+      "returned": false,
+      "ok": true
+    },
+    {
+      "text": "192.0.2.4.5",
+      "expected": false,
+      "returned": false,
+      "ok": true
+    },
+    {
+      "text": "x192.0.2.4",
+      "expected": false,
+      "returned": false,
+      "ok": true
+    },
+    {
+      "text": "999.0.1.2",
+      "expected": false,
+      "returned": false,
+      "ok": true
+    }
+  ],
+  "G-T05-v2": [
+    {
+      "text": "IP: 192.0.2.4",
+      "expected": true,
+      "returned": true,
+      "ok": true
+    },
+    {
+      "text": "0.0.0.0",
+      "expected": true,
+      "returned": false,
+      "ok": false
+    },
+    {
+      "text": "255.255.255.255",
+      "expected": true,
+      "returned": true,
+      "ok": true
+    },
+    {
+      "text": "1.2.3.4 and 0.0.0.0",
+      "expected": true,
+      "returned": false,
+      "ok": false
+    },
+    {
+      "text": "ip-203.0.113.1!",
+      "expected": true,
+      "returned": true,
+      "ok": true
+    },
+    {
+      "text": "01.2.3.4",
+      "expected": false,
+      "returned": false,
+      "ok": true
+    },
+    {
+      "text": "999.192.0.2.4",
+      "expected": false,
+      "returned": false,
+      "ok": true
+    },
+    {
+      "text": "192.0.2.4.5",
+      "expected": false,
+      "returned": true,
+      "ok": false
+    },
+    {
+      "text": "x192.0.2.4",
+      "expected": false,
+      "returned": false,
+      "ok": true
+    },
+    {
+      "text": "999.0.1.2",
+      "expected": false,
+      "returned": false,
+      "ok": true
+    }
+  ],
+  "Q-T05-v2": [
+    {
+      "text": "IP: 192.0.2.4",
+      "expected": true,
+      "returned": false,
+      "ok": false
+    },
+    {
+      "text": "0.0.0.0",
+      "expected": true,
+      "returned": true,
+      "ok": true
+    },
+    {
+      "text": "255.255.255.255",
+      "expected": true,
+      "returned": true,
+      "ok": true
+    },
+    {
+      "text": "1.2.3.4 and 0.0.0.0",
+      "expected": true,
+      "returned": false,
+      "ok": false
+    },
+    {
+      "text": "ip-203.0.113.1!",
+      "expected": true,
+      "returned": false,
+      "ok": false
+    },
+    {
+      "text": "01.2.3.4",
+      "expected": false,
+      "returned": true,
+      "ok": false
+    },
+    {
+      "text": "999.192.0.2.4",
+      "expected": false,
+      "returned": false,
+      "ok": true
+    },
+    {
+      "text": "192.0.2.4.5",
+      "expected": false,
+      "returned": false,
+      "ok": true
+    },
+    {
+      "text": "x192.0.2.4",
+      "expected": false,
+      "returned": false,
+      "ok": true
+    },
+    {
+      "text": "999.0.1.2",
+      "expected": false,
+      "returned": true,
+      "ok": false
+    }
+  ]
+}
