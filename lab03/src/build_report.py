@@ -101,7 +101,9 @@ def render_intro(doc, rows, config, groups):
               "если она возникла. Контрольные суммы исходных наборов сохранены в config.json.")
     table(doc, "Таблица 2 — Состав вызовов", ["Конфигурация", "Назначение", "Входы"],
           [(g["condition"], {"development": "Исходное сравнение", "comparison": "Уточнение и изменение формата",
-                           "schema": "Проверка JSON Schema", "holdout": "Новые записи", "individual": "Индивидуальные акты"}[g["series"]],
+                           "schema": "Проверка JSON Schema", "holdout": "Новые записи",
+                           "targeted": "Дополнительная серия с парными примерами",
+                           "individual": "Индивидуальные акты"}[g["series"]],
             g["count"]) for g in groups], (3.4, 10.1, 3.0))
 
 
@@ -131,7 +133,8 @@ def render_prompts(doc, revision_notes):
            ("V2 с примерами", "V2 и три независимых демонстрации", "Влияние few-shot при той же форме"),
            ("V3", "Уточнение правил по исходным прогонам", "Изменение классификации и реакции на граничные данные"),
            ("V4 JSON", "У V3 заменена только форма вывода", "Чистый JSON и соответствие контракту"),
-           ("V4 Schema", "Тот же V4 и серверная JSON Schema", "Синтаксис и типы на пяти тех же входах")],
+           ("V4 Schema", "Тот же V4 и серверная JSON Schema", "Синтаксис и типы на пяти тех же входах"),
+           ("V5", "Парные примеры с одним отличием в результате чтения", "Контроль ошибок на шести выбранных входах")],
           (3.1, 6.5, 6.9))
     doc.add_heading("4.1. Базовый V1 и структурированный V2", level=2)
     paragraph(doc, f"V1: «{prompt('prompt_v1.txt')}»",
@@ -154,7 +157,7 @@ def render_prompts(doc, revision_notes):
 
 DISPLAY = {
     "v1": "V1", "v2": "V2", "v2_few_shot": "V2+F", "v3": "V3",
-    "v4_json": "V4 JSON", "v4_schema": "V4 Schema", "individual": "Акты",
+    "v4_json": "V4 JSON", "v4_schema": "V4 Schema", "v5_pairs": "V5", "individual": "Акты",
 }
 
 
@@ -192,7 +195,8 @@ def evaluation(doc, rows, groups):
           (2.65, 2.45, 2.35, 2.5, 2.1, 2.0, 2.45))
     paragraph(doc, "Столбец «Форма» учитывает требования именно соответствующей версии. "
               "Для V1 это наличие свободного ответа. Для V2 и V3 требуются пять строк, для V4 — объект "
-              "строгого состава. Синтаксический JSON показан отдельным числом.")
+              "с ожидаемыми ключами, типами и кодами. Синтаксический JSON показан отдельно. "
+              "Ограничение числа цитат не входит в структурный контракт и измеряется отдельно.")
     for label, sequence in (
         ("Таблица 7 — Оценки исходных версий", ("v1", "v2", "v2_few_shot")),
         ("Таблица 8 — Оценки уточнённых версий", ("v3", "v4_json")),
@@ -263,6 +267,16 @@ def verification(doc, rows, groups):
     paragraph(doc, "Проверка отличает читаемый JSON от объекта, удовлетворяющего контракту. "
               "Схема ограничивает структуру и значения кодов. Она не доказывает верность категории, "
               "буквальность цитаты и подтверждение результата в исходной записи.")
+    fail = wire["T06"]["measurement"]
+    if fail["json"] and not fail["strict"]:
+        paragraph(doc, f"T06 до применения схемы разобрался как JSON, но получил "
+                  f"{choice(fail)}. Это отличается от эталона insufficient_data / unknown. "
+                  "Допустимый набор кодов проверяется независимо от успешного разбора.")
+    extras = sum(r["measurement"]["quote_limit_ok"] is False for r in picked)
+    if extras:
+        paragraph(doc, f"В {extras} из {len(picked)} ответов со схемой зафиксировано нарушение "
+                  "ограничения на число цитат. Переданная схема проверяет массив строк, "
+                  "а максимум в две цитаты задан текстом промпта.")
     holdout = {case["id"]: case for case in read("holdout.json")}
     table(doc, "Таблица 11 — Новые случаи, не использованные для настройки V3",
           ["№", "Текст записи", "Эталон", "Категория / риск модели"],
@@ -275,6 +289,43 @@ def verification(doc, rows, groups):
               "Она не заменяет оценку на более широкой выборке.")
 
 
+def targeted(doc, rows):
+    doc.add_heading("7.1. Контроль с парными примерами", level=2)
+    paragraph(doc, "После просмотра V3 и V4 была составлена дополнительная инструкция для "
+              "проверки сохраняющейся ошибки. В паре демонстраций гость имеет один и тот же запрет. "
+              "В первой записи получен отказ, во второй подтверждено чтение. В отличие от "
+              "добавления JSON Schema, эта серия меняет системный промпт и сохраняет обычный JSON-вывод.",
+              "В контроль включены три отказа, один подтверждённый случай, один конфликт источников "
+              "и один пример без правила доступа. Файл prompts/prompt_v5_pairs.txt содержит "
+              "оба демонстрационных JSON-вывода. Оценки V5 сопоставимы с V4 на этих шести входах.")
+    reference = {row["case"]: row for row in rows if row["condition"] == "v4_json"}
+    comparison = [row for row in rows if row["series"] == "targeted"]
+    table(doc, "Таблица 12 — V4 и V5 при одинаковых входах", ["№", "Класс и риск V4",
+          "Класс и риск V5", "Строгий JSON V5", "Категория и риск верны"], [
+          (r["case"], choice(reference[r["case"]]["measurement"]), choice(r["measurement"]),
+           "да" if r["measurement"]["strict"] else "нет",
+           "да" if r["measurement"]["classification_ok"] else "нет") for r in comparison
+    ], (1.3, 4.65, 4.65, 2.8, 3.1))
+    before = sum(reference[row["case"]]["measurement"]["classification_ok"] for row in comparison)
+    after = sum(row["measurement"]["classification_ok"] for row in comparison)
+    paragraph(doc, f"Совпадение класса и риска на контрольной подборке — {before} из {len(comparison)} "
+              f"у V4 и {after} из {len(comparison)} у V5. Набор целенаправленно включает известные "
+              "затруднения и не заменяет результаты на основной десятке.")
+    over = sum(r["measurement"]["citation_count"] > 2 for r in comparison)
+    if over:
+        paragraph(doc, f"В {over} ответах V5 выведено больше двух цитат. "
+                  "Это нарушение инструкции учитывается отдельно от правильности категории и риска.")
+    missing_rule = next(r for r in comparison if r["case"] == "H03")
+    if not missing_rule["measurement"]["classification_ok"]:
+        paragraph(doc, f"На H03 V5 вернул {choice(missing_rule['measurement'])}. Запись сообщает "
+                  "о выполненном чтении, но не содержит правила доступа. Из факта выполнения "
+                  "нельзя вывести разрешённость операции. Эталон — insufficient_data / unknown.")
+
+
+def choice(value):
+    return f"{value.get('category_seen') or '—'} / {value.get('risk_seen') or '—'}"
+
+
 def individual(doc, rows):
     doc.add_heading("8. Индивидуальное задание", level=1)
     paragraph(doc, "Задача — извлечение из текста акта номера, типа носителя и количества. "
@@ -283,7 +334,7 @@ def individual(doc, rows):
     doc.add_heading("8.1. Итоговый промпт", level=2)
     lines(doc, prompt("prompt_individual.txt"))
     cases = {item["id"]: item for item in read("individual.json")}
-    table(doc, "Таблица 12 — Пять тестов извлечения",
+    table(doc, "Таблица 13 — Пять тестов извлечения",
           ["№", "Вход", "Эталонный JSON", "Полученный JSON", "Итог"],
           [(r["case"], display_input(cases[r["case"]]), json_fragment(cases[r["case"]]["gold"]),
             brief(r["answer"], 170) or "—", "точно" if r["measurement"]["exact"] else
@@ -292,6 +343,11 @@ def individual(doc, rows):
     paragraph(doc, "Точное совпадение засчитывается только для исходного JSON с корректными полями, "
               "типами и значениями. Число не достраивается по сведениям об упаковке. При "
               "неподтверждённом исправлении используется null, как предусмотрено контрактом.")
+    conflict = next(r for r in rows if r["case"] == "I04" and r["series"] == "individual")
+    if not conflict["measurement"]["exact"]:
+        paragraph(doc, "В I04 в акте указаны два несовместимых количества. Модель выбрала одно число "
+                  "и не отметила конфликт, хотя исправление не подтверждено. Пустая запись I05 "
+                  "разбирается как отдельный граничный случай, а не как подтверждение корректности I04.")
 
 
 def build(args):
@@ -307,9 +363,11 @@ def build(args):
     main = evaluation(doc, rows, groups)
     examples_and_tests(doc, rows)
     verification(doc, rows, groups)
+    targeted(doc, rows)
     individual(doc, rows)
     doc.add_heading("9. Вывод", level=1)
     ranking = next(group for group in groups if group["series"] == "individual")
+    contrast = next(group for group in groups if group["series"] == "targeted")
     paragraph(doc, f"Выполнено {summary['overall']['count']} вызова через API, "
               f"технических ошибок — {summary['overall']['errors']}. Набор из десяти записей "
               "оставался неизменным при основных сравнениях. "
@@ -317,7 +375,9 @@ def build(args):
               f"V2 — {number(main['v2']['quality_mean'])}, V2 с примерами — "
               f"{number(main['v2_few_shot']['quality_mean'])}, V3 — {number(main['v3']['quality_mean'])}. "
               f"В V4 разобрано {main['v4_json']['json']} JSON-объектов из 10. "
-              "Правильность синтаксиса и фрагментов источника проверялась отдельно. "
+              f"Категория и риск в V4 совпали с эталоном в {main['v4_json']['classification_ok']} случаях из 10. "
+              f"В подборке с парными примерами получено {contrast['classification_ok']} из {contrast['count']} "
+              "верных сочетаний категории и риска. "
               f"В индивидуальной серии полностью совпали {ranking['exact']} из {ranking['count']} ответов. "
               "Дальнейшие изменения следует проверять на новых записях, поскольку исходные десять "
               "примеров использовались и для выбора формулировок.")

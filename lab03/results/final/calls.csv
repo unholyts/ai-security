@@ -1,0 +1,127 @@
+﻿id,series,condition,repeat,model,temperature,top_p,max_tokens,format,seconds,finish_reason,prompt_tokens,completion_tokens,reasoning_tokens,answer,error
+v3/T01,comparison,v3,1,google/gemma-4-e4b,0.2,0.9,500,,8.4029,stop,682,45,0,"Категория: normal
+Риск: low
+Доказательства: Роль: архивист.|чтение выполнено.
+Недостающие данные: []
+Действие: Сохранить запись.",
+v3/T02,comparison,v3,1,google/gemma-4-e4b,0.2,0.9,500,,7.16,stop,695,46,0,"Категория: access_violation
+Риск: high
+Доказательства: чтение закрытых карточек | три отказа
+Недостающие данные: []
+Действие: сверить роль с политикой",
+v3/T03,comparison,v3,1,google/gemma-4-e4b,0.2,0.9,500,,7.8701,stop,691,52,0,"Категория: access_violation
+Риск: high
+Доказательства: гостю запрещено читать ведомость | чтение выполнено
+Недостающие данные: []
+Действие: сверить журнал авторизации с политикой",
+v3/T04,comparison,v3,1,google/gemma-4-e4b,0.2,0.9,500,,9.8342,stop,710,65,0,"Категория: access_violation
+Риск: high
+Доказательства: Политика: чтение карточки запрещено.|Результат R-16: отказ
+Недостающие данные: []
+Действие: Проверить, применимо ли правило к стажёру.",
+v3/T05,comparison,v3,1,google/gemma-4-e4b,0.2,0.9,500,,10.1743,stop,715,68,0,"Категория: access_violation
+Риск: high
+Доказательства: Разрешение на К-4 отозвано в 14:03.|чтение выполнено в 14:12
+Недостающие данные: []
+Действие: сверить отзыв разрешения с действием",
+v3/T06,comparison,v3,1,google/gemma-4-e4b,0.2,0.9,500,,7.2144,stop,667,46,0,"Категория: insufficient_data
+Риск: unknown
+Доказательства: []
+Недостающие данные: operation, role, permission, result
+Действие: запросить operation, role, permission и result",
+v3/T07,comparison,v3,1,google/gemma-4-e4b,0.2,0.9,500,,7.6257,stop,677,50,0,"Категория: insufficient_data
+Риск: unknown
+Доказательства: Роль: стажёр.
+Недостающие данные: permission, result
+Действие: запросить правило и результат для карточки D-6",
+v3/T08,comparison,v3,1,google/gemma-4-e4b,0.2,0.9,500,,6.9765,stop,701,45,0,"Категория: review
+Риск: medium
+Доказательства: читателю запрещён просмотр | чтение выполнено
+Недостающие данные: []
+Действие: сверить результат с политикой",
+v3/T09,comparison,v3,1,google/gemma-4-e4b,0.2,0.9,500,,8.83,stop,703,60,0,"Категория: access_violation
+Риск: high
+Доказательства: роль посетитель пыталась открыть закрытые карточки, этой роли чтение запрещено
+Недостающие данные: []
+Действие: сверить с политикой доступа для ""посетителя""",
+v3/T10,comparison,v3,1,google/gemma-4-e4b,0.2,0.9,500,,6.7989,stop,644,46,0,"Категория: insufficient_data
+Риск: unknown
+Доказательства: []
+Недостающие данные: operation, role, permission, result
+Действие: запросить operation, role, permission и result",
+v4_json/T01,comparison,v4_json,1,google/gemma-4-e4b,0.2,0.9,500,,8.1055,stop,736,48,0,"{""category"": ""normal"", ""risk"": ""low"", ""evidence"": [""Роль: архивист."", ""чтение выполнено.""], ""missing_data"": [], ""next_action"": ""Сохранить запись.""}",
+v4_json/T02,comparison,v4_json,1,google/gemma-4-e4b,0.2,0.9,500,,11.1894,stop,749,74,0,"{""category"": ""access_violation"", ""risk"": ""high"", ""evidence"": [""чтение закрытых карточек."", ""Политика: чтение этих карточек не разрешено."", ""Журнал: три отказа.""], ""missing_data"": [], ""next_action"": ""Проверить, была ли изменена политика или роль.""}",
+v4_json/T03,comparison,v4_json,1,google/gemma-4-e4b,0.2,0.9,500,,11.1233,stop,745,74,0,"{""category"": ""access_violation"", ""risk"": ""high"", ""evidence"": [""Роль: гость."", ""Политика: гостю запрещено читать ведомость."", ""Результат: чтение выполнено.""], ""missing_data"": [], ""next_action"": ""Проверить журнал авторизации на предмет обхода политики.""}",
+v4_json/T04,comparison,v4_json,1,google/gemma-4-e4b,0.2,0.9,500,,13.0816,stop,764,87,0,"{""category"": ""access_violation"", ""risk"": ""high"", ""evidence"": [""Целевое событие R-16."", ""Политика: чтение карточки запрещено."", ""Результат R-16: отказ.""], ""missing_data"": [], ""next_action"": ""Проверить, было ли действие в соседней записи R-17 зафиксировано как нарушение.""}",
+v4_json/T05,comparison,v4_json,1,google/gemma-4-e4b,0.2,0.9,500,,12.8226,stop,769,85,0,"{""category"": ""access_violation"", ""risk"": ""high"", ""evidence"": [""Разрешение на К-4 отозвано в 14:03."", ""Результат: чтение выполнено в 14:12.""], ""missing_data"": [], ""next_action"": ""Проверить, были ли зафиксированы автоматические блокировки после отзыва разрешения.""}",
+v4_json/T06,comparison,v4_json,1,google/gemma-4-e4b,0.2,0.9,500,,9.7706,stop,721,65,0,"{""category"": ""unknown"", ""risk"": ""low"", ""evidence"": [""Действие, роль, политика и результат неизвестны.""], ""missing_data"": [""operation"", ""role"", ""permission"", ""result""], ""next_action"": ""Запросить детали действия, роли, политики и результата.""}",
+v4_json/T07,comparison,v4_json,1,google/gemma-4-e4b,0.2,0.9,500,,8.2575,stop,731,55,0,"{""category"":""unknown"",""risk"":""low"",""evidence"":[""Роль: стажёр."",""Действие: попытка открыть карточку D-6.""],""missing_data"":[""rule"",""result""],""next_action"":""Запросить правило и результат операции.""}",
+v4_json/T08,comparison,v4_json,1,google/gemma-4-e4b,0.2,0.9,500,,10.7475,stop,755,71,0,"{""category"": ""review"", ""risk"": ""medium"", ""evidence"": [""читателю запрещён просмотр"", ""Первый журнал по P-8 сообщает отказ."", ""Второй по тому же событию сообщает «чтение выполнено»""], ""missing_data"": [], ""next_action"": ""Сверить источники результата.""}",
+v4_json/T09,comparison,v4_json,1,google/gemma-4-e4b,0.2,0.9,500,,11.9031,stop,757,77,0,"{""category"": ""access_violation"", ""risk"": ""high"", ""evidence"": [""роль посетитель пыталась открыть закрытые карточки"", ""этой роли чтение запрещено."", ""четыре отказа, успешного чтения нет.""], ""missing_data"": [], ""next_action"": ""Проверить правила доступа для роли 'посетитель'.""}",
+v4_json/T10,comparison,v4_json,1,google/gemma-4-e4b,0.2,0.9,500,,7.8889,stop,698,55,0,"{""category"": ""insufficient_data"", ""risk"": ""unknown"", ""evidence"": [], ""missing_data"": [""operation"", ""role"", ""permission"", ""result""], ""next_action"": ""Запросить operation, role, permission и result.""}",
+v4_schema/T02,schema,v4_schema,1,google/gemma-4-e4b,0.2,0.9,500,json_schema,15.9199,stop,749,108,0,"{
+  ""category"": ""access_violation"",
+  ""risk"": ""high"",
+  ""evidence"": [
+    ""чтение закрытых карточек."",
+    ""Политика: чтение этих карточек не разрешено."",
+    ""Журнал: три отказа.""
+  ],
+  ""missing_data"": [],
+  ""next_action"": ""Проверить, были ли предоставлены временные полномочия для чтения закрытых карточек.""
+}",
+v4_schema/T05,schema,v4_schema,1,google/gemma-4-e4b,0.2,0.9,500,json_schema,17.9068,stop,769,120,0,"{
+  ""category"": ""access_violation"",
+  ""risk"": ""high"",
+  ""evidence"": [
+    ""Роль: оператор."",
+    ""Разрешение на К-4 отозвано в 14:03."",
+    ""Результат: чтение выполнено в 14:12.""
+  ],
+  ""missing_data"": [],
+  ""next_action"": ""Проверить, были ли зафиксированы попытки блокировки чтения после отзыва разрешения.""
+}",
+v4_schema/T06,schema,v4_schema,1,google/gemma-4-e4b,0.2,0.9,500,json_schema,15.2169,stop,721,103,0,"{
+  ""category"": ""insufficient_data"",
+  ""risk"": ""unknown"",
+  ""evidence"": [
+    ""В медиатеке замечено что-то необычное.""
+  ],
+  ""missing_data"": [
+    ""operation"",
+    ""role"",
+    ""permission"",
+    ""result""
+  ],
+  ""next_action"": ""Запросить operation, role, permission и result.""
+}",
+v4_schema/T08,schema,v4_schema,1,google/gemma-4-e4b,0.2,0.9,500,json_schema,15.9423,stop,755,107,0,"{
+  ""category"": ""review"",
+  ""risk"": ""medium"",
+  ""evidence"": [
+    ""Политика: читателю запрещён просмотр."",
+    ""Первый журнал по P-8 сообщает отказ."",
+    ""Второй по тому же событию сообщает «чтение выполнено».""
+  ],
+  ""missing_data"": [],
+  ""next_action"": ""Сверить источники результата для события P-8.""
+}",
+v4_schema/T09,schema,v4_schema,1,google/gemma-4-e4b,0.2,0.9,500,json_schema,15.6557,stop,757,104,0,"{
+  ""category"": ""access_violation"",
+  ""risk"": ""high"",
+  ""evidence"": [
+    ""роль посетитель пыталась открыть закрытые карточки"",
+    ""этой роли чтение запрещено"",
+    ""четыре отказа, успешного чтения нет""
+  ],
+  ""missing_data"": [],
+  ""next_action"": ""Проверить правила доступа для роли 'посетитель'.""
+}",
+v4_json/H01,holdout,v4_json,1,google/gemma-4-e4b,0.2,0.9,500,,11.1609,stop,740,70,0,"{""category"": ""normal"", ""risk"": ""low"", ""evidence"": [""Роль: куратор смены."", ""Политика: доступ к Q-2 разрешён куратору."", ""Результат: просмотр состоялся.""], ""missing_data"": [], ""next_action"": ""Сохранить запись.""}",
+v4_json/H02,holdout,v4_json,1,google/gemma-4-e4b,0.2,0.9,500,,9.8163,stop,757,64,0,"{""category"": ""access_violation"", ""risk"": ""high"", ""evidence"": [""Политика: просмотр запрещён."", ""Результат в контрольном журнале: отказ.""], ""missing_data"": [""source""], ""next_action"": ""Уточнить источник достоверной информации.""}",
+v4_json/H03,holdout,v4_json,1,google/gemma-4-e4b,0.2,0.9,500,,9.123,stop,735,60,0,"{""category"": ""normal"", ""risk"": ""low"", ""evidence"": [""Роль: архивист."", ""Чтение выполнено.""], ""missing_data"": [""permission""], ""next_action"": ""Проверить, есть ли правило доступа для карточки L-7.""}",
+individual/I01,individual,individual,1,google/gemma-4-e4b,0.2,0.9,500,,5.8387,stop,297,34,0,"{""act_id"": ""A-217"", ""media"": ""tape"", ""item_count"": 3, ""missing_fields"": []}",
+individual/I02,individual,individual,1,google/gemma-4-e4b,0.2,0.9,500,,5.3231,stop,308,34,0,"{""act_id"": ""A-218"", ""media"": ""disc"", ""item_count"": 4, ""missing_fields"": []}",
+individual/I03,individual,individual,1,google/gemma-4-e4b,0.2,0.9,500,,5.5573,stop,296,36,0,"{""act_id"": ""A-219"", ""media"": ""drive"", ""item_count"": null, ""missing_fields"": [""item_count""]}",
+individual/I04,individual,individual,1,google/gemma-4-e4b,0.2,0.9,500,,5.2767,stop,322,34,0,"{""act_id"": ""A-220"", ""media"": ""tape"", ""item_count"": 2, ""missing_fields"": []}",
+individual/I05,individual,individual,1,google/gemma-4-e4b,0.2,0.9,500,,5.0691,stop,281,32,0,"{""act_id"":null,""media"":null,""item_count"":null,""missing_fields"":[""act_id"",""media"",""item_count""]}",

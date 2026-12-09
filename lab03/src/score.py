@@ -92,7 +92,7 @@ def typed_field_count(value):
 def measure_structured(row, case):
     answer = row["answer"].strip()
     wire = json_object(answer)
-    if row["condition"].startswith("v4"):
+    if row["condition"].startswith(("v4", "v5")):
         expected = wire
         strict = structure(expected)
         obj = expected or json_object(unbox(answer)) or from_lines(unbox(answer))
@@ -148,6 +148,8 @@ def measure_structured(row, case):
         "json": wire is not None, "category_seen": obj.get("category"), "risk_seen": obj.get("risk"),
         "missing_seen": missing, "literal_citations": len(anchored),
         "citation_count": len(evidence or []), "format_marker_seen": marker_present,
+        "quote_limit_ok": evidence is not None and len(evidence) <= 2
+        if row["condition"] in {"v3", "v4_json", "v4_schema", "v5_pairs"} else None,
     }
 
 
@@ -224,6 +226,7 @@ def main():
     parser.add_argument("--out", type=Path, default=ROOT / "results")
     parser.add_argument("--runs", nargs="+", type=Path, default=[
         ROOT / "results" / "development" / "calls.json", ROOT / "results" / "final" / "calls.json",
+        ROOT / "results" / "targeted" / "calls.json",
     ])
     parser.add_argument("--baseline", type=Path, default=ROOT / "results" / "baseline_review.json")
     args = parser.parse_args()

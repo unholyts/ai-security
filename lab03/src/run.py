@@ -19,6 +19,7 @@ CATEGORIES = ("normal", "review", "access_violation", "insufficient_data")
 RISKS = ("low", "medium", "high", "unknown")
 GAPS = ("operation", "role", "permission", "result", "source")
 SCHEMA_CASES = {"T02", "T05", "T06", "T08", "T09"}
+CONTRAST_CASES = {"T02", "T03", "T04", "T08", "T09", "H03"}
 
 
 def json_schema(name, properties):
@@ -66,6 +67,9 @@ def make_plan(phase):
             ("v4_json", "holdout", json_prompt, read("holdout.json"), None),
             ("individual", "individual", prompt("prompt_individual.txt"), read("individual.json"), None),
         ])
+    if phase in ("targeted", "all"):
+        config.append(("v5_pairs", "targeted", prompt("prompt_v5_pairs.txt"),
+                       [c for c in cases + read("holdout.json") if c["id"] in CONTRAST_CASES], None))
     plan = []
     for version, series, system, fixtures, schema in config:
         for case in fixtures:
@@ -137,7 +141,7 @@ def read_file(path):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--phase", choices=("development", "final", "all"), required=True)
+    parser.add_argument("--phase", choices=("development", "final", "targeted", "all"), required=True)
     parser.add_argument("--base-url", default=os.environ.get("LLM_BASE_URL", "http://127.0.0.1:1235/v1"))
     parser.add_argument("--model", default=os.environ.get("LAB03_MODEL", DEFAULT_MODEL))
     parser.add_argument("--out", type=Path, default=ROOT / "results" / "new-run")
