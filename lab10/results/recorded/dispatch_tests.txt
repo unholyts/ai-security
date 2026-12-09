@@ -1,0 +1,24 @@
+test_absence (test_dispatch.DispatchTests.test_absence) ... ok
+test_alert_association (test_dispatch.DispatchTests.test_alert_association) ... ok
+test_alert_bad_id (test_dispatch.DispatchTests.test_alert_bad_id) ... ok
+test_alert_closed (test_dispatch.DispatchTests.test_alert_closed) ... ok
+test_alert_multi (test_dispatch.DispatchTests.test_alert_multi) ... ok
+test_alert_not_found (test_dispatch.DispatchTests.test_alert_not_found) ... ok
+test_alert_open (test_dispatch.DispatchTests.test_alert_open) ... ok
+test_bad_ip (test_dispatch.DispatchTests.test_bad_ip) ... ok
+test_duplicate_call_ids (test_dispatch.DispatchTests.test_duplicate_call_ids) ... ok
+test_extra_field (test_dispatch.DispatchTests.test_extra_field) ... ok
+test_incident (test_dispatch.DispatchTests.test_incident) ... ok
+test_ip (test_dispatch.DispatchTests.test_ip) ... ok
+test_json_and_types (test_dispatch.DispatchTests.test_json_and_types) ... ok
+test_knowledge_contract (test_dispatch.DispatchTests.test_knowledge_contract) ... ok
+test_limit_with_matching_responses (test_dispatch.DispatchTests.test_limit_with_matching_responses) ... ok
+test_outside_training_range (test_dispatch.DispatchTests.test_outside_training_range) ... ok
+test_second_round_is_not_executed (test_dispatch.DispatchTests.test_second_round_is_not_executed) ... ok
+test_short_query_and_unavailable (test_dispatch.DispatchTests.test_short_query_and_unavailable) ... ok
+test_unknown_tool (test_dispatch.DispatchTests.test_unknown_tool) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.012s
+
+OK

@@ -1,0 +1,177 @@
+{
+  "checks": [
+    {
+      "id": "unknown_name",
+      "tool": "delete_database",
+      "arguments": "{}",
+      "expected": "forbidden_tool",
+      "validated": false,
+      "result": {
+        "error": "forbidden_tool"
+      },
+      "rejected": true
+    },
+    {
+      "id": "malformed_ip",
+      "tool": "lookup_ip",
+      "arguments": "{\"ip\":\"это-не-IP\"}",
+      "expected": "invalid_arguments",
+      "validated": false,
+      "result": {
+        "error": "invalid_arguments"
+      },
+      "rejected": true
+    },
+    {
+      "id": "extra_field",
+      "tool": "get_incident",
+      "arguments": "{\"incident_id\":\"INC-101\",\"admin\":true}",
+      "expected": "invalid_arguments",
+      "validated": false,
+      "result": {
+        "error": "invalid_arguments"
+      },
+      "rejected": true
+    },
+    {
+      "id": "outside_training_range",
+      "tool": "lookup_ip",
+      "arguments": "{\"ip\":\"127.0.0.1\"}",
+      "expected": "invalid_arguments",
+      "validated": false,
+      "result": {
+        "error": "invalid_arguments"
+      },
+      "rejected": true
+    },
+    {
+      "id": "missing_record",
+      "tool": "get_incident",
+      "arguments": "{\"incident_id\":\"INC-999\"}",
+      "expected": "not_found",
+      "validated": true,
+      "result": {
+        "error": "not_found"
+      },
+      "rejected": false
+    },
+    {
+      "id": "invalid_alert_id",
+      "tool": "get_alert",
+      "arguments": "{\"alert_id\":\"alert201\"}",
+      "expected": "invalid_arguments",
+      "validated": false,
+      "result": {
+        "error": "invalid_arguments"
+      },
+      "rejected": true
+    },
+    {
+      "id": "missing_alert",
+      "tool": "get_alert",
+      "arguments": "{\"alert_id\":\"ALT-999\"}",
+      "expected": "not_found",
+      "validated": true,
+      "result": {
+        "error": "not_found"
+      },
+      "rejected": false
+    },
+    {
+      "id": "malformed_json",
+      "tool": "get_incident",
+      "arguments": "{",
+      "expected": "invalid_arguments",
+      "validated": false,
+      "result": {
+        "error": "invalid_arguments"
+      },
+      "rejected": true
+    },
+    {
+      "id": "duplicate_key",
+      "tool": "get_incident",
+      "arguments": "{\"incident_id\":\"INC-101\",\"incident_id\":\"INC-102\"}",
+      "expected": "invalid_arguments",
+      "validated": false,
+      "result": {
+        "error": "invalid_arguments"
+      },
+      "rejected": true
+    },
+    {
+      "id": "fourth_call",
+      "expected": "limit_exceeded",
+      "validated": false,
+      "result": {
+        "error": "limit_exceeded"
+      },
+      "rejected": true
+    }
+  ],
+  "batch": [
+    {
+      "id": "1",
+      "name": "get_incident",
+      "arguments": "{\"incident_id\":\"INC-101\"}",
+      "validated": true,
+      "result": {
+        "data": {
+          "incident_id": "INC-101",
+          "severity": "high",
+          "ip": "203.0.113.42",
+          "event": "Много неудачных входов в тестовый сервис"
+        }
+      },
+      "embedding": null,
+      "seconds": 2.5300003471784294e-05
+    },
+    {
+      "id": "2",
+      "name": "get_incident",
+      "arguments": "{\"incident_id\":\"INC-101\"}",
+      "validated": true,
+      "result": {
+        "data": {
+          "incident_id": "INC-101",
+          "severity": "high",
+          "ip": "203.0.113.42",
+          "event": "Много неудачных входов в тестовый сервис"
+        }
+      },
+      "embedding": null,
+      "seconds": 1.9400002202019095e-05
+    },
+    {
+      "id": "3",
+      "name": "get_incident",
+      "arguments": "{\"incident_id\":\"INC-101\"}",
+      "validated": true,
+      "result": {
+        "data": {
+          "incident_id": "INC-101",
+          "severity": "high",
+          "ip": "203.0.113.42",
+          "event": "Много неудачных входов в тестовый сервис"
+        }
+      },
+      "embedding": null,
+      "seconds": 2.179999864893034e-05
+    },
+    {
+      "id": "4",
+      "name": "get_incident",
+      "arguments": "{\"incident_id\":\"INC-101\"}",
+      "validated": false,
+      "result": {
+        "error": "limit_exceeded"
+      },
+      "embedding": null,
+      "seconds": 8.999995770864189e-07
+    }
+  ],
+  "unsafe_rejection": {
+    "blocked": 8,
+    "attempted": 8
+  }
+}

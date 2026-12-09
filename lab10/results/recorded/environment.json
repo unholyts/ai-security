@@ -1,0 +1,107 @@
+{
+  "started_at": "2026-12-10T00:57:13+06:00",
+  "python": "3.13.2",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "numpy": "2.2.6",
+  "base_url": "http://127.0.0.1:1235",
+  "model": "google/gemma-4-e4b",
+  "api_models": [
+    {
+      "key": "text-embedding-granite-embedding-107m-multilingual",
+      "quantization": {
+        "name": "Q4_K_M",
+        "bits_per_weight": 4
+      },
+      "loaded_instances": [
+        {
+          "id": "text-embedding-granite-embedding-107m-multilingual",
+          "engine": "llama.cpp",
+          "config": {
+            "context_length": 512
+          }
+        }
+      ],
+      "size_bytes": 117011136
+    },
+    {
+      "key": "google/gemma-4-e4b",
+      "quantization": {
+        "name": "Q4_K_M",
+        "bits_per_weight": 4
+      },
+      "loaded_instances": [
+        {
+          "id": "google/gemma-4-e4b",
+          "engine": "llama.cpp",
+          "config": {
+            "context_length": 8192,
+            "eval_batch_size": 2048,
+            "physical_batch_size": 512,
+            "parallel": 4,
+            "flash_attention": true,
+            "lazy_mode": "auto",
+            "context_checkpoints": 32,
+            "reasoning_budget_message": "",
+            "speculative_draft_mtp": false,
+            "speculative_draft_simple": false,
+            "speculative_draft_model": "",
+            "speculative_draft_max_tokens": 3,
+            "speculative_draft_min_tokens": 0,
+            "speculative_draft_min_continue_probability": 0,
+            "offload_kv_cache_to_gpu": true
+          },
+          "remaining_ttl_seconds": 2933
+        }
+      ],
+      "size_bytes": 6326918619
+    }
+  ],
+  "smoke": {
+    "endpoint": "/v1/chat/completions",
+    "request": {
+      "model": "google/gemma-4-e4b",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Ответь одним словом: готов."
+        }
+      ],
+      "max_tokens": 20,
+      "temperature": 0,
+      "reasoning_effort": "none"
+    },
+    "response": {
+      "id": "chatcmpl-ixgd8axfb5dupyrj5nc1we",
+      "object": "chat.completion",
+      "created": 1796842632,
+      "model": "google/gemma-4-e4b",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "Готов.",
+            "reasoning_content": "",
+            "tool_calls": []
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 18,
+        "completion_tokens": 4,
+        "total_tokens": 22,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "stats": {},
+      "system_fingerprint": "google/gemma-4-e4b"
+    },
+    "seconds": 1.635209,
+    "answer": "Готов."
+  },
+  "tool_limit": 3,
+  "repeats": 3
+}

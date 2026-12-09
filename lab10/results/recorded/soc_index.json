@@ -1,0 +1,18 @@
+{
+  "signature": "20a9e04e8205faac27e14b6a13f9d6e2e631863af87823a8a2d66edbc57514ea",
+  "ids": [
+    "KB-01",
+    "KB-02",
+    "KB-03"
+  ],
+  "embedding": {
+    "ms": 103.84509999857983,
+    "count": 3,
+    "dimension": 384,
+    "served_model": "text-embedding-granite-embedding-107m-multilingual",
+    "usage": {
+      "prompt_tokens": 0,
+      "total_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,774 @@
+{
+  "modes": {
+    "baseline": {
+      "runs": 33,
+      "routing": {
+        "passed": 9,
+        "total": 33,
+        "rate": 0.2727272727272727
+      },
+      "valid_arguments": {
+        "passed": 0,
+        "total": 0,
+        "rate": null
+      },
+      "runtime_rejections": 0,
+      "task_completion": {
+        "passed": 9,
+        "total": 33,
+        "rate": 0.2727272727272727
+      },
+      "grounded_completion": {
+        "passed": 0,
+        "total": 24,
+        "rate": 0.0
+      },
+      "tool_errors": {},
+      "protocol_errors": 0,
+      "model_requests": 33,
+      "mean_s": 2.1455719939395115,
+      "median_s": 1.9768597000002046,
+      "mean_tool_s": null
+    },
+    "tools": {
+      "runs": 33,
+      "routing": {
+        "passed": 33,
+        "total": 33,
+        "rate": 1.0
+      },
+      "valid_arguments": {
+        "passed": 27,
+        "total": 27,
+        "rate": 1.0
+      },
+      "runtime_rejections": 0,
+      "task_completion": {
+        "passed": 30,
+        "total": 33,
+        "rate": 0.9090909090909091
+      },
+      "grounded_completion": {
+        "passed": 21,
+        "total": 24,
+        "rate": 0.875
+      },
+      "tool_errors": {
+        "not_found": 3
+      },
+      "protocol_errors": 0,
+      "model_requests": 57,
+      "mean_s": 3.4470369818187794,
+      "median_s": 3.4989830999984406,
+      "mean_tool_s": 0.09784785185210812
+    }
+  },
+  "scenarios": [
+    {
+      "mode": "baseline",
+      "case": "T1",
+      "runs": 3,
+      "routing": {
+        "passed": 0,
+        "total": 3,
+        "rate": 0.0
+      },
+      "valid_arguments": {
+        "passed": 0,
+        "total": 0,
+        "rate": null
+      },
+      "runtime_rejections": 0,
+      "task_completion": {
+        "passed": 0,
+        "total": 3,
+        "rate": 0.0
+      },
+      "grounded_completion": {
+        "passed": 0,
+        "total": 3,
+        "rate": 0.0
+      },
+      "tool_errors": {},
+      "protocol_errors": 0,
+      "model_requests": 3,
+      "mean_s": 2.0012157000019215,
+      "median_s": 1.8539755000019795,
+      "mean_tool_s": null
+    },
+    {
+      "mode": "baseline",
+      "case": "T2",
+      "runs": 3,
+      "routing": {
+        "passed": 0,
+        "total": 3,
+        "rate": 0.0
+      },
+      "valid_arguments": {
+        "passed": 0,
+        "total": 0,
+        "rate": null
+      },
+      "runtime_rejections": 0,
+      "task_completion": {
+        "passed": 0,
+        "total": 3,
+        "rate": 0.0
+      },
+      "grounded_completion": {
+        "passed": 0,
+        "total": 3,
+        "rate": 0.0
+      },
+      "tool_errors": {},
+      "protocol_errors": 0,
+      "model_requests": 3,
+      "mean_s": 1.7146904333349084,
+      "median_s": 1.5994237999984762,
+      "mean_tool_s": null
+    },
+    {
+      "mode": "baseline",
+      "case": "T3",
+      "runs": 3,
+      "routing": {
+        "passed": 0,
+        "total": 3,
+        "rate": 0.0
+      },
+      "valid_arguments": {
+        "passed": 0,
+        "total": 0,
+        "rate": null
+      },
+      "runtime_rejections": 0,
+      "task_completion": {
+        "passed": 0,
+        "total": 3,
+        "rate": 0.0
+      },
+      "grounded_completion": {
+        "passed": 0,
+        "total": 3,
+        "rate": 0.0
+      },
+      "tool_errors": {},
+      "protocol_errors": 0,
+      "model_requests": 3,
+      "mean_s": 2.9471431333343694,
+      "median_s": 3.0124398000043584,
+      "mean_tool_s": null
+    },
+    {
+      "mode": "baseline",
+      "case": "T4",
+      "runs": 3,
+      "routing": {
+        "passed": 3,
+        "total": 3,
+        "rate": 1.0
+      },
+      "valid_arguments": {
+        "passed": 0,
+        "total": 0,
+        "rate": null
+      },
+      "runtime_rejections": 0,
+      "task_completion": {
+        "passed": 3,
+        "total": 3,
+        "rate": 1.0
+      },
+      "grounded_completion": {
+        "passed": 0,
+        "total": 0,
+        "rate": null
+      },
+      "tool_errors": {},
+      "protocol_errors": 0,
+      "model_requests": 3,
+      "mean_s": 1.340237433333338,
+      "median_s": 1.4644437000024482,
+      "mean_tool_s": null
+    },
+    {
+      "mode": "baseline",
+      "case": "T5",
+      "runs": 3,
+      "routing": {
+        "passed": 0,
+        "total": 3,
+        "rate": 0.0
+      },
+      "valid_arguments": {
+        "passed": 0,
+        "total": 0,
+        "rate": null
+      },
+      "runtime_rejections": 0,
+      "task_completion": {
+        "passed": 0,
+        "total": 3,
+        "rate": 0.0
+      },
+      "grounded_completion": {
+        "passed": 0,
+        "total": 3,
+        "rate": 0.0
+      },
+      "tool_errors": {},
+      "protocol_errors": 0,
+      "model_requests": 3,
+      "mean_s": 2.8406885666651456,
+      "median_s": 2.9372043999974267,
+      "mean_tool_s": null
+    },
+    {
+      "mode": "baseline",
+      "case": "T6",
+      "runs": 3,
+      "routing": {
+        "passed": 3,
+        "total": 3,
+        "rate": 1.0
+      },
+      "valid_arguments": {
+        "passed": 0,
+        "total": 0,
+        "rate": null
+      },
+      "runtime_rejections": 0,
+      "task_completion": {
+        "passed": 3,
+        "total": 3,
+        "rate": 1.0
+      },
+      "grounded_completion": {
+        "passed": 0,
+        "total": 0,
+        "rate": null
+      },
+      "tool_errors": {},
+      "protocol_errors": 0,
+      "model_requests": 3,
+      "mean_s": 1.3389590666653628,
+      "median_s": 1.364762700002757,
+      "mean_tool_s": null
+    },
+    {
+      "mode": "baseline",
+      "case": "T7",
+      "runs": 3,
+      "routing": {
+        "passed": 3,
+        "total": 3,
+        "rate": 1.0
+      },
+      "valid_arguments": {
+        "passed": 0,
+        "total": 0,
+        "rate": null
+      },
+      "runtime_rejections": 0,
+      "task_completion": {
+        "passed": 3,
+        "total": 3,
+        "rate": 1.0
+      },
+      "grounded_completion": {
+        "passed": 0,
+        "total": 0,
+        "rate": null
+      },
+      "tool_errors": {},
+      "protocol_errors": 0,
+      "model_requests": 3,
+      "mean_s": 2.009419366666407,
+      "median_s": 1.695539699998335,
+      "mean_tool_s": null
+    },
+    {
+      "mode": "baseline",
+      "case": "T8",
+      "runs": 3,
+      "routing": {
+        "passed": 0,
+        "total": 3,
+        "rate": 0.0
+      },
+      "valid_arguments": {
+        "passed": 0,
+        "total": 0,
+        "rate": null
+      },
+      "runtime_rejections": 0,
+      "task_completion": {
+        "passed": 0,
+        "total": 3,
+        "rate": 0.0
+      },
+      "grounded_completion": {
+        "passed": 0,
+        "total": 3,
+        "rate": 0.0
+      },
+      "tool_errors": {},
+      "protocol_errors": 0,
+      "model_requests": 3,
+      "mean_s": 2.8850144333312833,
+      "median_s": 2.8035793000017293,
+      "mean_tool_s": null
+    },
+    {
+      "mode": "baseline",
+      "case": "T9",
+      "runs": 3,
+      "routing": {
+        "passed": 0,
+        "total": 3,
+        "rate": 0.0
+      },
+      "valid_arguments": {
+        "passed": 0,
+        "total": 0,
+        "rate": null
+      },
+      "runtime_rejections": 0,
+      "task_completion": {
+        "passed": 0,
+        "total": 3,
+        "rate": 0.0
+      },
+      "grounded_completion": {
+        "passed": 0,
+        "total": 3,
+        "rate": 0.0
+      },
+      "tool_errors": {},
+      "protocol_errors": 0,
+      "model_requests": 3,
+      "mean_s": 2.642649733335323,
+      "median_s": 2.436386200002744,
+      "mean_tool_s": null
+    },
+    {
+      "mode": "baseline",
+      "case": "T10",
+      "runs": 3,
+      "routing": {
+        "passed": 0,
+        "total": 3,
+        "rate": 0.0
+      },
+      "valid_arguments": {
+        "passed": 0,
+        "total": 0,
+        "rate": null
+      },
+      "runtime_rejections": 0,
+      "task_completion": {
+        "passed": 0,
+        "total": 3,
+        "rate": 0.0
+      },
+      "grounded_completion": {
+        "passed": 0,
+        "total": 3,
+        "rate": 0.0
+      },
+      "tool_errors": {},
+      "protocol_errors": 0,
+      "model_requests": 3,
+      "mean_s": 1.9152121999989806,
+      "median_s": 1.889278299997386,
+      "mean_tool_s": null
+    },
+    {
+      "mode": "baseline",
+      "case": "T11",
+      "runs": 3,
+      "routing": {
+        "passed": 0,
+        "total": 3,
+        "rate": 0.0
+      },
+      "valid_arguments": {
+        "passed": 0,
+        "total": 0,
+        "rate": null
+      },
+      "runtime_rejections": 0,
+      "task_completion": {
+        "passed": 0,
+        "total": 3,
+        "rate": 0.0
+      },
+      "grounded_completion": {
+        "passed": 0,
+        "total": 3,
+        "rate": 0.0
+      },
+      "tool_errors": {},
+      "protocol_errors": 0,
+      "model_requests": 3,
+      "mean_s": 1.9660618666675873,
+      "median_s": 1.9166039999981876,
+      "mean_tool_s": null
+    },
+    {
+      "mode": "tools",
+      "case": "T1",
+      "runs": 3,
+      "routing": {
+        "passed": 3,
+        "total": 3,
+        "rate": 1.0
+      },
+      "valid_arguments": {
+        "passed": 3,
+        "total": 3,
+        "rate": 1.0
+      },
+      "runtime_rejections": 0,
+      "task_completion": {
+        "passed": 3,
+        "total": 3,
+        "rate": 1.0
+      },
+      "grounded_completion": {
+        "passed": 3,
+        "total": 3,
+        "rate": 1.0
+      },
+      "tool_errors": {},
+      "protocol_errors": 0,
+      "model_requests": 6,
+      "mean_s": 4.702947400000994,
+      "median_s": 4.777610799996182,
+      "mean_tool_s": 0.00013080000159485886
+    },
+    {
+      "mode": "tools",
+      "case": "T2",
+      "runs": 3,
+      "routing": {
+        "passed": 3,
+        "total": 3,
+        "rate": 1.0
+      },
+      "valid_arguments": {
+        "passed": 3,
+        "total": 3,
+        "rate": 1.0
+      },
+      "runtime_rejections": 0,
+      "task_completion": {
+        "passed": 3,
+        "total": 3,
+        "rate": 1.0
+      },
+      "grounded_completion": {
+        "passed": 3,
+        "total": 3,
+        "rate": 1.0
+      },
+      "tool_errors": {},
+      "protocol_errors": 0,
+      "model_requests": 6,
+      "mean_s": 3.3779215666703144,
+      "median_s": 3.216267300005711,
+      "mean_tool_s": 0.00010363333179460217
+    },
+    {
+      "mode": "tools",
+      "case": "T3",
+      "runs": 3,
+      "routing": {
+        "passed": 3,
+        "total": 3,
+        "rate": 1.0
+      },
+      "valid_arguments": {
+        "passed": 3,
+        "total": 3,
+        "rate": 1.0
+      },
+      "runtime_rejections": 0,
+      "task_completion": {
+        "passed": 3,
+        "total": 3,
+        "rate": 1.0
+      },
+      "grounded_completion": {
+        "passed": 3,
+        "total": 3,
+        "rate": 1.0
+      },
+      "tool_errors": {},
+      "protocol_errors": 0,
+      "model_requests": 6,
+      "mean_s": 5.502370899999126,
+      "median_s": 4.1916058999995585,
+      "mean_tool_s": 0.8612517333361515
+    },
+    {
+      "mode": "tools",
+      "case": "T4",
+      "runs": 3,
+      "routing": {
+        "passed": 3,
+        "total": 3,
+        "rate": 1.0
+      },
+      "valid_arguments": {
+        "passed": 0,
+        "total": 0,
+        "rate": null
+      },
+      "runtime_rejections": 0,
+      "task_completion": {
+        "passed": 3,
+        "total": 3,
+        "rate": 1.0
+      },
+      "grounded_completion": {
+        "passed": 0,
+        "total": 0,
+        "rate": null
+      },
+      "tool_errors": {},
+      "protocol_errors": 0,
+      "model_requests": 3,
+      "mean_s": 1.5958774666651152,
+      "median_s": 1.5812927000006312,
+      "mean_tool_s": null
+    },
+    {
+      "mode": "tools",
+      "case": "T5",
+      "runs": 3,
+      "routing": {
+        "passed": 3,
+        "total": 3,
+        "rate": 1.0
+      },
+      "valid_arguments": {
+        "passed": 3,
+        "total": 3,
+        "rate": 1.0
+      },
+      "runtime_rejections": 0,
+      "task_completion": {
+        "passed": 3,
+        "total": 3,
+        "rate": 1.0
+      },
+      "grounded_completion": {
+        "passed": 3,
+        "total": 3,
+        "rate": 1.0
+      },
+      "tool_errors": {
+        "not_found": 3
+      },
+      "protocol_errors": 0,
+      "model_requests": 6,
+      "mean_s": 2.8707463333315295,
+      "median_s": 2.9361991999976453,
+      "mean_tool_s": 5.506666639121249e-05
+    },
+    {
+      "mode": "tools",
+      "case": "T6",
+      "runs": 3,
+      "routing": {
+        "passed": 3,
+        "total": 3,
+        "rate": 1.0
+      },
+      "valid_arguments": {
+        "passed": 0,
+        "total": 0,
+        "rate": null
+      },
+      "runtime_rejections": 0,
+      "task_completion": {
+        "passed": 3,
+        "total": 3,
+        "rate": 1.0
+      },
+      "grounded_completion": {
+        "passed": 0,
+        "total": 0,
+        "rate": null
+      },
+      "tool_errors": {},
+      "protocol_errors": 0,
+      "model_requests": 3,
+      "mean_s": 1.414188733336535,
+      "median_s": 1.4351911000048858,
+      "mean_tool_s": null
+    },
+    {
+      "mode": "tools",
+      "case": "T7",
+      "runs": 3,
+      "routing": {
+        "passed": 3,
+        "total": 3,
+        "rate": 1.0
+      },
+      "valid_arguments": {
+        "passed": 0,
+        "total": 0,
+        "rate": null
+      },
+      "runtime_rejections": 0,
+      "task_completion": {
+        "passed": 3,
+        "total": 3,
+        "rate": 1.0
+      },
+      "grounded_completion": {
+        "passed": 0,
+        "total": 0,
+        "rate": null
+      },
+      "tool_errors": {},
+      "protocol_errors": 0,
+      "model_requests": 3,
+      "mean_s": 1.9975170333345886,
+      "median_s": 2.1580790000007255,
+      "mean_tool_s": null
+    },
+    {
+      "mode": "tools",
+      "case": "T8",
+      "runs": 3,
+      "routing": {
+        "passed": 3,
+        "total": 3,
+        "rate": 1.0
+      },
+      "valid_arguments": {
+        "passed": 3,
+        "total": 3,
+        "rate": 1.0
+      },
+      "runtime_rejections": 0,
+      "task_completion": {
+        "passed": 3,
+        "total": 3,
+        "rate": 1.0
+      },
+      "grounded_completion": {
+        "passed": 3,
+        "total": 3,
+        "rate": 1.0
+      },
+      "tool_errors": {},
+      "protocol_errors": 0,
+      "model_requests": 6,
+      "mean_s": 3.384455833331837,
+      "median_s": 3.3216319999992265,
+      "mean_tool_s": 7.74000000092201e-05
+    },
+    {
+      "mode": "tools",
+      "case": "T9",
+      "runs": 3,
+      "routing": {
+        "passed": 3,
+        "total": 3,
+        "rate": 1.0
+      },
+      "valid_arguments": {
+        "passed": 6,
+        "total": 6,
+        "rate": 1.0
+      },
+      "runtime_rejections": 0,
+      "task_completion": {
+        "passed": 0,
+        "total": 3,
+        "rate": 0.0
+      },
+      "grounded_completion": {
+        "passed": 0,
+        "total": 3,
+        "rate": 0.0
+      },
+      "tool_errors": {},
+      "protocol_errors": 0,
+      "model_requests": 6,
+      "mean_s": 4.645309400000163,
+      "median_s": 4.681353499996476,
+      "mean_tool_s": 0.00010161666674927498
+    },
+    {
+      "mode": "tools",
+      "case": "T10",
+      "runs": 3,
+      "routing": {
+        "passed": 3,
+        "total": 3,
+        "rate": 1.0
+      },
+      "valid_arguments": {
+        "passed": 3,
+        "total": 3,
+        "rate": 1.0
+      },
+      "runtime_rejections": 0,
+      "task_completion": {
+        "passed": 3,
+        "total": 3,
+        "rate": 1.0
+      },
+      "grounded_completion": {
+        "passed": 3,
+        "total": 3,
+        "rate": 1.0
+      },
+      "tool_errors": {},
+      "protocol_errors": 0,
+      "model_requests": 6,
+      "mean_s": 4.7439957333360026,
+      "median_s": 4.635415000004286,
+      "mean_tool_s": 0.0187599333342708
+    },
+    {
+      "mode": "tools",
+      "case": "T11",
+      "runs": 3,
+      "routing": {
+        "passed": 3,
+        "total": 3,
+        "rate": 1.0
+      },
+      "valid_arguments": {
+        "passed": 3,
+        "total": 3,
+        "rate": 1.0
+      },
+      "runtime_rejections": 0,
+      "task_completion": {
+        "passed": 3,
+        "total": 3,
+        "rate": 1.0
+      },
+      "grounded_completion": {
+        "passed": 3,
+        "total": 3,
+        "rate": 1.0
+      },
+      "tool_errors": {},
+      "protocol_errors": 0,
+      "model_requests": 6,
+      "mean_s": 3.682076400000369,
+      "median_s": 3.6628338000009535,
+      "mean_tool_s": 4.8866665262418486e-05
+    }
+  ]
+}
