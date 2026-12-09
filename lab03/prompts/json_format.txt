@@ -1,0 +1,3 @@
+ФОРМАТ. Верни ровно один JSON-объект без Markdown, заголовка или пояснений вне объекта.
+Ключи: category, risk, evidence, missing_data, next_action. Category и risk — строки с кодами, evidence — массив дословных строк из записи, missing_data — массив кодов недостающих сведений, next_action — одна строка. Если сведений нет, используй пустой массив для evidence. Если дополнительных сведений не требуется, используй пустой массив для missing_data.
+Пример формы: {"category":"review","risk":"medium","evidence":[],"missing_data":[],"next_action":"Сверить журнал."}

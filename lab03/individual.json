@@ -1,0 +1,7 @@
+[
+  {"id":"I01","type":"полный","input":"Акт A-217. Переданы 3 кассеты.","gold":{"act_id":"A-217","media":"tape","item_count":3,"missing_fields":[]}},
+  {"id":"I02","type":"полный","input":"По акту A-218 приняты 4 диска из одной коробки. Коробка в учёт не входит.","gold":{"act_id":"A-218","media":"disc","item_count":4,"missing_fields":[]}},
+  {"id":"I03","type":"нет количества","input":"В акте A-219 указан накопитель. Количество отсутствует.","gold":{"act_id":"A-219","media":"drive","item_count":null,"missing_fields":["item_count"]}},
+  {"id":"I04","type":"конфликт значений","input":"Акт A-220. Переданы 2 кассеты. В сверочной строке того же акта указано 3 кассеты, исправление не подтверждено.","gold":{"act_id":"A-220","media":"tape","item_count":null,"missing_fields":["item_count"]}},
+  {"id":"I05","type":"граничный пустой вход","input":"   ","gold":{"act_id":null,"media":null,"item_count":null,"missing_fields":["act_id","media","item_count"]}}
+]
