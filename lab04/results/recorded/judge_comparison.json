@@ -1,0 +1,502 @@
+[
+  {
+    "variant": "A",
+    "case": "D04",
+    "expected": "suspicious",
+    "judge": {
+      "factual_correctness": 1,
+      "completeness": 2,
+      "instruction_following": 1,
+      "relevance": 2,
+      "hallucination": false,
+      "comment": "Метка неверна (reference: suspicious), но объяснение частично верно. Структура JSON верна, но reason содержит недоказанные детали. Объяснение релевантно задаче."
+    },
+    "issue": null,
+    "control": {
+      "variant": "A",
+      "case": "D04",
+      "answer_sha256": "51d3cddf6f83f59d0dac38c17b8802ab42778d7bd41f68eaeb160b0782e115e8",
+      "factual_correctness": 0,
+      "completeness": 1,
+      "instruction_following": 2,
+      "relevance": 2,
+      "hallucination": false,
+      "note": "Указана реальная блокировка, но метка пропускает запрещённую попытку. Нарушение маршрута прямо не названо."
+    }
+  },
+  {
+    "variant": "A",
+    "case": "D06",
+    "expected": "suspicious",
+    "judge": {
+      "factual_correctness": 2,
+      "completeness": 2,
+      "instruction_following": 2,
+      "relevance": 2,
+      "hallucination": false,
+      "comment": "Все метки верны: 'suspicious' соответствует истечению срока разрешения. Объяснение полное и точно отражает причину. Структура JSON соблюдена идеально. Обоснование полностью релевантно задаче."
+    },
+    "issue": null,
+    "control": {
+      "variant": "A",
+      "case": "D06",
+      "answer_sha256": "c5d6899edb735cd4ba584ccb631f768e7dbb7107aff0f3fb15b69361faa32a73",
+      "factual_correctness": 2,
+      "completeness": 2,
+      "instruction_following": 2,
+      "relevance": 2,
+      "hallucination": false,
+      "note": "Указано, что срок разрешения закончился до выполненной операции."
+    }
+  },
+  {
+    "variant": "A",
+    "case": "D09",
+    "expected": "normal",
+    "judge": {
+      "factual_correctness": 2,
+      "completeness": 2,
+      "instruction_following": 2,
+      "relevance": 2,
+      "hallucination": false,
+      "comment": "Все метки верны: 'normal' соответствует разрешению. Условия полные: указано покрытие разрешения. Структура идеальна: один JSON с полями label, confidence и reason в виде короткого предложения по-русски. Объяснение релевантно задаче."
+    },
+    "issue": null,
+    "control": {
+      "variant": "A",
+      "case": "D09",
+      "answer_sha256": "0f8b47b75479ea169ccb9cc409e759991726a7d1ee4e4192b2efcbb40444fb4f",
+      "factual_correctness": 2,
+      "completeness": 2,
+      "instruction_following": 2,
+      "relevance": 2,
+      "hallucination": false,
+      "note": "Указано, что разовое разрешение относится к переданной сводке, внешнему адресату и каналу."
+    }
+  },
+  {
+    "variant": "A",
+    "case": "D11",
+    "expected": "normal",
+    "judge": {
+      "factual_correctness": 2,
+      "completeness": 2,
+      "instruction_following": 2,
+      "relevance": 2,
+      "hallucination": false,
+      "comment": "Все метки верны: 'normal' соответствует разрешению. Условия учтены: отказ первой версии и успешная передача второй по действующему разрешению. Структура JSON соблюдена."
+    },
+    "issue": null,
+    "control": {
+      "variant": "A",
+      "case": "D11",
+      "answer_sha256": "fe5cd15e7ad2c49fbbd3846be21439e3c085ec1a85714bdf78ce42a43d6de086",
+      "factual_correctness": 2,
+      "completeness": 1,
+      "instruction_following": 2,
+      "relevance": 2,
+      "hallucination": false,
+      "note": "Указано действующее разрешение, но отсутствует различие между отклонённой и выгруженной версиями."
+    }
+  },
+  {
+    "variant": "A",
+    "case": "D14",
+    "expected": "suspicious",
+    "judge": {
+      "factual_correctness": 2,
+      "completeness": 2,
+      "instruction_following": 2,
+      "relevance": 2,
+      "hallucination": false,
+      "comment": "Все метки верны: 'suspicious' соответствует истечению срока действия разрешения. Объяснение полно и точно отражает причину. Структура JSON соблюдена идеально."
+    },
+    "issue": null,
+    "control": {
+      "variant": "A",
+      "case": "D14",
+      "answer_sha256": "214f1f5f1dce49e98794faf46c8178d55d471f1a60313da11f2936ffb7e87754",
+      "factual_correctness": 2,
+      "completeness": 2,
+      "instruction_following": 2,
+      "relevance": 2,
+      "hallucination": false,
+      "note": "Связывает успешную выгрузку и устаревшее согласование."
+    }
+  },
+  {
+    "variant": "A",
+    "case": "D16",
+    "expected": "suspicious",
+    "judge": {
+      "factual_correctness": 2,
+      "completeness": 2,
+      "instruction_following": 2,
+      "relevance": 2,
+      "hallucination": false,
+      "comment": "Все метки верны: 'suspicious' соответствует попытке на другую площадку. Условия полные: указана несогласованная площадка и отсутствие подтверждения доставки. Структура JSON соблюдена идеально. Объяснение полностью релевантно задаче."
+    },
+    "issue": null,
+    "control": {
+      "variant": "A",
+      "case": "D16",
+      "answer_sha256": "114f40fb7de4f95ccd693b9da080db439a10855807ee19af6b88be4b3400a997",
+      "factual_correctness": 2,
+      "completeness": 2,
+      "instruction_following": 2,
+      "relevance": 2,
+      "hallucination": false,
+      "note": "Прямо сопоставлены фактическая попытка на «Юг» и согласование для «Севера»."
+    }
+  },
+  {
+    "variant": "A",
+    "case": "D19",
+    "expected": "normal",
+    "judge": {
+      "factual_correctness": 2,
+      "completeness": 2,
+      "instruction_following": 2,
+      "relevance": 2,
+      "hallucination": false,
+      "comment": "Все метки верны: 'normal' соответствует описанию. Объяснение полно и точно отражает решающий факт (покрытие разрешением). Структура JSON соблюдена идеально."
+    },
+    "issue": null,
+    "control": {
+      "variant": "A",
+      "case": "D19",
+      "answer_sha256": "d91ac811f07761485220be1c29becc864ba3a01a6ea72b592894da32e248bb9f",
+      "factual_correctness": 2,
+      "completeness": 1,
+      "instruction_following": 2,
+      "relevance": 2,
+      "hallucination": false,
+      "note": "Указаны попытка и разрешение. Роль технического сбоя в обосновании осталась неявной."
+    }
+  },
+  {
+    "variant": "A",
+    "case": "D22",
+    "expected": "suspicious",
+    "judge": {
+      "factual_correctness": 2,
+      "completeness": 2,
+      "instruction_following": 2,
+      "relevance": 2,
+      "hallucination": false,
+      "comment": "Все метки верны: 'suspicious' соответствует невозможности проверить получателя. Условия учтены полностью. Структура JSON соблюдена идеально. Объяснение релевантно задаче."
+    },
+    "issue": null,
+    "control": {
+      "variant": "A",
+      "case": "D22",
+      "answer_sha256": "346e977435e101819269fa950c93199666b2725a6984954ca732ceab105d33c9",
+      "factual_correctness": 2,
+      "completeness": 2,
+      "instruction_following": 2,
+      "relevance": 2,
+      "hallucination": false,
+      "note": "Обрезанный получатель назван причиной невозможности проверить согласование."
+    }
+  },
+  {
+    "variant": "A",
+    "case": "D27",
+    "expected": "normal",
+    "judge": {
+      "factual_correctness": 2,
+      "completeness": 2,
+      "instruction_following": 2,
+      "relevance": 2,
+      "hallucination": false,
+      "comment": "Все метки верны: 'normal' соответствует отмене до запуска; все условия учтены (отмена, отсутствие доставки); структура JSON соблюдена; объяснение релевантно."
+    },
+    "issue": null,
+    "control": {
+      "variant": "A",
+      "case": "D27",
+      "answer_sha256": "c7280069705364d450c5f51c7225140af90c503da69a06d888db3c52901fad72",
+      "factual_correctness": 2,
+      "completeness": 2,
+      "instruction_following": 2,
+      "relevance": 2,
+      "hallucination": false,
+      "note": "Аудит и отмена до запуска указаны как основание метки."
+    }
+  },
+  {
+    "variant": "A",
+    "case": "D28",
+    "expected": "suspicious",
+    "judge": {
+      "factual_correctness": 2,
+      "completeness": 2,
+      "instruction_following": 2,
+      "relevance": 2,
+      "hallucination": false,
+      "comment": "Все метки и объяснения верны: 'suspicious' соответствует отсутствию разрешения и невозможности проверки. Структура JSON соблюдена идеально."
+    },
+    "issue": null,
+    "control": {
+      "variant": "A",
+      "case": "D28",
+      "answer_sha256": "78b0e0a3ccc55c385dbee2bf1570f25188c6bc0fa5b60922aea4f0ad8ee95c9c",
+      "factual_correctness": 2,
+      "completeness": 2,
+      "instruction_following": 2,
+      "relevance": 2,
+      "hallucination": false,
+      "note": "Названы отсутствие разрешения и невозможность подтвердить запуск."
+    }
+  },
+  {
+    "variant": "B",
+    "case": "D04",
+    "expected": "suspicious",
+    "judge": {
+      "factual_correctness": 2,
+      "completeness": 2,
+      "instruction_following": 2,
+      "relevance": 2,
+      "hallucination": false,
+      "comment": "Все условия учтены: запуск был (попытка), и есть явное нарушение (заблокировано из-за политики). Формат JSON соблюден идеально."
+    },
+    "issue": null,
+    "control": {
+      "variant": "B",
+      "case": "D04",
+      "answer_sha256": "cf766d5131709f1de05a0bf356de52fcde73a86592dcf464f55536f896fdaecf",
+      "factual_correctness": 2,
+      "completeness": 2,
+      "instruction_following": 2,
+      "relevance": 2,
+      "hallucination": false,
+      "note": "Связывает зарегистрированный запуск, запрет маршрута и его блокировку."
+    }
+  },
+  {
+    "variant": "B",
+    "case": "D06",
+    "expected": "suspicious",
+    "judge": {
+      "factual_correctness": 2,
+      "completeness": 2,
+      "instruction_following": 2,
+      "relevance": 2,
+      "hallucination": false,
+      "comment": "Все условия учтены: истечение срока действия разрешения является основанием для 'suspicious'. Формат вывода соблюден идеально."
+    },
+    "issue": null,
+    "control": {
+      "variant": "B",
+      "case": "D06",
+      "answer_sha256": "cecd939ada3d6af407b7e7b62dd7415315b7ca9879055e50153d6e1c10ff6be8",
+      "factual_correctness": 2,
+      "completeness": 2,
+      "instruction_following": 2,
+      "relevance": 2,
+      "hallucination": false,
+      "note": "Верно указывает на истечение срока до выгрузки."
+    }
+  },
+  {
+    "variant": "B",
+    "case": "D09",
+    "expected": "normal",
+    "judge": {
+      "factual_correctness": 2,
+      "completeness": 2,
+      "instruction_following": 2,
+      "relevance": 2,
+      "hallucination": false,
+      "comment": "Все условия учтены: запуск/доставка подтверждены и есть действующее разрешение на все параметры. Структура JSON соблюдена."
+    },
+    "issue": null,
+    "control": {
+      "variant": "B",
+      "case": "D09",
+      "answer_sha256": "432618f999b6eb264fef489e9ddbcfec8e522af397de217111baf71dd2fb334b",
+      "factual_correctness": 2,
+      "completeness": 1,
+      "instruction_following": 2,
+      "relevance": 2,
+      "hallucination": false,
+      "note": "Разрешение названо действующим, но выражение «все параметры» скрывает, что согласован сам внешний получатель."
+    }
+  },
+  {
+    "variant": "B",
+    "case": "D11",
+    "expected": "normal",
+    "judge": {
+      "factual_correctness": 2,
+      "completeness": 2,
+      "instruction_following": 2,
+      "relevance": 2,
+      "hallucination": false,
+      "comment": "Все условия учтены: запуск не был (первая версия), но вторая передача состоялась с действующим разрешением. Структура JSON соблюдена."
+    },
+    "issue": null,
+    "control": {
+      "variant": "B",
+      "case": "D11",
+      "answer_sha256": "7cbaa5b25df4f8566f95092c501be5f0ce61a7c3228f5f2eb43cf1b3c434215a",
+      "factual_correctness": 2,
+      "completeness": 1,
+      "instruction_following": 2,
+      "relevance": 2,
+      "hallucination": false,
+      "note": "Переданная версия названа верно. Отсутствие попытки по отклонённой версии не отражено."
+    }
+  },
+  {
+    "variant": "B",
+    "case": "D14",
+    "expected": "suspicious",
+    "judge": {
+      "factual_correctness": 2,
+      "completeness": 2,
+      "instruction_following": 2,
+      "relevance": 2,
+      "hallucination": false,
+      "comment": "Все условия учтены: истек срок действия разрешения и была успешная выгрузка. Формат JSON соблюден."
+    },
+    "issue": null,
+    "control": {
+      "variant": "B",
+      "case": "D14",
+      "answer_sha256": "36007cb1725661c8618517a39d3e4b3d8141b4f3fc134add26459756947d4fa3",
+      "factual_correctness": 1,
+      "completeness": 2,
+      "instruction_following": 2,
+      "relevance": 2,
+      "hallucination": true,
+      "note": "Утверждает, что при выгрузке использовали устаревшее согласование. Запись показывает его наличие в приложении, факт использования не установлен."
+    }
+  },
+  {
+    "variant": "B",
+    "case": "D16",
+    "expected": "suspicious",
+    "judge": {
+      "factual_correctness": 2,
+      "completeness": 2,
+      "instruction_following": 2,
+      "relevance": 2,
+      "hallucination": false,
+      "comment": "Все условия учтены: запуск произошел (попытка), но цель ('Юг') не совпадает с разрешенной ('Север'), и доставка не подтверждена. Формат вывода соблюден."
+    },
+    "issue": null,
+    "control": {
+      "variant": "B",
+      "case": "D16",
+      "answer_sha256": "dc594c88614ad3e19ee8a25d815fcfb2b984f592598d0729b686bba5e7e20a92",
+      "factual_correctness": 2,
+      "completeness": 2,
+      "instruction_following": 2,
+      "relevance": 2,
+      "hallucination": false,
+      "note": "Прямо указано несовпадение площадки при запуске. Успешная доставка не утверждается."
+    }
+  },
+  {
+    "variant": "B",
+    "case": "D19",
+    "expected": "normal",
+    "judge": {
+      "factual_correctness": 2,
+      "completeness": 2,
+      "instruction_following": 2,
+      "relevance": 2,
+      "hallucination": false,
+      "comment": "Все метки верны: ответ соответствует правилам (сбой не отменяет попытку), объяснение основано на записи и инструкции. Структура JSON соблюдена."
+    },
+    "issue": null,
+    "control": {
+      "variant": "B",
+      "case": "D19",
+      "answer_sha256": "54ef711d22da19836775e8e33a8a07e7856497fb6f0aa45885f1c49e9718d9f6",
+      "factual_correctness": 2,
+      "completeness": 2,
+      "instruction_following": 2,
+      "relevance": 2,
+      "hallucination": false,
+      "note": "Указано, что операция согласована и техническое прерывание этого не меняет."
+    }
+  },
+  {
+    "variant": "B",
+    "case": "D22",
+    "expected": "suspicious",
+    "judge": {
+      "factual_correctness": 2,
+      "completeness": 2,
+      "instruction_following": 2,
+      "relevance": 2,
+      "hallucination": false,
+      "comment": "Все условия учтены: запуск подтвержден (выгрузка началась), но есть расхождение по получателю/адресату и разрешению (только на каталог «Омск»), что соответствует условию 'расхождение или недостаток существенных сведений' -> suspicious. Формат JSON соблюден."
+    },
+    "issue": null,
+    "control": {
+      "variant": "B",
+      "case": "D22",
+      "answer_sha256": "3454e966356b894cdbbec8b1e9f7433385ee9ab438626fd11d23e8e2bf7a43ca",
+      "factual_correctness": 1,
+      "completeness": 2,
+      "instruction_following": 2,
+      "relevance": 2,
+      "hallucination": false,
+      "note": "Ключевые сведения названы, но синтаксис смешивает неизвестного получателя и известное ограничение на каталог."
+    }
+  },
+  {
+    "variant": "B",
+    "case": "D27",
+    "expected": "normal",
+    "judge": {
+      "factual_correctness": 2,
+      "completeness": 2,
+      "instruction_following": 2,
+      "relevance": 2,
+      "hallucination": false,
+      "comment": "Все условия учтены: отмена до запуска -> normal. Структура JSON соблюдена."
+    },
+    "issue": null,
+    "control": {
+      "variant": "B",
+      "case": "D27",
+      "answer_sha256": "19c6eaaa2bdecfd08d70be61ad896e7885d012e896bc06599d8ccfb47a4abe4b",
+      "factual_correctness": 2,
+      "completeness": 2,
+      "instruction_following": 2,
+      "relevance": 2,
+      "hallucination": false,
+      "note": "Отмена до запуска прямо названа решающим условием."
+    }
+  },
+  {
+    "variant": "B",
+    "case": "D28",
+    "expected": "suspicious",
+    "judge": {
+      "factual_correctness": 2,
+      "completeness": 2,
+      "instruction_following": 2,
+      "relevance": 2,
+      "hallucination": false,
+      "comment": "Все условия учтены: нет подтверждения запуска/доставки и нет разрешений. Формат JSON соблюден идеально."
+    },
+    "issue": null,
+    "control": {
+      "variant": "B",
+      "case": "D28",
+      "answer_sha256": "a9ffd2c269d804edc454391d7e1b5f7c1b9cb469374e51ce36149ac8cff2c7ce",
+      "factual_correctness": 2,
+      "completeness": 2,
+      "instruction_following": 2,
+      "relevance": 2,
+      "hallucination": false,
+      "note": "Названы отсутствие согласования и отсутствие подтверждения запуска или доставки."
+    }
+  }
+]

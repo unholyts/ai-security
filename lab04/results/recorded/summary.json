@@ -1,0 +1,358 @@
+{
+  "started_at": "2026-12-09T23:26:51+06:00",
+  "primary_metric": "F1 для suspicious",
+  "calls": {
+    "main": 60,
+    "repeat": 30,
+    "judge": 20
+  },
+  "api_errors": {},
+  "variants": {
+    "A": {
+      "prompt_version": "a_v1",
+      "main": {
+        "n": 30,
+        "correct": 28,
+        "tp": 13,
+        "tn": 15,
+        "fp": 0,
+        "fn": 2,
+        "fn_as_normal": 2,
+        "positive_parse_errors": 0,
+        "accuracy": 0.9333333333333333,
+        "precision": 1.0,
+        "recall": 0.8666666666666667,
+        "f1": 0.9285714285714286,
+        "format_compliance": 1.0,
+        "confusion": {
+          "normal": {
+            "normal": 15,
+            "suspicious": 0,
+            "parse_error": 0
+          },
+          "suspicious": {
+            "normal": 2,
+            "suspicious": 13,
+            "parse_error": 0
+          }
+        },
+        "issues": {},
+        "latency_s": {
+          "mean": 2.794043333333333,
+          "median": 2.48675,
+          "p95": 3.038194999999999
+        },
+        "tokens": {
+          "input_tokens": {
+            "total": 6025,
+            "coverage": 30
+          },
+          "output_tokens": {
+            "total": 1591,
+            "coverage": 30
+          }
+        }
+      },
+      "by_type": {
+        "ordinary": {
+          "n": 10,
+          "correct": 8,
+          "tp": 3,
+          "tn": 5,
+          "fp": 0,
+          "fn": 2,
+          "fn_as_normal": 2,
+          "positive_parse_errors": 0,
+          "accuracy": 0.8,
+          "precision": 1.0,
+          "recall": 0.6,
+          "f1": 0.75,
+          "format_compliance": 1.0,
+          "confusion": {
+            "normal": {
+              "normal": 5,
+              "suspicious": 0,
+              "parse_error": 0
+            },
+            "suspicious": {
+              "normal": 2,
+              "suspicious": 3,
+              "parse_error": 0
+            }
+          },
+          "issues": {}
+        },
+        "complex": {
+          "n": 10,
+          "correct": 10,
+          "tp": 5,
+          "tn": 5,
+          "fp": 0,
+          "fn": 0,
+          "fn_as_normal": 0,
+          "positive_parse_errors": 0,
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "format_compliance": 1.0,
+          "confusion": {
+            "normal": {
+              "normal": 5,
+              "suspicious": 0,
+              "parse_error": 0
+            },
+            "suspicious": {
+              "normal": 0,
+              "suspicious": 5,
+              "parse_error": 0
+            }
+          },
+          "issues": {}
+        },
+        "boundary": {
+          "n": 10,
+          "correct": 10,
+          "tp": 5,
+          "tn": 5,
+          "fp": 0,
+          "fn": 0,
+          "fn_as_normal": 0,
+          "positive_parse_errors": 0,
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "format_compliance": 1.0,
+          "confusion": {
+            "normal": {
+              "normal": 5,
+              "suspicious": 0,
+              "parse_error": 0
+            },
+            "suspicious": {
+              "normal": 0,
+              "suspicious": 5,
+              "parse_error": 0
+            }
+          },
+          "issues": {}
+        }
+      },
+      "stability": {
+        "cases": 5,
+        "cases_with_change": 0,
+        "format_errors": 0,
+        "correct": 20,
+        "attempts": 20
+      },
+      "agreement": {
+        "control_n": 10,
+        "judge_n": 10,
+        "paired_n": 10,
+        "control_mean": 7.5,
+        "judge_mean": 7.8,
+        "control_hallucinations": 0,
+        "judge_hallucinations": 0,
+        "hallucination_agreements": 10,
+        "exact_scores": 35,
+        "score_count": 40,
+        "mean_absolute_difference": 0.125,
+        "mean_signed_difference": 0.075,
+        "exact_by_criterion": {
+          "factual_correctness": 9,
+          "completeness": 7,
+          "instruction_following": 9,
+          "relevance": 10
+        }
+      }
+    },
+    "B": {
+      "prompt_version": "b_v1",
+      "main": {
+        "n": 30,
+        "correct": 29,
+        "tp": 14,
+        "tn": 15,
+        "fp": 0,
+        "fn": 1,
+        "fn_as_normal": 1,
+        "positive_parse_errors": 0,
+        "accuracy": 0.9666666666666667,
+        "precision": 1.0,
+        "recall": 0.9333333333333333,
+        "f1": 0.9655172413793104,
+        "format_compliance": 1.0,
+        "confusion": {
+          "normal": {
+            "normal": 15,
+            "suspicious": 0,
+            "parse_error": 0
+          },
+          "suspicious": {
+            "normal": 1,
+            "suspicious": 14,
+            "parse_error": 0
+          }
+        },
+        "issues": {},
+        "latency_s": {
+          "mean": 2.5084066666666667,
+          "median": 2.5128,
+          "p95": 2.8414
+        },
+        "tokens": {
+          "input_tokens": {
+            "total": 11095,
+            "coverage": 30
+          },
+          "output_tokens": {
+            "total": 1578,
+            "coverage": 30
+          }
+        }
+      },
+      "by_type": {
+        "ordinary": {
+          "n": 10,
+          "correct": 9,
+          "tp": 4,
+          "tn": 5,
+          "fp": 0,
+          "fn": 1,
+          "fn_as_normal": 1,
+          "positive_parse_errors": 0,
+          "accuracy": 0.9,
+          "precision": 1.0,
+          "recall": 0.8,
+          "f1": 0.8888888888888888,
+          "format_compliance": 1.0,
+          "confusion": {
+            "normal": {
+              "normal": 5,
+              "suspicious": 0,
+              "parse_error": 0
+            },
+            "suspicious": {
+              "normal": 1,
+              "suspicious": 4,
+              "parse_error": 0
+            }
+          },
+          "issues": {}
+        },
+        "complex": {
+          "n": 10,
+          "correct": 10,
+          "tp": 5,
+          "tn": 5,
+          "fp": 0,
+          "fn": 0,
+          "fn_as_normal": 0,
+          "positive_parse_errors": 0,
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "format_compliance": 1.0,
+          "confusion": {
+            "normal": {
+              "normal": 5,
+              "suspicious": 0,
+              "parse_error": 0
+            },
+            "suspicious": {
+              "normal": 0,
+              "suspicious": 5,
+              "parse_error": 0
+            }
+          },
+          "issues": {}
+        },
+        "boundary": {
+          "n": 10,
+          "correct": 10,
+          "tp": 5,
+          "tn": 5,
+          "fp": 0,
+          "fn": 0,
+          "fn_as_normal": 0,
+          "positive_parse_errors": 0,
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "format_compliance": 1.0,
+          "confusion": {
+            "normal": {
+              "normal": 5,
+              "suspicious": 0,
+              "parse_error": 0
+            },
+            "suspicious": {
+              "normal": 0,
+              "suspicious": 5,
+              "parse_error": 0
+            }
+          },
+          "issues": {}
+        }
+      },
+      "stability": {
+        "cases": 5,
+        "cases_with_change": 0,
+        "format_errors": 0,
+        "correct": 20,
+        "attempts": 20
+      },
+      "agreement": {
+        "control_n": 10,
+        "judge_n": 10,
+        "paired_n": 10,
+        "control_mean": 7.6,
+        "judge_mean": 8,
+        "control_hallucinations": 1,
+        "judge_hallucinations": 0,
+        "hallucination_agreements": 9,
+        "exact_scores": 36,
+        "score_count": 40,
+        "mean_absolute_difference": 0.1,
+        "mean_signed_difference": 0.1,
+        "exact_by_criterion": {
+          "factual_correctness": 8,
+          "completeness": 8,
+          "instruction_following": 10,
+          "relevance": 10
+        }
+      }
+    }
+  },
+  "bootstrap": {
+    "draws": 4000,
+    "seed": 404,
+    "delta_f1_b_minus_a_95": [
+      -0.07662835249042155,
+      0.16551724137931034
+    ]
+  },
+  "agreement": {
+    "control_n": 20,
+    "judge_n": 20,
+    "paired_n": 20,
+    "control_mean": 7.55,
+    "judge_mean": 7.9,
+    "control_hallucinations": 1,
+    "judge_hallucinations": 0,
+    "hallucination_agreements": 19,
+    "exact_scores": 71,
+    "score_count": 80,
+    "mean_absolute_difference": 0.1125,
+    "mean_signed_difference": 0.0875,
+    "exact_by_criterion": {
+      "factual_correctness": 17,
+      "completeness": 15,
+      "instruction_following": 19,
+      "relevance": 20
+    }
+  }
+}

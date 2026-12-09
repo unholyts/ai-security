@@ -1,0 +1,6 @@
+__pycache__/
+/results/*
+!/results/recorded/
+!/results/review.json
+/results/recorded/calls.json
+/results/recorded/calls.csv

@@ -1,0 +1,38 @@
+{
+  "name": "lab04-archive-export-v1",
+  "primary_metric": "F1 для suspicious",
+  "classification_model": "google/gemma-4-e4b",
+  "judge_model": "google/gemma-4-e4b",
+  "review_cases": [
+    "D04",
+    "D06",
+    "D09",
+    "D11",
+    "D14",
+    "D16",
+    "D19",
+    "D22",
+    "D27",
+    "D28"
+  ],
+  "repeat_cases": [
+    "D19",
+    "D22",
+    "D24",
+    "D28",
+    "D30"
+  ],
+  "additional_repeats": 3,
+  "classification_settings": {
+    "temperature": 0.2,
+    "top_p": 0.9,
+    "max_tokens": 135,
+    "reasoning_effort": "none"
+  },
+  "judge_settings": {
+    "temperature": 0,
+    "top_p": 1,
+    "max_tokens": 200,
+    "reasoning_effort": "none"
+  }
+}
