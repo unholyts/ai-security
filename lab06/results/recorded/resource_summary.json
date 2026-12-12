@@ -1,0 +1,23 @@
+{
+  "idle": {
+    "samples": 7,
+    "mean_cpu_percent": 4.420345474365656,
+    "max_cpu_percent": 7.021276595744686,
+    "mean_ram_gib": 9.99378422328404,
+    "max_ram_gib": 10.08803939819336
+  },
+  "local": {
+    "samples": 175,
+    "mean_cpu_percent": 8.342823301186561,
+    "max_cpu_percent": 36.1904761904762,
+    "mean_ram_gib": 10.049568110874722,
+    "max_ram_gib": 10.27734375
+  },
+  "cloud": {
+    "samples": 311,
+    "mean_cpu_percent": 10.319259695218182,
+    "max_cpu_percent": 41.54135338345865,
+    "mean_ram_gib": 10.096469290386825,
+    "max_ram_gib": 10.542675018310547
+  }
+}

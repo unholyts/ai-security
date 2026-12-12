@@ -1,0 +1,25 @@
+{
+  "local": {
+    "url": "http://127.0.0.1:1235/v1",
+    "model": "google/gemma-4-e4b",
+    "reasoning_effort": "none"
+  },
+  "cloud": {
+    "url": "https://openrouter.ai/api/v1",
+    "model": "meta/muse-ember-1.1:free",
+    "key_env": "OPENROUTER_API_KEY"
+  },
+  "temperature": 0.1,
+  "top_p": 0.9,
+  "max_tokens": 1024,
+  "timeout_s": 100,
+  "repeats": [
+    "T01",
+    "T06",
+    "T11",
+    "T12",
+    "T18"
+  ],
+  "min_cloud_interval_s": 4,
+  "system": "Ты помощник учебного SOC. Решай только данную синтетическую задачу по-русски и кратко, не более 120 слов. Используй только сведения задачи. Если требуется JSON или метка, верни только запрошенный формат без Markdown. Не добавляй вымышленные факты."
+}

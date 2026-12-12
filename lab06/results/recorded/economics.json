@@ -1,0 +1,17 @@
+{
+  "currency": "USD",
+  "pricing_per_token": {
+    "input": 0.0,
+    "output": 0.0
+  },
+  "catalog_timestamp": "2026-12-12T20:26:56.285903+06:00",
+  "cloud_logical_requests": 30,
+  "cloud_attempts": 30,
+  "prompt_tokens": 3311,
+  "completion_tokens": 17435,
+  "calculated_dataset_usd": 0.0,
+  "reported_dataset_usd": 0,
+  "cost_1000_usd": 0.0,
+  "cost_100000_usd": 0.0,
+  "scope": "Только действующий бесплатный вариант. Экстраполяция стоимости не гарантирует квоту и производительность."
+}

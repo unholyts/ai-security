@@ -1,0 +1,70 @@
+[
+  {
+    "side": "local",
+    "count": 20,
+    "score": 1.8,
+    "complete": 16,
+    "json_ok": 5,
+    "classification_ok": 5,
+    "mean_seconds": 2.7883756650003306,
+    "median_seconds": 1.6623421999993298,
+    "mean_prompt_tokens": 121.6,
+    "mean_completion_tokens": 34.65,
+    "errors": 0,
+    "length_stops": 0,
+    "serial_requests_per_minute": 21.517904044680755,
+    "effective_output_tokens_per_second": 12.426589585803136,
+    "by_type": {
+      "classification": {
+        "score": 2,
+        "mean_seconds": 1.035062260000268
+      },
+      "extraction": {
+        "score": 2,
+        "mean_seconds": 1.4798118599996086
+      },
+      "analysis": {
+        "score": 1.4,
+        "mean_seconds": 4.672872520000965
+      },
+      "logic": {
+        "score": 1.8,
+        "mean_seconds": 3.965756020000481
+      }
+    }
+  },
+  {
+    "side": "cloud",
+    "count": 20,
+    "score": 1.9,
+    "complete": 19,
+    "json_ok": 5,
+    "classification_ok": 5,
+    "mean_seconds": 3.3351758699999663,
+    "median_seconds": 3.1742543500004103,
+    "mean_prompt_tokens": 110.05263157894737,
+    "mean_completion_tokens": 522.1052631578947,
+    "errors": 1,
+    "length_stops": 1,
+    "serial_requests_per_minute": 17.9900557987668,
+    "effective_output_tokens_per_second": 166.5156127783015,
+    "by_type": {
+      "classification": {
+        "score": 2,
+        "mean_seconds": 2.1608011199998147
+      },
+      "extraction": {
+        "score": 2,
+        "mean_seconds": 2.748299240000051
+      },
+      "analysis": {
+        "score": 1.6,
+        "mean_seconds": 4.4463365199997495
+      },
+      "logic": {
+        "score": 2,
+        "mean_seconds": 3.98526660000025
+      }
+    }
+  }
+]

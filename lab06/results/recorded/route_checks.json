@@ -1,0 +1,37 @@
+[
+  {
+    "input": {
+      "personal_data": true,
+      "complexity": "complex"
+    },
+    "expected": "local",
+    "actual": "local"
+  },
+  {
+    "input": {
+      "confidentiality": "internal",
+      "complexity": "complex"
+    },
+    "expected": "local",
+    "actual": "local"
+  },
+  {
+    "input": {
+      "confidentiality": "restricted"
+    },
+    "expected": "local",
+    "actual": "local"
+  },
+  {
+    "input": {
+      "complexity": "complex"
+    },
+    "expected": "cloud",
+    "actual": "cloud"
+  },
+  {
+    "input": {},
+    "expected": "local",
+    "actual": "local"
+  }
+]

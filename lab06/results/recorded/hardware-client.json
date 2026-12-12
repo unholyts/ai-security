@@ -1,0 +1,23 @@
+{
+  "ram_total_gib": 15.405,
+  "gpu": [
+    {
+      "Name": "Parsec Virtual Display Adapter",
+      "DriverVersion": "0.45.0.0",
+      "AdapterRAM": null
+    },
+    {
+      "Name": "AMD Radeon(TM) Graphics",
+      "DriverVersion": "31.0.21924.61",
+      "AdapterRAM": 536870912
+    }
+  ],
+  "scope": "Клиент, где запущен скрипт",
+  "os": "Майкрософт Windows 11 Pro",
+  "cpu": {
+    "Name": "AMD Ryzen 7 5800U with Radeon Graphics         ",
+    "NumberOfCores": 8,
+    "NumberOfLogicalProcessors": 16
+  },
+  "date": "2026-12-12T20:25:45.7442185+06:00"
+}

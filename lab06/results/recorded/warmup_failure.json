@@ -1,0 +1,26 @@
+{
+  "local": {
+    "request": {
+      "model": "google/gemma-4-e4b",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ты помощник учебного SOC. Решай только данную синтетическую задачу по-русски и кратко, не более 120 слов. Используй только сведения задачи. Если требуется JSON или метка, верни только запрошенный формат без Markdown. Не добавляй вымышленные факты."
+        },
+        {
+          "role": "user",
+          "content": "Ответь одним словом: готов."
+        }
+      ],
+      "temperature": 0.1,
+      "top_p": 0.9,
+      "max_tokens": 1024,
+      "stream": false,
+      "reasoning_effort": "none"
+    },
+    "answer": "",
+    "error": "http_400",
+    "retry_after": null,
+    "seconds": 39.01193950000015
+  }
+}

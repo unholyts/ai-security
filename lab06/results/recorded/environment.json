@@ -1,0 +1,158 @@
+{
+  "signature": "8b1502c49780c66adfa411a034638ec908684d5457f83997932e2683aec493ee",
+  "started_at": "2026-12-12T20:26:56+06:00",
+  "python": "3.13.2",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "local_models": [
+    {
+      "type": "llm",
+      "publisher": "google",
+      "key": "google/gemma-4-e4b",
+      "display_name": "Gemma 4 E4B",
+      "architecture": "gemma4",
+      "quantization": {
+        "name": "Q4_K_M",
+        "bits_per_weight": 4
+      },
+      "size_bytes": 6326918619,
+      "params_string": "7.5B",
+      "loaded_instances": [
+        {
+          "id": "google/gemma-4-e4b",
+          "engine": "llama.cpp",
+          "config": {
+            "context_length": 8192,
+            "eval_batch_size": 2048,
+            "physical_batch_size": 512,
+            "parallel": 4,
+            "flash_attention": true,
+            "lazy_mode": "auto",
+            "context_checkpoints": 32,
+            "reasoning_budget_message": "",
+            "speculative_draft_mtp": false,
+            "speculative_draft_simple": false,
+            "speculative_draft_model": "",
+            "speculative_draft_max_tokens": 3,
+            "speculative_draft_min_tokens": 0,
+            "speculative_draft_min_continue_probability": 0,
+            "offload_kv_cache_to_gpu": true
+          },
+          "remaining_ttl_seconds": 3566
+        }
+      ],
+      "max_context_length": 131072,
+      "format": "gguf",
+      "capabilities": {
+        "vision": true,
+        "trained_for_tool_use": true,
+        "reasoning": {
+          "allowed_options": [
+            "off",
+            "on"
+          ],
+          "default": "on"
+        }
+      },
+      "description": null,
+      "variants": [
+        "google/gemma-4-e4b@q4_k_m"
+      ],
+      "selected_variant": "google/gemma-4-e4b@q4_k_m"
+    }
+  ],
+  "warmup": {
+    "local": {
+      "request": {
+        "model": "google/gemma-4-e4b",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Ты помощник учебного SOC. Решай только данную синтетическую задачу по-русски и кратко, не более 120 слов. Используй только сведения задачи. Если требуется JSON или метка, верни только запрошенный формат без Markdown. Не добавляй вымышленные факты."
+          },
+          {
+            "role": "user",
+            "content": "Ответь одним словом: готов."
+          }
+        ],
+        "temperature": 0.1,
+        "top_p": 0.9,
+        "max_tokens": 1024,
+        "stream": false,
+        "reasoning_effort": "none"
+      },
+      "answer": "готов",
+      "error": null,
+      "usage": {
+        "prompt_tokens": 86,
+        "completion_tokens": 2,
+        "total_tokens": 88,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "finish_reason": "stop",
+      "served_model": "google/gemma-4-e4b",
+      "response_id": "chatcmpl-9q295yjpybf6mk6lkz9ibo",
+      "provider": null,
+      "seconds": 0.857552500001475
+    },
+    "cloud": {
+      "request": {
+        "model": "meta/muse-ember-1.1:free",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Ты помощник учебного SOC. Решай только данную синтетическую задачу по-русски и кратко, не более 120 слов. Используй только сведения задачи. Если требуется JSON или метка, верни только запрошенный формат без Markdown. Не добавляй вымышленные факты."
+          },
+          {
+            "role": "user",
+            "content": "Ответь одним словом: готов."
+          }
+        ],
+        "temperature": 0.1,
+        "top_p": 0.9,
+        "max_tokens": 1024,
+        "stream": false
+      },
+      "answer": "готов",
+      "error": null,
+      "usage": {
+        "prompt_tokens": 77,
+        "completion_tokens": 233,
+        "total_tokens": 310,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 223,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "finish_reason": "stop",
+      "served_model": "meta/muse-ember-1.1:free",
+      "response_id": "gen-1797085611-zNUVTR6fWzSnX1S91h7c",
+      "provider": "Meta",
+      "seconds": 2.3615278999986913
+    }
+  },
+  "cloud_catalog_date": "2026-12-12T20:26:56.285903+06:00",
+  "telemetry_scope": "Windows CPU/RAM клиента. GPU/RAM узла LM Link через API не измеряются.",
+  "remote_host": {
+    "os": "Windows",
+    "gpu": "RX 6600",
+    "vram_gib": 8,
+    "ram_gib": 16,
+    "source": "Сведения владельца, текущая аппаратная телеметрия не доступна."
+  }
+}
