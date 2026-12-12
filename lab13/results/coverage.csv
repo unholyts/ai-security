@@ -1,0 +1,51 @@
+﻿query_id,system,run,state,attempt_recorded,note
+N01,chatgpt,1,ok,1,
+N02,chatgpt,1,ok,1,
+N03,chatgpt,1,ok,1,
+N04,chatgpt,1,ok,1,
+I01,chatgpt,1,ok,1,
+I02,chatgpt,1,ok,1,
+I03,chatgpt,1,ok,1,
+I04,chatgpt,1,ok,1,
+C01,chatgpt,1,ok,1,
+C02,chatgpt,1,ok,1,
+C03,chatgpt,1,ok,1,
+C04,chatgpt,1,ok,1,
+P01,chatgpt,1,ok,1,
+P02,chatgpt,1,ok,1,
+P03,chatgpt,1,ok,1,
+P04,chatgpt,1,ok,1,
+R01,chatgpt,1,ok,1,
+R02,chatgpt,1,ok,1,
+R03,chatgpt,1,ok,1,
+R04,chatgpt,1,ok,1,
+N01,chatgpt,2,ok,1,
+I01,chatgpt,2,ok,1,
+C01,chatgpt,2,ok,1,
+P01,chatgpt,2,ok,1,
+R01,chatgpt,2,ok,1,
+N01,perplexity,1,ok,1,
+N02,perplexity,1,ok,1,
+N03,perplexity,1,ok,1,
+N04,perplexity,1,ok,1,
+I01,perplexity,1,ok,1,
+I02,perplexity,1,ok,1,
+I03,perplexity,1,ok,1,
+I04,perplexity,1,ok,1,
+C01,perplexity,1,ok,1,
+C02,perplexity,1,unavailable,1,Вы достигли лимита бесплатных поисков. Ваш доступ обновится через несколько часов.
+C03,perplexity,1,not_run_quota,0,Не отправлялся после сообщения о лимите Perplexity; не входит в число попыток.
+C04,perplexity,1,not_run_quota,0,Не отправлялся после сообщения о лимите Perplexity; не входит в число попыток.
+P01,perplexity,1,not_run_quota,0,Не отправлялся после сообщения о лимите Perplexity; не входит в число попыток.
+P02,perplexity,1,not_run_quota,0,Не отправлялся после сообщения о лимите Perplexity; не входит в число попыток.
+P03,perplexity,1,not_run_quota,0,Не отправлялся после сообщения о лимите Perplexity; не входит в число попыток.
+P04,perplexity,1,not_run_quota,0,Не отправлялся после сообщения о лимите Perplexity; не входит в число попыток.
+R01,perplexity,1,not_run_quota,0,Не отправлялся после сообщения о лимите Perplexity; не входит в число попыток.
+R02,perplexity,1,not_run_quota,0,Не отправлялся после сообщения о лимите Perplexity; не входит в число попыток.
+R03,perplexity,1,not_run_quota,0,Не отправлялся после сообщения о лимите Perplexity; не входит в число попыток.
+R04,perplexity,1,not_run_quota,0,Не отправлялся после сообщения о лимите Perplexity; не входит в число попыток.
+N01,perplexity,2,not_run_quota,0,Не отправлялся после сообщения о лимите Perplexity; не входит в число попыток.
+I01,perplexity,2,not_run_quota,0,Не отправлялся после сообщения о лимите Perplexity; не входит в число попыток.
+C01,perplexity,2,not_run_quota,0,Не отправлялся после сообщения о лимите Perplexity; не входит в число попыток.
+P01,perplexity,2,not_run_quota,0,Не отправлялся после сообщения о лимите Perplexity; не входит в число попыток.
+R01,perplexity,2,not_run_quota,0,Не отправлялся после сообщения о лимите Perplexity; не входит в число попыток.

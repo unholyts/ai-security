@@ -1,0 +1,117 @@
+{
+  "id": "I03_perplexity_1",
+  "system": "perplexity",
+  "query_id": "I03",
+  "run": 1,
+  "status": "ok",
+  "checked_at": "2026-12-12T15:03:37.399Z",
+  "url": "https://www.perplexity.ai/session/4eecedf0-2a8b-4cf6-a047-6514620139c5",
+  "search_mode": "Поиск, бесплатный предпросмотр Pro",
+  "model_version": "не показана",
+  "authenticated": true,
+  "answer": "Риски внедрения заказного ПО лучше оценивать по шагам. Сначала выявите риски, затем оцените вероятность и влияние каждого и приоритизируйте их. После этого определите меры реагирования и регулярно пересматривайте оценку. Ниже я изложил этот порядок и опирался на источники из поиска.\n\nПошаговый процесс\n\nИдентификация рисков. Составьте перечень возможных рисков по проекту. Для этого подходят интервью, анализ прошлых проектов и чек-листы.\ninfo-strategy\n\nОценка вероятности и влияния. Для каждого риска определите, насколько он вероятен и как сильно повлияет на сроки, бюджет, качество и работу компании.\ninfo-strategy\n\nЭкспертная оценка. Каждый эксперт оценивает факторы по вероятности и опасности. Затем по средним оценкам считают величину каждого риска и общий риск проекта. Метод быстрый и работает даже при нехватке исходных данных.\nsecurity.ase\n\nПриоритизация. Используйте шкалу критичности, например от 1 до 3. Руководство экспертно оценивает влияние каждой угрозы на компанию в целом.\nhabr\n\nМеры реагирования. Для каждого значимого риска определите, как его избежать, снизить или принять.\n\nОсновные группы рисков\n\nНесоответствие ожиданиям. Готовый продукт может не совпасть с ожиданиями бизнеса и пользователей. Кроме того, возможны перерасход бюджета и срыв сроков.\nrb\n\nСлабые цели внедрения. Без чётких целей нельзя составить план и бюджет, и нет критериев успеха. Это самая распространённая ошибка.\nstudfile\n\nНедооценка организационных изменений. Руководство часто не видит масштаба перемен. Также встречаются отсутствие ИТ-стратегии и избыточная для бизнеса функциональность системы.\nstudfile\n\nРиски исполнителя и заказчика. У исполнителя это зрелость продукта и квалификация команды. У заказчика это непонимание важности ответственного подхода к внедрению.\nstudfile\n\nКомпетенции команды и процессы. Нужны моделирование текущих процессов, gap-анализ и обучение сотрудников.\nkoderline\n\nТехническая осуществимость и развёртывание. Оцените сложность или регулирование среды развёртывания, согласованность целей между заинтересованными подразделениями и защиту данных. Для критичных систем стоит заказать сторонний тест безопасности.\natomicobject\n\nЭкономика. Оценивайте TCO: прямые затраты на проектирование, разработку, тестирование и внедрение. Сравнивайте их с эффектом от снижения финансовых и репутационных рисков и штрафов. Без экономического расчёта решение о кастомной разработке не принимается.\ncomnews\n\nОценка готовности\n\nОцените три вещи: возможности самого ПО, готовность организации к внедрению и влияние внешних условий. Заранее проверьте вовлечённость бизнес-подразделений и готовность топ-менеджеров принимать решения и отвечать за результат.\ncomnews\n+1\n\nПрактический инструмент: матрица рисков\n\nСоставьте реестр. В нём для каждого риска укажите вероятность (1–5), влияние (1–5), балл (их произведение), владельца и меру реагирования. Риски с высоким баллом контролируйте в первую очередь. Пересматривайте реестр на каждом этапе проекта.\n\nДля проверки подрядчика и его безопасности полезно разделить поставщиков и системы по уровням критичности. Так самые тщательные проверки достанутся самым важным системам.\nhelpnetsecurity",
+  "sources": [
+    {
+      "context": "Идентификация рисков. Составьте перечень возможных рисков по проекту. Для этого подходят интервью, анализ прошлых проектов и чек-листы.\ninfo-strategy",
+      "text": "info-strategy",
+      "url": "https://www.info-strategy.ru/publications/it-project-risks-method/"
+    },
+    {
+      "context": "Оценка вероятности и влияния. Для каждого риска определите, насколько он вероятен и как сильно повлияет на сроки, бюджет, качество и работу компании.\ninfo-strategy",
+      "text": "info-strategy",
+      "url": "https://www.info-strategy.ru/publications/it-project-risks-method/"
+    },
+    {
+      "context": "Экспертная оценка. Каждый эксперт оценивает факторы по вероятности и опасности. Затем по средним оценкам считают величину каждого риска и общий риск проекта. Метод быстрый и работает даже при нехватке исходных данных.\nsecurity.ase",
+      "text": "security.ase",
+      "url": "https://security.ase.md/materials/si2010/20-pag_66-68.pdf"
+    },
+    {
+      "context": "Приоритизация. Используйте шкалу критичности, например от 1 до 3. Руководство экспертно оценивает влияние каждой угрозы на компанию в целом.\nhabr",
+      "text": "habr",
+      "url": "https://habr.com/ru/articles/769398/"
+    },
+    {
+      "context": "Несоответствие ожиданиям. Готовый продукт может не совпасть с ожиданиями бизнеса и пользователей. Кроме того, возможны перерасход бюджета и срыв сроков.\nrb",
+      "text": "rb",
+      "url": "https://rb.ru/custom-solution/risk/"
+    },
+    {
+      "context": "Слабые цели внедрения. Без чётких целей нельзя составить план и бюджет, и нет критериев успеха. Это самая распространённая ошибка.\nstudfile",
+      "text": "studfile",
+      "url": "https://studfile.net/preview/6337604/page:5/"
+    },
+    {
+      "context": "Недооценка организационных изменений. Руководство часто не видит масштаба перемен. Также встречаются отсутствие ИТ-стратегии и избыточная для бизнеса функциональность системы.\nstudfile",
+      "text": "studfile",
+      "url": "https://studfile.net/preview/6337604/page:5/"
+    },
+    {
+      "context": "Риски исполнителя и заказчика. У исполнителя это зрелость продукта и квалификация команды. У заказчика это непонимание важности ответственного подхода к внедрению.\nstudfile",
+      "text": "studfile",
+      "url": "https://studfile.net/preview/6337604/page:5/"
+    },
+    {
+      "context": "Компетенции команды и процессы. Нужны моделирование текущих процессов, gap-анализ и обучение сотрудников.\nkoderline",
+      "text": "koderline",
+      "url": "https://www.koderline.ru/expert/narabotki/article-klyuchevye-riski-pri-vnedrenii-programmnykh-produktov-rasshirennoe-rukovodstvo/"
+    },
+    {
+      "context": "Техническая осуществимость и развёртывание. Оцените сложность или регулирование среды развёртывания, согласованность целей между заинтересованными подразделениями и защиту данных. Для критичных систем стоит заказать сторонний тест безопасности.\natomicobject",
+      "text": "atomicobject",
+      "url": "https://atomicobject.com/client-resources/addressing-custom-software-risk"
+    },
+    {
+      "context": "Экономика. Оценивайте TCO: прямые затраты на проектирование, разработку, тестирование и внедрение. Сравнивайте их с эффектом от снижения финансовых и репутационных рисков и штрафов. Без экономического расчёта решение о кастомной разработке не принимается.\ncomnews",
+      "text": "comnews",
+      "url": "https://www.comnews.ru/digital-economy/content/241481/2025-09-29/2025-w40/1016/kastomnoe-reshenie-osoznannaya-neobkhodimost-kak-ocenit-potrebnost-nem"
+    },
+    {
+      "context": "Для проверки подрядчика и его безопасности полезно разделить поставщиков и системы по уровням критичности. Так самые тщательные проверки достанутся самым важным системам.\nhelpnetsecurity",
+      "text": "helpnetsecurity",
+      "url": "https://www.helpnetsecurity.com/2026/12/10/nudge-security-adaptive-risk-management/"
+    }
+  ],
+  "search_results": [
+    {
+      "text": "info-strategy\nhttps://www.info-strategy.ru/publications/it-project-risks-method/\nПланирование управления рисками ИТ-проектов\n- **Оценка вероятности и влияния**: каждый риск следует оценить по двум критериям: - **Вероятность возникновения** (Probability) — насколько вероятно, что риск произойдет;",
+      "url": "https://www.info-strategy.ru/publications/it-project-risks-method/"
+    },
+    {
+      "text": "security.ase\nhttps://security.ase.md/materials/si2010/20-pag_66-68.pdf\nОЦЕНКА И УПРАвЛЕНИЕ РИСКАМИ вНЕДРЕНИя КИС ...\nОсновными показателями про-екта внедрения КИС, с помощью ко-торых можно оценить его успех или неудачу, являются бюджет, сроки и качество.",
+      "url": "https://security.ase.md/materials/si2010/20-pag_66-68.pdf"
+    },
+    {
+      "text": "habr\nhttps://habr.com/ru/articles/769398/\nБезопасная разработка, управление рисками и внутренний контроль\nЭтап самодиагностики позволяет выявить проблемные области внутри процессов компании, наличие потенциальных угроз и оценить готовность компании к внедрению нового программного обеспечения, а также помочь компании более точно спланировать необходимые корректирующие мероприятия.",
+      "url": "https://habr.com/ru/articles/769398/"
+    },
+    {
+      "text": "rb\nhttps://rb.ru/custom-solution/risk/\nНюансы и риски при заказе кастомного решения\nОднако чтобы инвестиции оправдались, заказ кастома требует подготовки: компании важно не просто выбрать надежного вендора, но и оценить свою готовность к внедрению софта, учесть возможные риски и сроки окупаемости проекта.* ... Как оценить сроки окупаемости кастомного решения",
+      "url": "https://rb.ru/custom-solution/risk/"
+    },
+    {
+      "text": "studfile\nhttps://studfile.net/preview/6337604/page:5/\n1.4 Риски ис и безопасность: риск менеджмент\nУже на начальном этапе необходимо тщательно посчитать и оценить наиболее разумную потребность в степени сложности программы.",
+      "url": "https://studfile.net/preview/6337604/page:5/"
+    },
+    {
+      "text": "koderline\nhttps://www.koderline.ru/expert/narabotki/article-klyuchevye-riski-pri-vnedrenii-programmnykh-produktov-rasshirennoe-rukovodstvo/\nВозможность рисков при внедрении нового программного обеспечения\n**Как избежать:** ... **Как избежать:** ... **Как избежать:**",
+      "url": "https://www.koderline.ru/expert/narabotki/article-klyuchevye-riski-pri-vnedrenii-programmnykh-produktov-rasshirennoe-rukovodstvo/"
+    },
+    {
+      "text": "atomicobject\nhttps://atomicobject.com/client-resources/addressing-custom-software-risk\nAddressing Custom Software Risk\nFor applications that are at high risk, we will work with our customers on a security test plan that makes sense for the project (for example, engaging a third-party company to do security testing on the code we write).",
+      "url": "https://atomicobject.com/client-resources/addressing-custom-software-risk"
+    },
+    {
+      "text": "comnews\nhttps://www.comnews.ru/digital-economy/content/241481/2025-09-29/2025-w40/1016/kastomnoe-reshenie-osoznannaya-neobkhodimost-kak-ocenit-potrebnost-nem\nКастомное решение — осознанная необходимость, как ...\nПосле оценки существующих решений необходимо оценить внутренние возможности по внедрению и использованию кастомного решения.",
+      "url": "https://www.comnews.ru/digital-economy/content/241481/2025-09-29/2025-w40/1016/kastomnoe-reshenie-osoznannaya-neobkhodimost-kak-ocenit-potrebnost-nem"
+    },
+    {
+      "text": "cyberleninka\nhttps://cyberleninka.ru/article/n/metodika-otsenki-tselesoobraznosti-vnedreniya-na-predpriyatiyah-programmnogo-obespecheniya-risk-menedzhmenta\nМетодика оценки целесообразности внедрения на ...\nТаким образом, методика включает в себя оценку трех возможностей: 1) возможностей ПО, 2) возможностей организации по его внедрению и 3) возможностей, определяемых внешними условиями.",
+      "url": "https://cyberleninka.ru/article/n/metodika-otsenki-tselesoobraznosti-vnedreniya-na-predpriyatiyah-programmnogo-obespecheniya-risk-menedzhmenta"
+    },
+    {
+      "text": "helpnetsecurity\nhttps://www.helpnetsecurity.com/2026/12/10/nudge-security-adaptive-risk-management/\nThird-party risk doesn’t stand still. Your vendor review process shouldn’t either\nScore risk from external and internal signals.** A useful score combines vendor security, privacy, compliance, and breach history with what happens inside your environment.",
+      "url": "https://www.helpnetsecurity.com/2026/12/10/nudge-security-adaptive-risk-management/"
+    }
+  ]
+}

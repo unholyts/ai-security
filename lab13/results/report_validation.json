@@ -1,0 +1,11 @@
+{
+  "artifact": "Отчёт_ЛР13.docx",
+  "sha256": "9b1884895f77bf3f41bec8e39c30270c69c999c053fa5b0ad75b9b48483d14bb",
+  "pages": 19,
+  "render_engine": "Microsoft Word, hidden automation, macros disabled, read-only source",
+  "page_inspection": "Все 19 страниц проверены визуально; после последних правок повторно проверены изменившиеся страницы 3, 8, 9, 12.",
+  "figures": 3,
+  "test_count": 12,
+  "checked_at": "2026-12-12T15:49:22.675890+00:00",
+  "limitations": "Perplexity: 9 ответов, 1 заблокированная попытка, 15 неотправленных наблюдений. Часть URL свёрнутых цитат не извлечена."
+}

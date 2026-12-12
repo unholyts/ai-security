@@ -1,0 +1,17 @@
+test_answers_and_claim_counts (test_evidence.EvidenceTests.test_answers_and_claim_counts) ... ok
+test_facts_and_checks_link_to_public_sources (test_evidence.EvidenceTests.test_facts_and_checks_link_to_public_sources) ... ok
+test_plan_and_attempts_are_distinct (test_evidence.EvidenceTests.test_plan_and_attempts_are_distinct) ... ok
+test_twenty_queries_five_intents (test_evidence.EvidenceTests.test_twenty_queries_five_intents) ... ok
+test_all_unavailable_is_null (test_geo_audit.AnalyzerTests.test_all_unavailable_is_null) ... ok
+test_duplicate (test_geo_audit.AnalyzerTests.test_duplicate) ... ok
+test_empty_input (test_geo_audit.AnalyzerTests.test_empty_input) ... ok
+test_invalid_flag_and_negative_count (test_geo_audit.AnalyzerTests.test_invalid_flag_and_negative_count) ... ok
+test_missing_query_id (test_geo_audit.AnalyzerTests.test_missing_query_id) ... ok
+test_repeats_separate_and_changed_citation (test_geo_audit.AnalyzerTests.test_repeats_separate_and_changed_citation) ... ok
+test_training_example_two_totals_and_export (test_geo_audit.AnalyzerTests.test_training_example_two_totals_and_export) ... ok
+test_unavailable_denominator (test_geo_audit.AnalyzerTests.test_unavailable_denominator) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.103s
+
+OK

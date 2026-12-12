@@ -1,0 +1,3 @@
+# Preserve raw browser evidence and its recorded hashes on every platform.
+evidence/*.txt -text -whitespace
+evidence/*.json -text -whitespace

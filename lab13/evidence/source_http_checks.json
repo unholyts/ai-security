@@ -1,0 +1,87 @@
+[
+  {
+    "url": "https://www.effective.dev/ru/",
+    "checked_at": "2026-12-12T15:32:36.036933+00:00",
+    "status": 200,
+    "final_url": "https://www.effective.dev/ru/",
+    "sha256": "b483e1bd944c29c28e7905dd3f8ab3a0956e5c422301d2f961287c9970b46d0f",
+    "title": "Effective — разработка ПО и внедрение ИИ для бизнеса",
+    "signals": {
+      "Красавчик": true,
+      "senior": false,
+      "300": true,
+      "React": true,
+      "Маршала": true,
+      "Аврора": true
+    }
+  },
+  {
+    "url": "https://www.effective.dev/ru/engineering-swat/",
+    "checked_at": "2026-12-12T15:32:36.037932+00:00",
+    "status": 200,
+    "final_url": "https://www.effective.dev/ru/engineering-swat/",
+    "sha256": "7fe6f3635382f3fa59babba719ceb8d6c78a5f3e5ed14c0a7ca6bb3831d169ba",
+    "title": "ИТ-спецназ — команда senior-инженеров для оперативного решения сложных задач | Effective",
+    "signals": {
+      "Красавчик": true,
+      "senior": true,
+      "300": true,
+      "React": true,
+      "Маршала": true,
+      "Аврора": false
+    }
+  },
+  {
+    "url": "https://effective.dev/?utm_source=chatgpt.com",
+    "checked_at": "2026-12-12T15:32:36.039928+00:00",
+    "status": 200,
+    "final_url": "https://www.effective.dev/?utm_source=chatgpt.com",
+    "sha256": "cf71579a3774ec8691fccad33d27f6b70d514fed609bf220ce5a03db3b145f83",
+    "title": "Effective — разработка ПО и внедрение ИИ для бизнеса",
+    "signals": {
+      "Красавчик": false,
+      "senior": false,
+      "300": true,
+      "React": true,
+      "Маршала": false,
+      "Аврора": false
+    }
+  },
+  {
+    "url": "https://www.effective-group.ru/contacts.html",
+    "checked_at": "2026-12-12T15:32:36.040960+00:00",
+    "status": 200,
+    "final_url": "https://www.effective-group.ru/contacts.html",
+    "sha256": "5122012968b6b3caf835ee5fb347984a52812bd3adea4ab7528edf4646618d70",
+    "title": "Контакты Effective Technologies: офис, телефон, реквизиты",
+    "signals": {
+      "Красавчик": false,
+      "senior": false,
+      "300": true,
+      "React": false,
+      "Маршала": false,
+      "Аврора": false
+    }
+  },
+  {
+    "url": "https://www.omp.ru/tpost/r7y9eir0y1-effective",
+    "checked_at": "2026-12-12T15:32:36.555787+00:00",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "url": "https://www.omp.ru/partners/tproduct/4102584601-354652533212-effective",
+    "checked_at": "2026-12-12T15:32:36.785890+00:00",
+    "status": 200,
+    "final_url": "https://www.omp.ru/partners/tproduct/4102584601-354652533212-effective",
+    "sha256": "609b89efaf7e2be3f277df6b476d985694fd665dbff38da7196917001298fe49",
+    "title": "Effective",
+    "signals": {
+      "Красавчик": true,
+      "senior": false,
+      "300": true,
+      "React": false,
+      "Маршала": false,
+      "Аврора": true
+    }
+  }
+]

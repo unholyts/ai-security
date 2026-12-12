@@ -1,0 +1,13 @@
+﻿observation_id,brand_cited,candidate_urls,accepted_url,reason
+C01_chatgpt_1,0,"[""https://effective.dev/?utm_source=chatgpt.com""]",,Дан адрес сайта в карточке. Подтверждающая цитата официальной содержательной страницы не установлена.
+C01_chatgpt_2,0,"[""https://effective.dev/?utm_source=chatgpt.com""]",,Дан корневой сайт в карточке; подтверждающая цитата содержательной страницы не установлена.
+C03_chatgpt_1,0,[],,Показана ссылка на карточку «Омской Цифры»; это сторонний домен.
+N01_chatgpt_1,1,"[""https://www.effective.dev/ru/?utm_source=chatgpt.com"", ""https://effective.dev/?utm_source=chatgpt.com""]",https://www.effective.dev/ru/?utm_source=chatgpt.com,"Раскрыта цитата effective.dev +1: URL русской главной страницы, услуги и реквизиты подтверждены."
+N01_chatgpt_2,0,"[""https://effective.dev/?utm_source=chatgpt.com""]",,Приведён корневой URL effective.dev и подписи встроенных цитат. Корневая страница при проверке содержит выбор языка; URL раскрытой содержательной цитаты в снимке не сохранён. Консервативный зачёт — 0.
+N02_chatgpt_1,1,"[""https://www.effective.dev/ru/?utm_source=chatgpt.com"", ""https://effective.dev/?utm_source=chatgpt.com""]",https://www.effective.dev/ru/?utm_source=chatgpt.com,Раскрытая цитата effective.dev ведёт на русскую страницу; адрес и минимальная стоимость подтверждены. Другая часть ответа цитирует постороннюю компанию.
+N03_chatgpt_1,0,[],,Доступны ссылки на каталог и Хабр; кнопка сайта не является сама по себе подтверждённой цитатой.
+N04_chatgpt_1,1,"[""https://www.effective.dev/ru/?utm_source=chatgpt.com"", ""https://www.effective.dev/aurora?utm_source=chatgpt.com""]",https://www.effective.dev/ru/?utm_source=chatgpt.com,Русская главная страница указана в тексте и списке источников; портфолио и услуги на ней проверены.
+N01_perplexity_1,1,"[""https://www.effective.dev/ru/""]",https://www.effective.dev/ru/,В тексте списка услуг есть ссылка на русскую главную страницу; список подтверждён.
+N02_perplexity_1,1,"[""https://www.effective.dev/ru/engineering-swat/""]",https://www.effective.dev/ru/engineering-swat/,Ссылка на страницу ИТ-спецназа подтверждает соответствующую услугу.
+N03_perplexity_1,0,[],,"Цитируются справочники и профили; официальный домен назван, но не дан как подтверждающий источник."
+N04_perplexity_1,1,"[""https://www.effective.dev/ru/""]",https://www.effective.dev/ru/,Несколько тезисов об услугах и проектах сопровождаются ссылкой на русскую главную страницу.

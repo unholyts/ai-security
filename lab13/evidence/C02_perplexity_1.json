@@ -1,0 +1,12 @@
+{
+  "id": "C02_perplexity_1",
+  "system": "perplexity",
+  "query_id": "C02",
+  "run": 1,
+  "status": "unavailable",
+  "checked_at": "2026-12-12T15:05:19.922Z",
+  "url": "https://www.perplexity.ai/session/685e9d9d-0f44-4c2e-b57c-7f425b3b8833",
+  "reason": "Вы достигли лимита бесплатных поисков. Ваш доступ обновится через несколько часов.",
+  "answer": "",
+  "sources": []
+}

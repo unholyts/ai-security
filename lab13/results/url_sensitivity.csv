@@ -1,0 +1,3 @@
+﻿system,rule,attempts,answered,unsuccessful,mentions,own_citations,checked_claims,claims_true,claims_false,claims_unknown,completion_pct,mention_pct,own_citation_pct,verified_claim_pct,false_claim_pct
+chatgpt,Только ответы с извлечённым явным URL,15,15,0,6,3,61,52,2,7,100.0,40.0,20.0,85.2,3.3
+perplexity,Только ответы с извлечённым явным URL,9,9,0,4,3,49,40,1,8,100.0,44.4,33.3,81.6,2.0

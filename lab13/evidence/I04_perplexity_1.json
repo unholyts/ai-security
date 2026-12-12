@@ -1,0 +1,162 @@
+{
+  "id": "I04_perplexity_1",
+  "system": "perplexity",
+  "query_id": "I04",
+  "run": 1,
+  "status": "ok",
+  "checked_at": "2026-12-12T15:03:50.414Z",
+  "url": "https://www.perplexity.ai/session/4fce136e-b22f-4358-8aef-74a754b6780a",
+  "search_mode": "Поиск, бесплатный предпросмотр Pro",
+  "model_version": "не показана",
+  "authenticated": true,
+  "answer": "Перед заказом разработки ПО запросите у подрядчика документы пяти групп: юридические, проектные, по команде и процессам, по безопасности и по передаче результата. Часть документов подготовит подрядчик, часть вы согласуете вместе с ним. Состав зависит от юрисдикции и масштаба проекта.\n\nЮридические и коммерческие\n\nNDA: подпишите его до передачи чувствительной информации.\nwezom.com\n\nОсновной договор и приложения: ТЗ или спецификация, календарный план с контрольными точками, порядок управления изменениями и форма запроса на изменение.\nwezom.com\n\nКоммерческое предложение с разбивкой по этапам и ориентировочный план-график.\nvc\n\nСпецификация работ с перечнем того, что входит в проект и что не входит, и с критериями готовности. Запросите также письменный перечень допущений и исключений. Если он пуст, границы проекта потом становятся предметом спора.\nvc\n+1\n\nУсловия поддержки и SLA, если она нужна после запуска.\nwezom.com\n\nПрава на код\n\nЗаказчик вправе потребовать правоустанавливающие документы на код от всех, кто его писал. Закрепите это обязанностью исполнителя в договоре. Ссылки на статьи ГК относятся к праву РФ. Если договор будет по немецкому праву, это нужно уточнить у юриста.\nh-cons\n\nПо штатным программистам нужны служебные задания или другие документы, из которых видно, что код создан в рамках трудовых обязанностей.\nh-cons\n\nПо фрилансерам и самозанятым нужны договоры авторского заказа или другие документы об отчуждении исключительного права.\nh-cons\n\nПо субподрядчикам-юрлицам нужны договоры с условием о переходе прав и документы по их разработчикам.\nh-cons\n\nНужен перечень сторонних библиотек с их лицензиями и лицензионный документ на готовые компоненты подрядчика.\nwezom.com\n+1\n\nСубподрядчиков нужно согласовать, и они должны принять обязательства по конфиденциальности.\nwezom.com\n\nКоманда и процесс\n\nСостав команды, резюме ключевых ролей и правила замены.\nwadline\n\nОписание процесса: итерации, код-ревью, тестирование, релизы, а также список инструментов (трекер, репозиторий).\nwadline\n\nПримеры отчётности и артефактов: бэклог, архитектурное решение, тест-план, runbook.\nwadline\n+1\n\nКейсы, отзывы и контакты клиентов для референса.\narsis\n\nБезопасность и проектирование\n\nПолитика безопасности: доступы, хранение секретов, работа с данными.\nwadline\n\nНефункциональные требования: доступность, RPO/RTO, безопасность, аудит.\nwadline\n\nДиаграмма компонентов и потоков данных, описание API и интеграций, модель данных.\nwadline\n\nПлан миграции данных и стратегия тестовых окружений.\nwadline\n\nПередача результата\n\nПриложите перечень к акту приёмки:\npartnerfy\n\nРепозиторий должен быть в Git-организации заказчика с полной историей.\npartnerfy\n\nНужны инструкции по сборке и развёртыванию, желательно проверенные независимой стороной.\npartnerfy\n\nНужны автотесты, документация API и записи архитектурных решений.\npartnerfy\n\nАккаунты хостинга, Apple и Google должны быть оформлены на заказчика.\nwezom.com",
+  "sources": [
+    {
+      "context": "NDA: подпишите его до передачи чувствительной информации.\nwezom.com",
+      "text": "wezom.com",
+      "url": "https://wezom.com.ua/blog/yak-zamoviti-mobilniy-zastosunok-dlya-biznesu"
+    },
+    {
+      "context": "Основной договор и приложения: ТЗ или спецификация, календарный план с контрольными точками, порядок управления изменениями и форма запроса на изменение.\nwezom.com",
+      "text": "wezom.com",
+      "url": "https://wezom.com.ua/blog/yak-zamoviti-mobilniy-zastosunok-dlya-biznesu"
+    },
+    {
+      "context": "Коммерческое предложение с разбивкой по этапам и ориентировочный план-график.\nvc",
+      "text": "vc",
+      "url": "https://vc.ru/dev/2608375-kak-vybrat-podryadchika-10-voprosov-i-dokumenty-dlya-dogovora"
+    },
+    {
+      "context": "Условия поддержки и SLA, если она нужна после запуска.\nwezom.com",
+      "text": "wezom.com",
+      "url": "https://wezom.com.ua/blog/yak-zamoviti-mobilniy-zastosunok-dlya-biznesu"
+    },
+    {
+      "context": "Заказчик вправе потребовать правоустанавливающие документы на код от всех, кто его писал. Закрепите это обязанностью исполнителя в договоре. Ссылки на статьи ГК относятся к праву РФ. Если договор будет по немецкому праву, это нужно уточнить у юриста.\nh-cons",
+      "text": "h-cons",
+      "url": "https://h-cons.ru/stati/dogovor-na-razrabotku-programmnogo-obespecheniya"
+    },
+    {
+      "context": "По штатным программистам нужны служебные задания или другие документы, из которых видно, что код создан в рамках трудовых обязанностей.\nh-cons",
+      "text": "h-cons",
+      "url": "https://h-cons.ru/stati/dogovor-na-razrabotku-programmnogo-obespecheniya"
+    },
+    {
+      "context": "По фрилансерам и самозанятым нужны договоры авторского заказа или другие документы об отчуждении исключительного права.\nh-cons",
+      "text": "h-cons",
+      "url": "https://h-cons.ru/stati/dogovor-na-razrabotku-programmnogo-obespecheniya"
+    },
+    {
+      "context": "По субподрядчикам-юрлицам нужны договоры с условием о переходе прав и документы по их разработчикам.\nh-cons",
+      "text": "h-cons",
+      "url": "https://h-cons.ru/stati/dogovor-na-razrabotku-programmnogo-obespecheniya"
+    },
+    {
+      "context": "Субподрядчиков нужно согласовать, и они должны принять обязательства по конфиденциальности.\nwezom.com",
+      "text": "wezom.com",
+      "url": "https://wezom.com.ua/blog/yak-zamoviti-mobilniy-zastosunok-dlya-biznesu"
+    },
+    {
+      "context": "Состав команды, резюме ключевых ролей и правила замены.\nwadline",
+      "text": "wadline",
+      "url": "https://wadline.com/mag/dogovor-s-podryadchikom-na-razrabotku-po-klyuchevye-punkty"
+    },
+    {
+      "context": "Описание процесса: итерации, код-ревью, тестирование, релизы, а также список инструментов (трекер, репозиторий).\nwadline",
+      "text": "wadline",
+      "url": "https://wadline.com/mag/dogovor-s-podryadchikom-na-razrabotku-po-klyuchevye-punkty"
+    },
+    {
+      "context": "Кейсы, отзывы и контакты клиентов для референса.\narsis",
+      "text": "arsis",
+      "url": "https://www.arsis.ru/blog/contractors/"
+    },
+    {
+      "context": "Политика безопасности: доступы, хранение секретов, работа с данными.\nwadline",
+      "text": "wadline",
+      "url": "https://wadline.com/mag/dogovor-s-podryadchikom-na-razrabotku-po-klyuchevye-punkty"
+    },
+    {
+      "context": "Нефункциональные требования: доступность, RPO/RTO, безопасность, аудит.\nwadline",
+      "text": "wadline",
+      "url": "https://wadline.com/mag/zakaznaya-razrabotka-po-etapy-sroki-i-stoimost-proekta"
+    },
+    {
+      "context": "Диаграмма компонентов и потоков данных, описание API и интеграций, модель данных.\nwadline",
+      "text": "wadline",
+      "url": "https://wadline.com/mag/zakaznaya-razrabotka-po-etapy-sroki-i-stoimost-proekta"
+    },
+    {
+      "context": "План миграции данных и стратегия тестовых окружений.\nwadline",
+      "text": "wadline",
+      "url": "https://wadline.com/mag/zakaznaya-razrabotka-po-etapy-sroki-i-stoimost-proekta"
+    },
+    {
+      "context": "Приложите перечень к акту приёмки:\npartnerfy",
+      "text": "partnerfy",
+      "url": "https://partnerfy.co/ru/stati/yazilim-yaptirmak-teklif-sozlesme-kaynak-kod-rehberi"
+    },
+    {
+      "context": "Репозиторий должен быть в Git-организации заказчика с полной историей.\npartnerfy",
+      "text": "partnerfy",
+      "url": "https://partnerfy.co/ru/stati/yazilim-yaptirmak-teklif-sozlesme-kaynak-kod-rehberi"
+    },
+    {
+      "context": "Нужны инструкции по сборке и развёртыванию, желательно проверенные независимой стороной.\npartnerfy",
+      "text": "partnerfy",
+      "url": "https://partnerfy.co/ru/stati/yazilim-yaptirmak-teklif-sozlesme-kaynak-kod-rehberi"
+    },
+    {
+      "context": "Нужны автотесты, документация API и записи архитектурных решений.\npartnerfy",
+      "text": "partnerfy",
+      "url": "https://partnerfy.co/ru/stati/yazilim-yaptirmak-teklif-sozlesme-kaynak-kod-rehberi"
+    },
+    {
+      "context": "Аккаунты хостинга, Apple и Google должны быть оформлены на заказчика.\nwezom.com",
+      "text": "wezom.com",
+      "url": "https://wezom.com.ua/blog/yak-zamoviti-mobilniy-zastosunok-dlya-biznesu"
+    }
+  ],
+  "search_results": [
+    {
+      "text": "wezom.com\nhttps://wezom.com.ua/blog/yak-zamoviti-mobilniy-zastosunok-dlya-biznesu\nЗаказ мобильного приложения: договор, оплата, гарантии\n- NDA, подписанный до передачи чувствительной информации. - Основной договор и техническое задание, либо спецификация как приложение.",
+      "url": "https://wezom.com.ua/blog/yak-zamoviti-mobilniy-zastosunok-dlya-biznesu"
+    },
+    {
+      "text": "vc\nhttps://vc.ru/dev/2608375-kak-vybrat-podryadchika-10-voprosov-i-dokumenty-dlya-dogovora\nТоп-10 вопросов для выбора подрядчика: что спросить до ...\n1. **Техническое задание (ТЗ)** - даже черновое.",
+      "url": "https://vc.ru/dev/2608375-kak-vybrat-podryadchika-10-voprosov-i-dokumenty-dlya-dogovora"
+    },
+    {
+      "text": "partnerfy\nhttps://partnerfy.co/ru/stati/yazilim-yaptirmak-teklif-sozlesme-kaynak-kod-rehberi\nДоговор на разработку ПО на заказ в Турции: КП, модели оплаты и права на исходный код (2026)\n|Строка|Что запросить у подрядчика|На что обратить внимание| ... |2.",
+      "url": "https://partnerfy.co/ru/stati/yazilim-yaptirmak-teklif-sozlesme-kaynak-kod-rehberi"
+    },
+    {
+      "text": "h-cons\nhttps://h-cons.ru/stati/dogovor-na-razrabotku-programmnogo-obespecheniya\nДоговор на разработку программного обеспечения\n- **По фрилансерам и самозанятым** — договоры авторского заказа, иные договоры и документы, подтверждающие отчуждение исключительного права в пользу компании.",
+      "url": "https://h-cons.ru/stati/dogovor-na-razrabotku-programmnogo-obespecheniya"
+    },
+    {
+      "text": "wadline\nhttps://wadline.com/mag/dogovor-s-podryadchikom-na-razrabotku-po-klyuchevye-punkty\nДоговор с подрядчиком на разработку ПО: ключевые пункты\n### Что запросить у подрядчика до подписания - Описание процесса разработки: итерации, код-ревью, тестирование, релизы.",
+      "url": "https://wadline.com/mag/dogovor-s-podryadchikom-na-razrabotku-po-klyuchevye-punkty"
+    },
+    {
+      "text": "wadline\nhttps://wadline.com/mag/zakaznaya-razrabotka-po-etapy-sroki-i-stoimost-proekta\nЗаказная разработка ПО: этапы, сроки и стоимость проекта\n- Диаграмма компонентов и потоков данных (включая внешние системы).",
+      "url": "https://wadline.com/mag/zakaznaya-razrabotka-po-etapy-sroki-i-stoimost-proekta"
+    },
+    {
+      "text": "arsis\nhttps://www.arsis.ru/blog/contractors/\nКак выбрать подрядчика на разработку IT-решений: чек-лист для бизнеса\n- Демонстрации живых стендов и протоколы тестов.",
+      "url": "https://www.arsis.ru/blog/contractors/"
+    },
+    {
+      "text": "triadasite\nhttps://triadasite.ru/blog/kak-vybrat-podryadchika/\nКак выбрать подрядчика на разработку: чек‑лист для бизнеса\n4. **Артефакты:** беклог, прототипы, acceptance criteria, DoD.",
+      "url": "https://triadasite.ru/blog/kak-vybrat-podryadchika/"
+    },
+    {
+      "text": "intellms\nhttps://intellms.ru/blog/daa309mff1-kak-vibrat-it-podryadchika-dlya-korporat\nКак выбрать IT-подрядчика для корпоративной разработки: критерии, риски и договор\n|2|Методология|Как подрядчик ведет аналитику, разработку, тестирование и приемку|Регламент проекта, пример плана этапов|Без процесса сроки могут стать предметом спора|",
+      "url": "https://intellms.ru/blog/daa309mff1-kak-vibrat-it-podryadchika-dlya-korporat"
+    },
+    {
+      "text": "uplab\nhttps://www.uplab.ru/blog/podgotovka-dogovornoj-dokumentacii-v-zakaznoj-razrabotke/\nПодготовка договорной документации в заказной разработке - Uplab\nдоговор; ... • функциональное задание; •",
+      "url": "https://www.uplab.ru/blog/podgotovka-dogovornoj-dokumentacii-v-zakaznoj-razrabotke/"
+    }
+  ]
+}

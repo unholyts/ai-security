@@ -1,0 +1,112 @@
+{
+  "id": "N01_perplexity_1",
+  "system": "perplexity",
+  "query_id": "N01",
+  "run": 1,
+  "status": "ok",
+  "checked_at": "2026-12-12T14:58:21.454Z",
+  "url": "https://www.perplexity.ai/session/afcbfb23-4776-49f4-99e5-7949a1da5c9f",
+  "search_mode": "Поиск, бесплатный предпросмотр Pro по интерфейсу",
+  "model_version": "не показана",
+  "answer": "Effective (effective.dev) — омская ИТ-компания, которая разрабатывает программное обеспечение на заказ. Она решает задачи бизнеса «программной инженерией» и работает с российскими и зарубежными клиентами \n. Офис находится в Омске, на ул. Маршала Жукова, 21 \n.\nomskdigit\n+1\n\nЧем занимается\n\nКомпания работает около 12 лет. Среди клиентов называют Яндекс, Сбер, МТС и Yota, а также Walmart, FedEx и Google Creative Lab \n. В портфолио более 100 проектов для госсектора, ритейла, телекома и других отраслей \n. Компания аккредитована в России как ИТ-компания и разрабатывает приложения, в том числе для ОС «Аврора» \n.\nomp\n+1\n\nУслуги для бизнеса\n\nСписок услуг на сайте компании \n:\neffective\n\nИИ-решения и внедрение ИИ;\n\nаутсорсинг ИТ-проектов;\n\nвыделенные команды разработки;\n\nразработка мобильных приложений;\n\nweb-разработка;\n\nbackend-разработка;\n\nобеспечение качества (QA);\n\nархитектурные решения;\n\nUX/UI-дизайн;\n\nиммерсивные технологии;\n\nFractional CTO (услуга внешнего технического директора).\n\nОтдельно компания занимается аутстаффингом: подбирает ИТ-специалистов для крупных компаний и стартапов и помогает создавать и масштабировать ИТ-департаменты \n.\ndevrel\n\nДля ОС «Аврора»\n\nEffective делает приложения для «Авроры»: шахматы, Effective Office для планшетов, «Аврора ТВ» и казуальные игры. Она также помогает госкомпаниям и интеграторам разрабатывать приложения под эту ОС \n.\nomp\n\nНе путайте её с Effective Technologies (effective-group.ru). Это другая компания, которая с 2001 года автоматизирует закупки и сбыт и делает корпоративные ИТ-системы \n.\neffective-group",
+  "sources": [
+    {
+      "text": "",
+      "url": "https://omskdigit.ru/organization/effective/"
+    },
+    {
+      "text": "",
+      "url": "https://career.habr.com/companies/effective-dev"
+    },
+    {
+      "text": "",
+      "url": "https://career.habr.com/companies/effective-dev"
+    },
+    {
+      "text": "",
+      "url": "https://career.habr.com/companies/effective-dev"
+    },
+    {
+      "text": "",
+      "url": "https://www.omp.ru/partners/tproduct/4102584601-354652533212-effective"
+    },
+    {
+      "text": "",
+      "url": "https://www.omp.ru/partners/tproduct/4102584601-354652533212-effective"
+    },
+    {
+      "text": "",
+      "url": "https://www.effective.dev/ru/"
+    },
+    {
+      "text": "effective",
+      "url": "https://www.effective.dev/ru/"
+    },
+    {
+      "text": "",
+      "url": "https://devrel.ru/company_list"
+    },
+    {
+      "text": "devrel",
+      "url": "https://devrel.ru/company_list"
+    },
+    {
+      "text": "",
+      "url": "https://www.omp.ru/partners/tproduct/4102584601-354652533212-effective"
+    },
+    {
+      "text": "omp",
+      "url": "https://www.omp.ru/partners/tproduct/4102584601-354652533212-effective"
+    },
+    {
+      "text": "",
+      "url": "https://www.effective-group.ru/about-us.html"
+    },
+    {
+      "text": "effective-group",
+      "url": "https://www.effective-group.ru/about-us.html"
+    }
+  ],
+  "search_results": [
+    {
+      "text": "omskdigit\nhttps://omskdigit.ru/organization/effective/\nomskdigit.ru › organization › effectiveEffective - omskdigit.ru\n## Effective — ИТ-компания, специализирующаяся на заказной разработке ПО.",
+      "url": "https://omskdigit.ru/organization/effective/"
+    },
+    {
+      "text": "career.habr\nhttps://career.habr.com/companies/effective-dev\nКомпания Effective - Хабр Карьера\nИИ-решения, аутсорсинг ИТ-проектов и специалистов, мобильная разработка, web, backend, QA и архитектурные решения.",
+      "url": "https://career.habr.com/companies/effective-dev"
+    },
+    {
+      "text": "omp\nhttps://www.omp.ru/partners/tproduct/4102584601-354652533212-effective\nEffective\nEffective — аккредитованная российская IT-компания, специализирующаяся на заказной разработке приложений.",
+      "url": "https://www.omp.ru/partners/tproduct/4102584601-354652533212-effective"
+    },
+    {
+      "text": "effective\nhttps://www.effective.dev/ru/\nEffective — разработка ПО и внедрение ИИ для бизнеса\nEffective — разработка ПО и внедрение ИИ для бизнеса ... - Аутсорсинг ИТ-проектов",
+      "url": "https://www.effective.dev/ru/"
+    },
+    {
+      "text": "devrel\nhttps://devrel.ru/company_list\nКомпании с деврелом\nМы помогаем людям получить финансовые и страховые услуги – так, чтобы было быстро, просто и честно.",
+      "url": "https://devrel.ru/company_list"
+    },
+    {
+      "text": "effective-group\nhttps://www.effective-group.ru/about-us.html\nРазработчик ПО с 2001 года - Effective Technologies\nпродукта: сбор требований и анализ задачи, дизайн и разработка, интеграция со сторонними продуктами и",
+      "url": "https://www.effective-group.ru/about-us.html"
+    },
+    {
+      "text": "kopeysk.hh\nhttps://kopeysk.hh.ru/employer/1418559\nРабота в компании Effective в Копейске — актуальные вакансии на kopeysk.hh.ru\nКлючевые направления: ИИ-решения, аутсорсинг ИТ-проектов и специалистов, мобильная разработка, web, backend, QA и архитектурные решения.",
+      "url": "https://kopeysk.hh.ru/employer/1418559"
+    },
+    {
+      "text": "marketing-tech\nhttps://marketing-tech.ru/companies/effective/\nАгентство Effective.dev - отзывы, клиенты, проекты, ...\n- Интеграция и кастомизация CRM- и ERP-систем.",
+      "url": "https://marketing-tech.ru/companies/effective/"
+    },
+    {
+      "text": "effective-group\nhttps://www.effective-group.ru/\nРазработка ПО и IT-систем — Effective Technologies\nРешаем любые IT-задачи в корпоративном секторе: создание информационных",
+      "url": "https://www.effective-group.ru/"
+    },
+    {
+      "text": "omsk.it-vacancies\nhttps://omsk.it-vacancies.ru/companies/1935/\nВакансии компании «Effective», работа в г. Омск\n**Effective** – IT компания, специализирующаяся на заказной mobile и web-разработке высококачественных цифровых сервисов и продуктов для Retail, Telecom и B2G бизнесов.",
+      "url": "https://omsk.it-vacancies.ru/companies/1935/"
+    }
+  ]
+}

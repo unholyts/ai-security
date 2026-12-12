@@ -1,0 +1,39 @@
+{
+  "company": "Effective",
+  "official_domain": "effective.dev",
+  "aliases": [
+    "Effective",
+    "Эффектив",
+    "ООО «Красавчик»",
+    "ООО \"Красавчик\""
+  ],
+  "region": "Омск",
+  "language": "ru",
+  "systems": [
+    {
+      "id": "perplexity",
+      "name": "Perplexity",
+      "mode": "Поиск, бесплатный предпросмотр Pro",
+      "auth": "авторизованный доступ, имя аккаунта не сохраняется",
+      "model": "не показана"
+    },
+    {
+      "id": "chatgpt",
+      "name": "ChatGPT",
+      "mode": "Веб-поиск",
+      "auth": "анонимный",
+      "model": "не показана"
+    }
+  ],
+  "repeats": [
+    "N01",
+    "I01",
+    "C01",
+    "P01",
+    "R01"
+  ],
+  "target_observations": 50,
+  "new_dialog_per_query": true,
+  "query_suffix": "",
+  "metric_scope": "Первые попытки отдельно от повторов. Все доли по status=ok."
+}

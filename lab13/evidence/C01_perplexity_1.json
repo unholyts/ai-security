@@ -1,0 +1,163 @@
+{
+  "id": "C01_perplexity_1",
+  "system": "perplexity",
+  "query_id": "C01",
+  "run": 1,
+  "status": "ok",
+  "checked_at": "2026-12-12T15:04:30.366Z",
+  "url": "https://www.perplexity.ai/session/c40fbd5f-68ec-4ea2-b460-71529bcf2c89",
+  "search_mode": "Поиск, бесплатный предпросмотр Pro",
+  "model_version": "не показана",
+  "authenticated": true,
+  "answer": "В Омске заказную разработку ПО ведёт несколько десятков компаний. Ниже те, что чаще всего встречаются в каталогах и рейтингах.\n\nЗаказная разработка и аутсорсинг\n\nPurrweb (ул. Фрунзе, 1 к4) стоит на первом месте в рейтингах Рунета по комплексной разработке и по корпоративным решениям в Омске. Рейтинг на картах 4,1 при 17 отзывах.\nratingruneta\n+2\n\nADM (Аддамант) делает заказную и продуктовую разработку для российских и зарубежных клиентов, офис на ул. Фрунзе, 1.\nomskdigit\n\nЛайв Тайпинг (Live Typing) есть в рейтинге Рунета. Рейтинг на картах 5,0 при 16 отзывах.\nratingruneta\n\n7bits основана в 2010 году, в ней 83 сотрудника. Компания делает продукты с нуля и усиливает команды клиентов.\nworkspace\n\nСофтэнк основана в 2019 году. Делает корпоративные веб-системы и высоконагруженный backend на Go, Java и Python. Работает по договору с NDA и передаёт исключительные права.\nworkspace\n\nИСС Арт основана в 2003 году. Пишет кастомное ПО на Python, NextJS, C# и C++ и интегрирует AI-модели в бизнес-процессы.\nworkspace\n\nHWdTech («Здравствуй мир! Технологии») работает с 2011 года, занимается разработкой, аутсорсингом и аутстаффингом, офис на ул. Учебной, 79.\nhwdtech\n\nДатаФуд делает заказную разработку и ПО для общепита (DATA-FOOD, KiosQ).\nhabr\n\nASMART — веб-студия и ИТ-компания, в рейтинге Рунета у неё больше всего заказчиков (179).\nratingruneta\n\nMedia Group (основана в 2008 году) разрабатывает программы для автоматизации внутренних и внешних задач.\nworkspace\n\nДругие компании из каталогов\n\nЧасть этих компаний занимается интеграцией и поддержкой, а не только разработкой на заказ:\n\nВ Zoon среди разработчиков указаны Adci Solutions, АстроСофт, Sunshine Group, ОмСофт-Консалтинг и Rendili.\nzoon\n\nВ Yell есть Ronas IT, Люксофт Профешнл, Bia Technologies, АТД Софт, CRON, NXR-Engine и «1С: Первый БИТ».\nyell\n\nВ рейтинге Рунета также значатся 2Dit, OSMINOG Project, НАДО, Koyu.Tech, FERMA и Ahead.\nratingruneta\n\nНа hh.ru в этой сфере указаны, например, Gems Development, MOS-DIGITAL, РС Консалт и «Файв Лемонс Групп».\nomsk.hh\n\n«Автоматизация» (ул. Маршала Жукова, 25) на картах имеет рейтинг 4,9 при 8 отзывах.\nzoon\n\nРейтинги и отзывы в этих каталогах дают лишь общее представление. Чтобы сравнить компании, запросите у нескольких из них портфолио и оценку по вашему техзаданию.",
+  "sources": [
+    {
+      "context": "ADM (Аддамант) делает заказную и продуктовую разработку для российских и зарубежных клиентов, офис на ул. Фрунзе, 1.\nomskdigit",
+      "text": "omskdigit",
+      "url": "https://omskdigit.ru/organization/addamant/"
+    },
+    {
+      "context": "Лайв Тайпинг (Live Typing) есть в рейтинге Рунета. Рейтинг на картах 5,0 при 16 отзывах.\nratingruneta",
+      "text": "ratingruneta",
+      "url": "https://ratingruneta.ru/complex-developers/omsk/"
+    },
+    {
+      "context": "7bits основана в 2010 году, в ней 83 сотрудника. Компания делает продукты с нуля и усиливает команды клиентов.\nworkspace",
+      "text": "workspace",
+      "url": "https://workspace.ru/omsk/software-engineering/"
+    },
+    {
+      "context": "Софтэнк основана в 2019 году. Делает корпоративные веб-системы и высоконагруженный backend на Go, Java и Python. Работает по договору с NDA и передаёт исключительные права.\nworkspace",
+      "text": "workspace",
+      "url": "https://workspace.ru/omsk/software-engineering/"
+    },
+    {
+      "context": "ИСС Арт основана в 2003 году. Пишет кастомное ПО на Python, NextJS, C# и C++ и интегрирует AI-модели в бизнес-процессы.\nworkspace",
+      "text": "workspace",
+      "url": "https://workspace.ru/omsk/software-engineering/"
+    },
+    {
+      "context": "HWdTech («Здравствуй мир! Технологии») работает с 2011 года, занимается разработкой, аутсорсингом и аутстаффингом, офис на ул. Учебной, 79.\nhwdtech",
+      "text": "hwdtech",
+      "url": "https://hwdtech.ru/"
+    },
+    {
+      "context": "ДатаФуд делает заказную разработку и ПО для общепита (DATA-FOOD, KiosQ).\nhabr",
+      "text": "habr",
+      "url": "https://habr.com/ru/companies/datafood/profile/"
+    },
+    {
+      "context": "ASMART — веб-студия и ИТ-компания, в рейтинге Рунета у неё больше всего заказчиков (179).\nratingruneta",
+      "text": "ratingruneta",
+      "url": "https://ratingruneta.ru/complex-developers/omsk/"
+    },
+    {
+      "context": "Media Group (основана в 2008 году) разрабатывает программы для автоматизации внутренних и внешних задач.\nworkspace",
+      "text": "workspace",
+      "url": "https://workspace.ru/omsk/software-engineering/"
+    },
+    {
+      "context": "В Zoon среди разработчиков указаны Adci Solutions, АстроСофт, Sunshine Group, ОмСофт-Консалтинг и Rendili.\nzoon",
+      "text": "zoon",
+      "url": "https://zoon.ru/omsk/internet/type/razrabotka_po/"
+    },
+    {
+      "context": "В Yell есть Ronas IT, Люксофт Профешнл, Bia Technologies, АТД Софт, CRON, NXR-Engine и «1С: Первый БИТ».\nyell",
+      "text": "yell",
+      "url": "https://www.yell.ru/omsk/top/razrabotka-po/"
+    },
+    {
+      "context": "В рейтинге Рунета также значатся 2Dit, OSMINOG Project, НАДО, Koyu.Tech, FERMA и Ahead.\nratingruneta",
+      "text": "ratingruneta",
+      "url": "https://ratingruneta.ru/complex-developers/omsk/"
+    },
+    {
+      "context": "На hh.ru в этой сфере указаны, например, Gems Development, MOS-DIGITAL, РС Консалт и «Файв Лемонс Групп».\nomsk.hh",
+      "text": "omsk.hh",
+      "url": "https://omsk.hh.ru/employers_company/informacionnye_tekhnologii_sistemnaya_integraciya_internet/razrabotka_programmnogo_obespecheniya"
+    },
+    {
+      "context": "«Автоматизация» (ул. Маршала Жукова, 25) на картах имеет рейтинг 4,9 при 8 отзывах.\nzoon",
+      "text": "zoon",
+      "url": "https://zoon.ru/omsk/internet/type/razrabotka_po/"
+    }
+  ],
+  "search_results": [
+    {
+      "text": "ratingruneta\nhttps://ratingruneta.ru/complex-developers/omsk/\nКомплексные разработчики / Омск - 2025\n|1| | |Purrweb|82|1| |2| | |ADM.|59|2|",
+      "url": "https://ratingruneta.ru/complex-developers/omsk/"
+    },
+    {
+      "text": "ratingruneta\nhttps://ratingruneta.ru/corporate/omsk/\nРазработка корпоративных решений в Омске\n|1| | |Purrweb|2|1| |",
+      "url": "https://ratingruneta.ru/corporate/omsk/"
+    },
+    {
+      "text": "zoon\nhttps://zoon.ru/omsk/internet/type/razrabotka_po/\nКомпании-разработчики ПО в Омске\n- Rendili Интернет компании • Разработка программного обеспечения •",
+      "url": "https://zoon.ru/omsk/internet/type/razrabotka_po/"
+    },
+    {
+      "text": "omskdigit\nhttps://omskdigit.ru/organization/addamant/\nADM (design & development)\nРазработчик программного обеспечения на заказ для зарубежных и российских клиентов",
+      "url": "https://omskdigit.ru/organization/addamant/"
+    },
+    {
+      "text": "workspace\nhttps://workspace.ru/omsk/software-engineering/\nРазработка программного обеспечения в Омске - Workspace.ru\nСофтэнк ... Заказная разработка корпоративных веб-систем и высоконагруженного backend (Go, Java, Python, PostgreSQL, ClickHouse, Kafka) по договору на оказание услуг, NDA, передача исключительных прав.",
+      "url": "https://workspace.ru/omsk/software-engineering/"
+    },
+    {
+      "text": "hwdtech\nhttps://hwdtech.ru/\nHWdTech — разработка программного обеспечения\nHWdTech — разработка программного обеспечения ... # Разработка программных продуктов на заказ",
+      "url": "https://hwdtech.ru/"
+    },
+    {
+      "text": "habr\nhttps://habr.com/ru/companies/datafood/profile/\nО компании ДАТАФУД\nСобственные продукты — система автоматизации цикла «заказ–доставка» DATA-FOOD (приём и обработка заказов, доставка, аналитика, маркетинг, интеграции) и KiosQ — ПО для киосков самообслуживания в ресторанах и сетевых заведениях: меню с модификаторами и допродажами, оплата картами и по QR, программы лояльности, сканирование штрихкодов, интеграция с iiko, 1С и POS-системами, удалённый мониторинг терминалов и аналитика продаж.",
+      "url": "https://habr.com/ru/companies/datafood/profile/"
+    },
+    {
+      "text": "yell\nhttps://www.yell.ru/omsk/top/razrabotka-po/\nРазработка ПО в Омске – 140 адресов 🔍 8 отзывов на ...\n## Бухучет и Торговля, 1С: Первый БИТ",
+      "url": "https://www.yell.ru/omsk/top/razrabotka-po/"
+    },
+    {
+      "text": "omsk.hh\nhttps://omsk.hh.ru/employers_company/informacionnye_tekhnologii_sistemnaya_integraciya_internet/razrabotka_programmnogo_obespecheniya\nКомпании в сфере Разработка программного обеспечения в Омске\nКомпании в сфере Разработка программного обеспечения в Омске ... Gems development (Джемс Девелопмент)",
+      "url": "https://omsk.hh.ru/employers_company/informacionnye_tekhnologii_sistemnaya_integraciya_internet/razrabotka_programmnogo_obespecheniya"
+    },
+    {
+      "text": "hwdtech\nhttps://hwdtech.ru/about\nО компании HWdTech\nМы — команда инженеров из Омска, которая разрабатывает программное обеспечение для бизнеса по всему миру.",
+      "url": "https://hwdtech.ru/about"
+    },
+    {
+      "text": "automate\nhttp://www.automate.ru/?ct-referrer=perplexity\nООО \"Автоматизация\"\nООО \"Автоматизация\"",
+      "url": "http://www.automate.ru/?ct-referrer=perplexity"
+    },
+    {
+      "text": "system-partner\nhttps://system-partner.ru/?ct-referrer=perplexity\nSystem partner - работа в Яндекс.Такси/Uber\nSystem partner - работа в Яндекс.Такси/Uber",
+      "url": "https://system-partner.ru/?ct-referrer=perplexity"
+    },
+    {
+      "text": "leantech\nhttps://www.leantech.ai/?ct-referrer=perplexity\nLeanTech\nLeanTech",
+      "url": "https://www.leantech.ai/?ct-referrer=perplexity"
+    },
+    {
+      "text": "omsk.1cbit\nhttps://omsk.1cbit.ru/?ct-referrer=perplexity\n1С Первый Бит. Омск\n1С Первый Бит. Омск",
+      "url": "https://omsk.1cbit.ru/?ct-referrer=perplexity"
+    },
+    {
+      "text": "1c\nhttp://www.1c.ru/?ct-referrer=perplexity\n1С-Паблишинг\n1С-Паблишинг",
+      "url": "http://www.1c.ru/?ct-referrer=perplexity"
+    },
+    {
+      "text": "kontur\nhttps://kontur.ru/?ct-referrer=perplexity\nКонтур\nКонтур",
+      "url": "https://kontur.ru/?ct-referrer=perplexity"
+    },
+    {
+      "text": "livetyping\nhttps://livetyping.com/ru/?ct-referrer=perplexity\nЛайв Тайпинг\nЛайв Тайпинг",
+      "url": "https://livetyping.com/ru/?ct-referrer=perplexity"
+    },
+    {
+      "text": "asmart-group\nhttp://asmart-group.ru/?ct-referrer=perplexity\nASMART\nASMART",
+      "url": "http://asmart-group.ru/?ct-referrer=perplexity"
+    },
+    {
+      "text": "purrweb\nhttp://purrweb.com/ru?ct-referrer=perplexity\nPurrweb\nPurrweb",
+      "url": "http://purrweb.com/ru?ct-referrer=perplexity"
+    }
+  ]
+}

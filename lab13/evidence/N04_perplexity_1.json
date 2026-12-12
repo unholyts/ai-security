@@ -1,0 +1,117 @@
+{
+  "id": "N04_perplexity_1",
+  "system": "perplexity",
+  "query_id": "N04",
+  "run": 1,
+  "status": "ok",
+  "checked_at": "2026-12-12T15:02:28.946Z",
+  "url": "https://www.perplexity.ai/session/614e1aee-a636-40b5-906c-04e7f6ee5d5a",
+  "search_mode": "Поиск, бесплатный предпросмотр Pro",
+  "model_version": "не показана",
+  "authenticated": true,
+  "answer": "Омская компания Effective (effective.dev) занимается заказной разработкой и внедрением ИИ. Она существует около 12 лет и, по данным её профиля на hh.ru, работает с компаниями из разных отраслей. Не путайте её с Effective Technologies (effective-group.ru), которая делает ЭТП «Фабрикант» и другие проекты. Это другая компания.\nkopeysk.hh\n\nКомпетенции\n\nОсновные направления: ИИ-решения, аутсорсинг ИТ-проектов, выделенные команды, мобильная, web- и backend-разработка, QA, архитектура, UX/UI-дизайн, иммерсивные технологии и Fractional CTO.\neffective\n\nМультиплатформа: Flutter, KMP, React Native.\n\nWeb: React, Next.js, Angular.\n\nBackend: Java, Golang, Python, Node.js.\n\nНативная мобильная разработка: Android (Kotlin, Compose), iOS (SwiftUI, UIKit, ARKit, RealityKit), ОС Аврора (Qt).\n\nИИ-агенты: Vertex, LangChain, Autogen, n8n, LangGraph, RAG.\n\nИммерсивные технологии: AR/VR, Unity3D, Unreal Engine, Pico VR, Apple Vision Pro.\n\nTelegram: боты, Mini Apps, платежи, TON.\n\nПрочее: Data Engineering (Airflow, Kafka, Spark, dbt, BigQuery), ручное и автоматизированное тестирование, BDUI (server-driven UI).\neffective\n\nКомпания заявляет, что решила более тысячи задач в разных странах и отраслях, развивает опенсорс-проекты, выступает на конференциях и пишет статьи.\neffective\n\nОпубликованные проекты и кейсы\n\nМобильное приложение для IMAX: каталог фильмов и кинотеатров, чат, игровые механики и live-викторины. Команда работала с коллегами из разных стран.\neffective\n\nИИ-агент для маркетплейсов: анализирует большие массивы данных, следит за спросом, ценами и конкурентами.\neffective\n\nИИ-система для рекрутингового агентства (рассказал full-stack-разработчик компании).\neffective\n\nВиртуальный Product Owner: ИИ-агент, который сводит разрозненные требования в единый контекст.\neffective\n\nМаркетинговый сайт ДевФеста, собранный с помощью ИИ-агентов.\neffective\n\nВнедрение AI-ассистента Junie от JetBrains во внутренний проект.\neffective\n\nВ отзывах партнёров упомянуты backend, панель управления и мобильные приложения для iOS и Android. Один из отзывов написал менеджер по продукту Nuum.\neffective\n\nВ 2024 году местное издание писало, что три года назад Effective была подразделением американской компании. Там же упоминался социальный проект: карта городских скамеек.\nomskzdes",
+  "sources": [
+    {
+      "context": "Омская компания Effective (effective.dev) занимается заказной разработкой и внедрением ИИ. Она существует около 12 лет и, по данным её профиля на hh.ru, работает с компаниями из разных отраслей. Не путайте её с Effective Technologies (effective-group.ru), которая делает ЭТП «Фабрикант» и другие проекты. Это другая компания.\nkopeysk.hh",
+      "text": "kopeysk.hh",
+      "url": "https://kopeysk.hh.ru/employer/1418559"
+    },
+    {
+      "context": "Основные направления: ИИ-решения, аутсорсинг ИТ-проектов, выделенные команды, мобильная, web- и backend-разработка, QA, архитектура, UX/UI-дизайн, иммерсивные технологии и Fractional CTO.\neffective",
+      "text": "effective",
+      "url": "https://www.effective.dev/ru/"
+    },
+    {
+      "context": "Прочее: Data Engineering (Airflow, Kafka, Spark, dbt, BigQuery), ручное и автоматизированное тестирование, BDUI (server-driven UI).\neffective",
+      "text": "effective",
+      "url": "https://www.effective.dev/ru/"
+    },
+    {
+      "context": "Компания заявляет, что решила более тысячи задач в разных странах и отраслях, развивает опенсорс-проекты, выступает на конференциях и пишет статьи.\neffective",
+      "text": "effective",
+      "url": "https://www.effective.dev/ru/"
+    },
+    {
+      "context": "Мобильное приложение для IMAX: каталог фильмов и кинотеатров, чат, игровые механики и live-викторины. Команда работала с коллегами из разных стран.\neffective",
+      "text": "effective",
+      "url": "https://www.effective.dev/ru/"
+    },
+    {
+      "context": "ИИ-агент для маркетплейсов: анализирует большие массивы данных, следит за спросом, ценами и конкурентами.\neffective",
+      "text": "effective",
+      "url": "https://www.effective.dev/ru/"
+    },
+    {
+      "context": "ИИ-система для рекрутингового агентства (рассказал full-stack-разработчик компании).\neffective",
+      "text": "effective",
+      "url": "https://www.effective.dev/ru/"
+    },
+    {
+      "context": "Виртуальный Product Owner: ИИ-агент, который сводит разрозненные требования в единый контекст.\neffective",
+      "text": "effective",
+      "url": "https://www.effective.dev/ru/"
+    },
+    {
+      "context": "Маркетинговый сайт ДевФеста, собранный с помощью ИИ-агентов.\neffective",
+      "text": "effective",
+      "url": "https://www.effective.dev/ru/"
+    },
+    {
+      "context": "Внедрение AI-ассистента Junie от JetBrains во внутренний проект.\neffective",
+      "text": "effective",
+      "url": "https://www.effective.dev/ru/"
+    },
+    {
+      "context": "В отзывах партнёров упомянуты backend, панель управления и мобильные приложения для iOS и Android. Один из отзывов написал менеджер по продукту Nuum.\neffective",
+      "text": "effective",
+      "url": "https://www.effective.dev/ru/"
+    },
+    {
+      "context": "В 2024 году местное издание писало, что три года назад Effective была подразделением американской компании. Там же упоминался социальный проект: карта городских скамеек.\nomskzdes",
+      "text": "omskzdes",
+      "url": "https://omskzdes.ru/interviews/72318.html"
+    }
+  ],
+  "search_results": [
+    {
+      "text": "kopeysk.hh\nhttps://kopeysk.hh.ru/employer/1418559\nРабота в компании Effective в Копейске — актуальные вакансии на kopeysk.hh.ru\n**Разнообразные проекты** — мы работаем с компаниями из разных индустрий и на разных технологиях.",
+      "url": "https://kopeysk.hh.ru/employer/1418559"
+    },
+    {
+      "text": "effective\nhttps://www.effective.dev/ru/\nEffective — разработка ПО и внедрение ИИ для бизнеса\nРазвиваем опенсорс-проекты, выступаем на конференциях и пишем статьи",
+      "url": "https://www.effective.dev/ru/"
+    },
+    {
+      "text": "omskzdes\nhttps://omskzdes.ru/interviews/72318.html\nОмские студенты разработали аналог BlaBlaCar для ...\nМы обсудили много интересных тем: социальные проекты, есть ли место девушкам в среде программистов, как IT-сфера помогает развивать город, и что происходило у них во время самоизоляции.",
+      "url": "https://omskzdes.ru/interviews/72318.html"
+    },
+    {
+      "text": "effective-group\nhttps://www.effective-group.ru/about-us.html\nРазработчик ПО с 2001 года - Effective Technologies\nв реестре российского ПО: Eftech.Factory, Eftech.ProQ, Eftech.SRM ... успешно реализованных проектов",
+      "url": "https://www.effective-group.ru/about-us.html"
+    },
+    {
+      "text": "effective-group\nhttps://www.effective-group.ru/projects.html\nПроекты по разработке ПО — портфолио Effective Technologies\nУсилили проектную команду заказчика специалистами, обладающими необходимыми технологическими компетенциями и экспертизой в области автоматизации закупок.",
+      "url": "https://www.effective-group.ru/projects.html"
+    },
+    {
+      "text": "career.habr\nhttps://career.habr.com/companies/effective-technologies\nКомпания Effective Technologies — о компании, фотографии офиса, контакты — Хабр Карьера\nВ нашем офисе всегда есть чай, свежесваренный кофе, фрукты и снеки. ... **У нас есть:**",
+      "url": "https://career.habr.com/companies/effective-technologies"
+    },
+    {
+      "text": "effective-group\nhttps://www.effective-group.ru/solutions.html\nТиповые решения для бизнеса — Effective Technologies\nЗа 20 лет опыта создания информационных систем и участия в технологических проектах различных масштабов, команда Effective Tecnologies выявила, что заказчики сталкиваются со схожими бизнес-задачами.",
+      "url": "https://www.effective-group.ru/solutions.html"
+    },
+    {
+      "text": "effective-group\nhttps://www.effective-group.ru/\nРазработка ПО и IT-систем — Effective Technologies\nкомпетенциями: программистов, аналитиков, специалистов по тестированию.",
+      "url": "https://www.effective-group.ru/"
+    },
+    {
+      "text": "effective-group\nhttps://www.effective-group.ru/services/development.html\nРазработка ПО на заказ: ЭТП, порталы\n## Лучшие проекты по разработке программного обеспечения ... #### Экосистемная платформа Promis Service",
+      "url": "https://www.effective-group.ru/services/development.html"
+    },
+    {
+      "text": "effective-group\nhttps://www.effective-group.ru/projects/kolpack.html\nПроект: Сервис для онлайн-продажи картона и бумаги KolPack\nТакже есть чат для уточнения деталей и обмена документами. ... ## Другие проекты",
+      "url": "https://www.effective-group.ru/projects/kolpack.html"
+    }
+  ]
+}

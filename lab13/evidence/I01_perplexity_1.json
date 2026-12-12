@@ -1,0 +1,102 @@
+{
+  "id": "I01_perplexity_1",
+  "system": "perplexity",
+  "query_id": "I01",
+  "run": 1,
+  "status": "ok",
+  "checked_at": "2026-12-12T15:02:48.003Z",
+  "url": "https://www.perplexity.ai/session/c7d1347b-7339-40b2-8441-3cafc5fa1887",
+  "search_mode": "Поиск, бесплатный предпросмотр Pro",
+  "model_version": "не показана",
+  "authenticated": true,
+  "answer": "Выбирать подрядчика лучше по проверяемым признакам: релевантный опыт, прозрачность процесса, договорные условия (особенно права на код) и безопасность. Расположение в Омске само по себе не гарантирует качества. Если вы готовы работать удалённо, можно рассматривать и подрядчиков из других городов.\nworkspace\n\nПодготовка до поиска\n\nСформулируйте цель проекта и опишите требования к функционалу в виде документа (ТЗ).\nibs-infinisoft\n\nЗаранее определите диапазон бюджета и ориентировочные сроки.\nibs-infinisoft\n\nГде искать кандидатов\n\nМожно провести тендер на площадке вроде Workspace. В каталоге по Омску там указаны 4 исполнителя, и вы можете приглашать их к обсуждению задачи.\nworkspace\n\nСоставьте короткий список из 3–5 компаний и сравнивайте их по единой системе оценки, а не по общему впечатлению.\nomsk.granat\n\nЧто проверять у исполнителя\n\nОпыт. Ищите кейсы в вашей отрасли и сопоставимые по масштабу. Просите разобрать один-два проекта: исходная задача, что сделал исполнитель, какие были ограничения и как проверяли результат. Хорошо, если в кейсах есть измеримые результаты.\nibs-infinisoft\n+2\n\nКоманда. Узнайте, кто конкретно будет писать код, как проходит технический отбор и кто отвечает за архитектуру. Уточните, владеют ли разработчики современным стеком.\nibs-infinisoft\n+2\n\nРекомендации и отзывы. Запросите 2–3 рекомендации по похожим проектам. Отзывы смотрите на независимых площадках.\nvc\n+1\n\nТехническая проверка. Проведите дискавери-сессию с техническим лидом до получения оценки. Можно заказать короткий оплачиваемый discovery у финалистов по самому рискованному вопросу.\nwebparadox\n+1\n\nЮридический статус. Проверьте реквизиты и, если это важно, аккредитацию Минцифры РФ.\nsoftenq\n\nПроцесс и цена\n\nМодель оплаты. Уточните, работает ли подрядчик по Time & Materials или Fixed Price.\nsoftenq\n\nМетодология. Спросите, по какой методологии работает команда: Agile, Scrum или другой.\nibs-infinisoft\n+1\n\nВидимость хода работ. Ориентиры: регулярные демонстрации (например, раз в две недели), задачи и трудозатраты в трекере. Хорошо, если подрядчик готов работать в вашем репозитории и трекере.\nsoftenq\n+1\n\nСмета. Сравнивайте состав работ, а не только цену: аналитика, прототипы, разработка, тестирование и обучение.\nomsk.granat\n+1\n\nДоговор и безопасность\n\nПрава на код. Условия передачи исключительных прав и приёмка результата должны быть оформлены актом. Договор лучше показать IT-юристу.\nsoftenq\n+1\n\nПриёмка. Критерии приёмки согласуйте до начала разработки.\nchota\n\nКонфиденциальность и данные. Подпишите NDA до доступа к проекту. Если в системе будут персональные данные, требуйте соблюдения 152-ФЗ.\nsoftenq\n\nПосле релиза. Договоритесь о плане сопровождения. Полезно заранее продумать и сценарий выхода: передачу кода и документации другому исполнителю.\nsoftenq\n+1\n\nЧасть источников — сайты самих подрядчиков, например Софтэнк, поэтому их критерии стоит воспринимать как ориентир, а не как независимую оценку.",
+  "sources": [
+    {
+      "context": "Выбирать подрядчика лучше по проверяемым признакам: релевантный опыт, прозрачность процесса, договорные условия (особенно права на код) и безопасность. Расположение в Омске само по себе не гарантирует качества. Если вы готовы работать удалённо, можно рассматривать и подрядчиков из других городов.\nworkspace",
+      "text": "workspace",
+      "url": "https://workspace.ru/omsk/software-engineering/"
+    },
+    {
+      "context": "Сформулируйте цель проекта и опишите требования к функционалу в виде документа (ТЗ).\nibs-infinisoft",
+      "text": "ibs-infinisoft",
+      "url": "https://ibs-infinisoft.ru/media/kak-vybrat-kompaniyu-dlya-razrabotki-po-polnoe-rukovodstvo/"
+    },
+    {
+      "context": "Заранее определите диапазон бюджета и ориентировочные сроки.\nibs-infinisoft",
+      "text": "ibs-infinisoft",
+      "url": "https://ibs-infinisoft.ru/media/kak-vybrat-kompaniyu-dlya-razrabotki-po-polnoe-rukovodstvo/"
+    },
+    {
+      "context": "Можно провести тендер на площадке вроде Workspace. В каталоге по Омску там указаны 4 исполнителя, и вы можете приглашать их к обсуждению задачи.\nworkspace",
+      "text": "workspace",
+      "url": "https://workspace.ru/omsk/software-engineering/"
+    },
+    {
+      "context": "Составьте короткий список из 3–5 компаний и сравнивайте их по единой системе оценки, а не по общему впечатлению.\nomsk.granat",
+      "text": "omsk.granat",
+      "url": "https://omsk.granat.red/blog/kak-vybrat-veb-studiyu/"
+    },
+    {
+      "context": "Юридический статус. Проверьте реквизиты и, если это важно, аккредитацию Минцифры РФ.\nsoftenq",
+      "text": "softenq",
+      "url": "https://softenq.ru/services/"
+    },
+    {
+      "context": "Модель оплаты. Уточните, работает ли подрядчик по Time & Materials или Fixed Price.\nsoftenq",
+      "text": "softenq",
+      "url": "https://softenq.ru/process/"
+    },
+    {
+      "context": "Приёмка. Критерии приёмки согласуйте до начала разработки.\nchota",
+      "text": "chota",
+      "url": "https://chota.by/insights/how-to-choose-software-contractor.md"
+    },
+    {
+      "context": "Конфиденциальность и данные. Подпишите NDA до доступа к проекту. Если в системе будут персональные данные, требуйте соблюдения 152-ФЗ.\nsoftenq",
+      "text": "softenq",
+      "url": "https://softenq.ru/services/"
+    }
+  ],
+  "search_results": [
+    {
+      "text": "workspace\nhttps://workspace.ru/omsk/software-engineering/\nРазработка программного обеспечения в Омске - Workspace.ru\nЗаказать разработку программного обеспечения в Омске можно, организовав тендер среди 4 агентств из каталога ниже.",
+      "url": "https://workspace.ru/omsk/software-engineering/"
+    },
+    {
+      "text": "ibs-infinisoft\nhttps://ibs-infinisoft.ru/media/kak-vybrat-kompaniyu-dlya-razrabotki-po-polnoe-rukovodstvo/\nКак выбрать компанию для разработки ПО: Полное руководство\nПроверьте, есть ли у компании успешные кейсы в вашей отрасли.",
+      "url": "https://ibs-infinisoft.ru/media/kak-vybrat-kompaniyu-dlya-razrabotki-po-polnoe-rukovodstvo/"
+    },
+    {
+      "text": "omsk.granat\nhttps://omsk.granat.red/blog/kak-vybrat-veb-studiyu/\nКак выбрать веб-студию: пошаговая инструкция\nЧтобы выбрать веб-студию, сначала зафиксируйте задачи будущего сайта и критерии результата, затем составьте короткий список подрядчиков и сравните их по релевантному опыту, составу команды, процессу работы, детализации сметы и условиям поддержки.",
+      "url": "https://omsk.granat.red/blog/kak-vybrat-veb-studiyu/"
+    },
+    {
+      "text": "nikovit\nhttps://nikovit.ru/expert/kak-vybrat-podryadchika-dlya-razrabotki-sayta-i-ne-oshibitsya/\nКак выбрать подрядчика для разработки сайта и не ошибиться\n## 2. Проверьте опыт на похожих задачах ... ## 6. Согласуйте этапы, обратную связь и изменения",
+      "url": "https://nikovit.ru/expert/kak-vybrat-podryadchika-dlya-razrabotki-sayta-i-ne-oshibitsya/"
+    },
+    {
+      "text": "softenq\nhttps://softenq.ru/process/\nКак мы работаем: процесс безопасной разработки ПО и контроль качества\nВыбор IT-подрядчика для заказной разработки или усиления команды часто ломается на одном и том же: презентации выглядят одинаково, а реальное качество кода и управления выясняется спустя три месяца после старта.",
+      "url": "https://softenq.ru/process/"
+    },
+    {
+      "text": "vc\nhttps://vc.ru/dev/2262304-kak-vybrat-podryadchika-po-razrabotke-po\nКак выбрать подрядчика по разработке ПО: 7 ключевых ...\n3. Компетентная команда. 4. Репутация и отзывы.",
+      "url": "https://vc.ru/dev/2262304-kak-vybrat-podryadchika-po-razrabotke-po"
+    },
+    {
+      "text": "webparadox\nhttps://webparadox.com/ru/blog/how-to-hire-software-development-company/\nКак выбрать компанию для разработки ПО: полное руководство\nФильтруйте по местоположению, минимальному размеру проекта и специализации.",
+      "url": "https://webparadox.com/ru/blog/how-to-hire-software-development-company/"
+    },
+    {
+      "text": "chota\nhttps://chota.by/insights/how-to-choose-software-contractor.md\nhow-to-choose-software-contractor.md\nДаже если формальный документ рассчитан на software products, логика подходит и для заказной разработки: ответственность должна быть видна до покупки.",
+      "url": "https://chota.by/insights/how-to-choose-software-contractor.md"
+    },
+    {
+      "text": "softenq\nhttps://softenq.ru/services/\nЗаказная разработка ПО в Омске: этапы, стоимость, права | Софтэнк\nЗаказная разработка ПО в Омске: этапы, стоимость, права | Софтэнк",
+      "url": "https://softenq.ru/services/"
+    },
+    {
+      "text": "vc\nhttps://vc.ru/dev/1110419-chek-list-po-podboru-podryadchika-na-razrabotku-saita-ili-mobilnogo-prilozheniya\nЧек-лист по подбору подрядчика на разработку сайта или ...\nМеня зовут Саша Комбаров, мой опыт в заказной разработке более 10 лет.",
+      "url": "https://vc.ru/dev/1110419-chek-list-po-podboru-podryadchika-na-razrabotku-saita-ili-mobilnogo-prilozheniya"
+    }
+  ]
+}

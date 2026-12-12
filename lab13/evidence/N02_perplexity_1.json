@@ -1,0 +1,77 @@
+{
+  "id": "N02_perplexity_1",
+  "system": "perplexity",
+  "query_id": "N02",
+  "run": 1,
+  "status": "ok",
+  "checked_at": "2026-12-12T15:01:06.745Z",
+  "url": "https://www.perplexity.ai/session/e65da095-9ab6-451d-bb06-0e281537bdbc",
+  "search_mode": "Поиск, бесплатный предпросмотр Pro",
+  "model_version": "не показана",
+  "authenticated": true,
+  "answer": "В Омске есть две компании с похожим названием, и услуги у них разные. Обе работают по адресу ул. Маршала Жукова, 21.\n\nEffective (effective.dev)\n\nКомпания занимается заказной разработкой ПО для российских и зарубежных клиентов. Ключевые направления: ИИ-решения, аутсорсинг ИТ-проектов и специалистов, мобильная разработка, web, backend, QA и архитектурные решения. Полный список услуг на сайте такой:\nomskdigit\n+1\n\nИИ-решения и внедрение ИИ для бизнеса;\n\nаутсорсинг ИТ-проектов;\n\nвыделенные команды разработки;\n\nразработка мобильных приложений;\n\nweb-разработка;\n\nbackend-разработка;\n\nобеспечение качества (QA);\n\nархитектурные решения;\n\nUX/UI-дизайн;\n\nиммерсивные технологии;\n\nFractional CTO.\n\nЕсть и формат «ИТ-спецназ». Это команда senior-инженеров, которая быстро подключается к проекту и выводит его из кризиса. Она работает с веб и мобайлом (React, Next.js, iOS, Android, Flutter), бэкендом (Python, Go, Node.js) и системной инженерией (embedded, IoT, ИИ-агенты).\neffective\n\nКомпания также аккредитована как разработчик для ОС Аврора. С 2022 года она делает для неё приложения: шахматы, Effective Office для планшетов и Аврора ТВ. Кроме того, она помогает госкомпаниям и интеграторам разрабатывать приложения для Авроры.\nomp\n\nEffective Technologies (effective-group.ru)\n\nЭта компания работает с 2001 года и ведёт полный цикл разработки и сопровождения. Её ключевая экспертиза — автоматизация закупок и сбыта. Услуги:\neffective-group\n+1\n\nразработка ПО (корпоративные решения, web-сервисы, мобильные приложения, госсистемы, программно-аппаратные комплексы);\n\nпрототипирование информационных систем;\n\nтестирование как услуга (функциональное, автоматизированное, нагрузочное, usability);\n\nдокументирование систем;\n\nИТ-консалтинг (выбор архитектуры и стека, ТЗ, оценка трудоёмкости и стоимости, аудит, внедрение).\n\nВ разработке они делают:\neffective-group\n\nэлектронные торговые площадки по 223-ФЗ, 44-ФЗ и 178-ФЗ;\n\nпорталы и личные кабинеты;\n\nавтоматизацию процессов (документооборот, CRM);\n\nбанковское ПО;\n\nсистемы мониторинга;\n\nгосударственные информационные системы.\n\nВ реестре российского ПО у них числятся Eftech.Factory, Eftech.ProQ и Eftech.SRM.\neffective-group",
+  "sources": [
+    {
+      "context": "Есть и формат «ИТ-спецназ». Это команда senior-инженеров, которая быстро подключается к проекту и выводит его из кризиса. Она работает с веб и мобайлом (React, Next.js, iOS, Android, Flutter), бэкендом (Python, Go, Node.js) и системной инженерией (embedded, IoT, ИИ-агенты).\neffective",
+      "text": "effective",
+      "url": "https://www.effective.dev/ru/engineering-swat/"
+    },
+    {
+      "context": "Компания также аккредитована как разработчик для ОС Аврора. С 2022 года она делает для неё приложения: шахматы, Effective Office для планшетов и Аврора ТВ. Кроме того, она помогает госкомпаниям и интеграторам разрабатывать приложения для Авроры.\nomp",
+      "text": "omp",
+      "url": "https://www.omp.ru/partners/tproduct/4102584601-354652533212-effective"
+    },
+    {
+      "context": "В разработке они делают:\neffective-group",
+      "text": "effective-group",
+      "url": "https://www.effective-group.ru/services/development.html"
+    },
+    {
+      "context": "В реестре российского ПО у них числятся Eftech.Factory, Eftech.ProQ и Eftech.SRM.\neffective-group",
+      "text": "effective-group",
+      "url": "https://www.effective-group.ru/about-us.html"
+    }
+  ],
+  "search_results": [
+    {
+      "text": "omskdigit\nhttps://omskdigit.ru/organization/effective/\nomskdigit.ru › organization › effectiveEffective - omskdigit.ru\nЗаказная разработка ПО ... Омск 644010, г.",
+      "url": "https://omskdigit.ru/organization/effective/"
+    },
+    {
+      "text": "effective\nhttps://www.effective.dev/ru/\nEffective — разработка ПО и внедрение ИИ для бизнеса\n- Разработка мобильных приложений - Web-разработка - Backend-разработка",
+      "url": "https://www.effective.dev/ru/"
+    },
+    {
+      "text": "effective\nhttps://www.effective.dev/ru/engineering-swat/\nИТ-спецназ — команда senior-инженеров для оперативного решения сложных задач | Effective\nООО «Красавчик» | Адрес: 644024, г.",
+      "url": "https://www.effective.dev/ru/engineering-swat/"
+    },
+    {
+      "text": "omp\nhttps://www.omp.ru/partners/tproduct/4102584601-354652533212-effective\nEffective\nEffective — аккредитованная российская IT-компания, специализирующаяся на заказной разработке приложений. ... Офис компании находится в Омске.",
+      "url": "https://www.omp.ru/partners/tproduct/4102584601-354652533212-effective"
+    },
+    {
+      "text": "effective-group\nhttps://www.effective-group.ru/about-us.html\nРазработчик ПО с 2001 года - Effective Technologies\nпродукта: сбор требований и анализ задачи, дизайн и разработка, интеграция со сторонними продуктами и",
+      "url": "https://www.effective-group.ru/about-us.html"
+    },
+    {
+      "text": "effective-group\nhttps://www.effective-group.ru/services.html\nУслуги разработки ПО на заказ - Effective Technologies\nпроцессов, разработке программного обеспечения и мобильных приложений, прототипированию информационных систем,",
+      "url": "https://www.effective-group.ru/services.html"
+    },
+    {
+      "text": "effective-group\nhttps://www.effective-group.ru/services/development.html\nРазработка ПО на заказ: ЭТП, порталы\nРазработка ПО на заказ: ЭТП, порталы — Effective Technologies",
+      "url": "https://www.effective-group.ru/services/development.html"
+    },
+    {
+      "text": "zoon\nhttps://zoon.ru/omsk/internet/effective/\nEffective - 🏙️ Омск\nКроме разработки сайтов, вы можете обратиться сюда, если вам нужны услуги специалистов из области web-разработки, продвижения сайтов, а также разработки программного обеспечения.",
+      "url": "https://zoon.ru/omsk/internet/effective/"
+    },
+    {
+      "text": "effective-group\nhttps://www.effective-group.ru/solutions/system-development.html\nРазработка системы\nРазработка информационных систем на заказ проектной командой ... Система управления закупками",
+      "url": "https://www.effective-group.ru/solutions/system-development.html"
+    },
+    {
+      "text": "marketing-tech\nhttps://marketing-tech.ru/companies/effective/\nАгентство Effective.dev - отзывы, клиенты, проекты, ...\n- Разработка и поддержка веб-сервисов, корпоративных и промо-сайтов.",
+      "url": "https://marketing-tech.ru/companies/effective/"
+    }
+  ]
+}
